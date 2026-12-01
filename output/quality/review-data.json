@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-16",
+  "songs": [
+    {
+      "number": 1, "title": "Juletræet med sin pynt", "page": 3,
+      "melody_status": "Afvigelser fundet",
+      "source": "01-furefolk-2025.pdf",
+      "source_note": "Furefolk, nr. 259, C-dur, side 1; URL-mappe 2025/10, ingen trykt revisionsdato. Krydstjek: Furefolks ensembleudgave (2022/12), øverste stemme i Vers, og Spillefolk xx-juletrzet, 22.12.2021. Furefolks to udgaver tæller som samme udgiver, ikke to uafhængige originalkilder.",
+      "finding": "Takt 4, slag 3: F#3 i hæftet, hvor den tilsvarende meloditone i D-dur er F#4. Derefter ligger de resterende 29 toner en oktav under Spillefolk-referencen (+2 halvtoner fra C til D). Højre hånd deler derfor også tangenter med venstre. Furefolks nyere melodinode bruger en anden rytmisk komprimering (seks takter i stedet for tolv); den forskel skal dokumenteres som udgavevalg.",
+      "lyrics": "42 stavelser og 42 melodiangreb, men teksten fordeles på 42 kunstige, lige lange pulsslag over hele satsen. Den følger hverken meloditonerne eller pauserne. Identisk antal er ikke korrekt tekstunderlægning.",
+      "action": "Ret oktavføringen fra takt 4, slag 3. Vælg og navngiv rytmeudgaven. Sæt teksten på den faktiske melodi; gennemgå harmonikken igen efter oktavrettelsen."
+    },
+    {
+      "number": 2, "title": "Højt fra træets grønne top", "page": 4,
+      "melody_status": "Valideret mod valgt udgave",
+      "source": "02-nodedyrene.pdf",
+      "source_note": "Nodedyrene, HoejtFraTraeetsGroenneTop, F-dur, side 1, uden dateret udgave; PDF og tilhørende MIDI hentet 16.11.2026. Spillefolks C-dur-udgave har samme 52 tonehøjder efter transponering +5, men en rytmevariant i takt 2. Hornemans påståede originalpartitur hos KB er ikke identificeret i denne gennemgang.",
+      "finding": "Alle 52 melodiangreb, deres tonehøjder og varigheder matcher den valgte MIDI præcist; PDF'en er også visuelt sammenholdt. Variationen i Spillefolks takt 2 gør ikke Nodedyrene-versionen forkert.",
+      "lyrics": "52 tekstled til 52 angreb; direkte tilknytning ser sammenhængende ud i hele første vers. Underteksten har familiens navnevarianter (bl.a. Signe), som bør bevares eller markeres som familieversion.",
+      "action": "Bevar melodien. Forenkling af ni venstrehåndsgreb er nødvendig for det valgte niveau. Dokumentér udgaven og undlad at kalde originalpartituret efterprøvet uden et konkret belæg."
+    },
+    {
+      "number": 3, "title": "Dejlig er den himmel blå", "page": 5,
+      "melody_status": "Afvigelser fundet",
+      "source": "commons-3.png",
+      "source_note": "Wikimedia: Dejlig er den himmel blå JGM.png, J.G. Meidells melodi, C-dur. Kontrolleret mod Spillefolk xx-dejligerdenhimmel, 19.12.2021, og Berggreen 1853 hos KB, trykt side 32, nr. 29 b (PDF-side 53). Spillefolk krediterer fejlagtigt C. Balle på sin node; den metadata bruges ikke som autoritet.",
+      "finding": "Takt 2 har a2 d4 a4 i stedet for a4 d4 a2. Takt 3 har fire lige fjerdedele i stedet for den punkterede åbning. Takt 4 mangler det gentagne A før E-halvnoden: a2 e2 i stedet for a4 a4 e2. Også takt 5-8 har mistet punkteringer. Takt 12 skal kontrolleres mod referencekadencen; den angivne 'taktrettelse' har ændret melodirytmen.",
+      "lyrics": "44 stavelser, men kun 43 melodiangreb. En manglende gentaget tone skjules af kunstig tekstpuls. Afslutningen gentages i tekstblokken, mens begge linjer allerede står udskrevet i melodien; giv tydelig versanvisning.",
+      "action": "Gendan den dokumenterede Meidell-rytme og manglende tone før ny tekstunderlægning. Brug KB nr. 29 b, ikke nr. 29 a, som historisk kontrol."
+    },
+    {
+      "number": 4, "title": "Sikken voldsom trængsel og alarm", "page": 6,
+      "melody_status": "Afvigelser fundet",
+      "source": "commons-4.png",
+      "source_note": "Wikimedia: Sikken voldsom trængsel og alarm.png, D-dur, og Spillefolk xx-sikkenvoldsom, side 1, C-dur. Begge viser en gentaget omkvædsdel. Komponistkrediteringen er modstridende: den bevarede grafik siger Horneman, mens den aktuelle Wikisource-side og Spillefolks node angiver Adolf Müller.",
+      "finding": "Takt 16 er rytmisk og tonalt ændret ved indgangen til omkvædet. Fra takt 19 er gentagne ottendedele erstattet af fjerdedele og andre toner. Hæftet har 27 takter; Spillefolk-forløbet udfoldet som én versgennemgang har 25. Det noterede omkvæd dækker ikke den fulde gentagelse i familiens tekst.",
+      "lyrics": "87 tekstled fordeles på en kunstig puls, mens melodien har 103 angreb. Omkvædets gentagelser i den trykte versblok kan ikke følges direkte i satsen. Problemet er form og tekstunderlægning, ikke blot stavelsesdeling.",
+      "action": "Gendan omkvædets form og rytme, og skriv gentagelser/volter eller hele forløbet entydigt. Afklar krediteringen med en historisk kilde før endelig ændring. Bevar den planlagte fortsættelsesside, men gentag nodeanvisning dér."
+    },
+    {
+      "number": 5, "title": "På loftet sidder nissen", "page": 8,
+      "melody_status": "Afvigelser fundet",
+      "source": "xx-pzzzloftetsidder.pdf",
+      "source_note": "Folkets Hus Spillefolk, xx-pzzzloftetsidder, revideret 23.11.2024, side 1, melodistemmen; D/G-dur. Krydstjek med Østjydernes G-dur-node. Kilden selv gør opmærksom på usikker tilskrivning til Otto Teich.",
+      "finding": "Optakten står A4, mens resten af melodien er lagt en oktav under Spillefolk-kilden; optakten skulle ved samme registervalg være A3. De øvrige 80 melodiangreb matcher tone og starttid. Takt 3, slag 3: kilden har G4 som fjerdedel efterfulgt af ottendedelspause og E4-ottendedel; hæftet holder G4 som punkteret fjerdedel. Det er en reel artikulations-/pauseafvigelse, ikke MIDI-gating.",
+      "lyrics": "81 tekstled og 81 angreb. Den direkte tekstplacering er overvejende sammenhængende. Toneartslinjen siger kun D-dur, selv om omkvædet skifter til G-dur.",
+      "action": "Ret eller begrund optaktens register og pausen i takt 3. Angiv D-dur til G-dur i metadata. Forenkling af 15 store venstrehåndsgreb og adskillelse af fælles tangenter er nødvendig."
+    },
+    {
+      "number": 6, "title": "Glade jul, dejlige jul", "page": 9,
+      "melody_status": "Afvigelser fundet",
+      "source": "xx-gladejul.pdf",
+      "source_note": "Spillefolk xx-gladejul, revideret 19.12.2021, side 1, øverste stemme, A-dur i 3/4. Kontrolleret mod projektets bevarede Wikisource-grafik i 6/8 og den aktuelle Wikisource-side. Den eksterne grafik kunne ikke genhentes på grund af HTTP 429; den lokale grafik er derfor et særskilt, svagere proveniensbelæg.",
+      "finding": "Åbningens punktering er fjernet: i hæftets C-dur/6/8-normalisering g8 a8 g8 frem for g8. a16 g8. Ændringen gentages flere steder. Slutfraserne er også ændret i toner og rytme; dette er ikke blot omskrivning mellem 3/4 og 6/8. Spillefolks melody-MIDI giver 48 angreb mod hæftets 46 efter tidsnormalisering ×1/2 og transponering +3.",
+      "lyrics": "45 stavelser på 46 angreb kræver en konkret melisme. Kunstig puls placerer i stedet stavelser uafhængigt af melodien. Pauser og frasering fra den bevarede grafik er samtidig ændret.",
+      "action": "Vælg én dansk melodivariant og gendan dens punkteringer, afslutning og melismer. Klaverets greb er inden for en oktav, men de store bas-/akkordspring skal prøves ved det angivne tempo."
+    },
+    {
+      "number": 7, "title": "En rose så jeg skyde", "page": 10,
+      "melody_status": "Toner og rytme matcher; frasering afviger",
+      "source": "xx-enroseszzzjegskyde.pdf",
+      "source_note": "Spillefolk xx-enroseszzzjegskyde, side 1, øverste stemme. PDF-foden siger 19.12.2021, HTML-siden siger 16.12.2021; begge er gemt. Derfor identificeres den konkrete fil også med SHA-256. Kildens 3/2 er omskrevet til 6/4 i hæftet med samme varigheder.",
+      "finding": "Alle 48 tonehøjder, starttider og noterede varigheder matcher efter normalisering af MIDI-gating. Men i takt 4, 8 og 14 ligger kildens melodibue fra den anden E-fjerdedel til D-halvnoden; hæftet flytter buen til C# og næste D over taktstregen. Det ændrer tekstunderlægningen af fraserne.",
+      "lyrics": "45 tekstled til 45 pladser, men den flyttede bue flytter bl.a. placeringen af 'ne' og 'jord'. Antalskontrol alene godkender derfor en forkert underlægning.",
+      "action": "Gendan kildebuerne og kontrollér hele verset efter ændringen. Alle 15 takter indeholder greb over en oktav: 37 forekomster. Arrangér venstrehånden om før mærkning som let øvet."
+    },
+    {
+      "number": 8, "title": "O, du dejlige grønne træ", "page": 11,
+      "melody_status": "Afvigelser fundet",
+      "source": "08-furefolk.pdf",
+      "source_note": "Furefolk, O-du-dejlige-gronne-trae.pdf, side 1, alle fire systemer, C-dur med oktaverende diskantnøgle. URL-mappe 2022/12; ingen trykt revisionsdato. Sammenligningen bruger en manuelt aflæst reference med en udtrykkeligt angivet registertilpasning og C til G-transponering. Det nævnte originalpartitur i Jacobs Jul, op. 51 er bibliografisk identificeret på IMSLP, men selve originalskannet er ikke efterprøvet.",
+      "finding": "12 af 16 takter afviger fra Furefolk i tone, oktav eller rytme. Eksempler i kildens C-dur: takt 2 skal have g g g c' frem for g a g c; takt 4 har e2 d4 frem for d2 c4. Takt 5 og 13 har g' under fixed c', hvilket giver en utilsigtet oktav op. Takt 7 mangler kildeudgavens ottendedelsdeling og ekstra tone, og takt 11 er en anden frase. Efter G-transponering spænder højre hånd fra H3 til D6.",
+      "lyrics": "62 tekstled/pladser er skabt ved at samle 'hvor ek' og 'af en' i hver sin tekststavelse. Kilden har flere melodiangreb; sammenpresningen løser ikke den manglende melodi. Hele første vers skal lægges om efter tonerettelsen.",
+      "action": "Transskriber melodien på ny fra den identificerede node med eksplicitte oktaver; bevar dokumentation for oktaverende nøgle og transponering. Omskriv 33 venstrehåndsgreb, herunder et spænd på 22 halvtoner i takt 6."
+    },
+    {
+      "number": 9, "title": "Det kimer nu til julefest", "page": 12,
+      "melody_status": "Afvigelser fundet",
+      "source": "xx-detkimer.pdf",
+      "source_note": "Spillefolk xx-detkimer, revideret 19.12.2021, C-dur, side 1; sammenholdt med Berggreen 1853, nr. 24, trykt side 25 (PDF-side 46), D-dur, og den bevarede grafik. Den tidligere generelle Wikisource-sti giver 404; KB-kilden erstatter ikke en påstået identisk Wikisource-reference.",
+      "finding": "Samme 39 tonehøjder efter C til D-transponering, men rytmen er udjævnet i takt 3, 7 og 14. Kilden har punkteret fjerdedel + ottendedel + fjerdedel; hæftet har tre fjerdedele. Buer/melismer mangler ved disse steder.",
+      "lyrics": "32 tekstled på 39 melodiangreb. De kræver dokumenteret melismatik; den kunstige puls spreder teksten over andre tidspunkter end meloditonerne. KB-udgaven giver konkret historisk tekstunderlægning.",
+      "action": "Gendan eller tydeligt mærk rytmeforenklingen; brug kildebuer og direkte tekstunderlægning. Forenkling af slutakkordens decim i takt 16 er nødvendig."
+    },
+    {
+      "number": 10, "title": "Der er noget i luften", "page": 13,
+      "melody_status": "Valideret mod valgt udgave",
+      "source": "10-oestjyderne.pdf",
+      "source_note": "Spillemandslauget Østjyderne, Der-er-noget-i-luften.pdf, side 1, Violin 1, F-dur/6/8, Vilhelm Gregersen 1913 på noden. Ingen trykt revisionsdato. Spillefolks udgave er en tydelig melodivariant og bruges ikke som facit for den valgte Østjyderne-version.",
+      "finding": "Optakt, alle 12 fulde takter, 55 klingende melodiangreb, rytmer og to bindinger er manuelt sammenholdt med øverste violinstemme. Den aflæste kontrolreference og hæftets melodi giver identiske tone-/tidsdata. Spillefolk har bl.a. en anden åbning og er dokumenteret som variant. Metadata siger 1911 i hæftet og 1913 på nodekilden; årstallet er ikke afgjort her.",
+      "lyrics": "55 tekstled/pladser og direkte tilknytning. Første vers kan følges i satsen; kilden er instrumental og validerer ikke stavelsesdelingen i sig selv. De øvrige tre vers bør synges igennem til samme rytme ved prøvespilning.",
+      "action": "Bevar den valgte melodi. Forenkling af 14 venstrehåndsgreb er nødvendig. Afklar årstallet særskilt i stedet for at overføre instrumentalnodens årstal ukritisk."
+    },
+    {
+      "number": 11, "title": "Julen har bragt velsignet bud", "page": 14,
+      "melody_status": "Valideret tone-/rytmeforløb; tekstfejl",
+      "source": "xx-julenharbragt.pdf",
+      "source_note": "Spillefolk xx-julenharbragt, HTML revideret 24.12.2017, D-dur, side 1. Alle 70 angreb matcher efter fradrag af MIDI-filens indledende tomme takt og flytning af melodien en oktav op. Uafhængig kontrol af fraser/tekst: A.P. Berggreen 1853 hos KB, nr. 36, trykt side 39 (PDF-side 60), G-dur. MusikOnline-udgaven nævnt i projektet blev ikke identificeret.",
+      "finding": "Tone-/rytmeforløbet svarer til Spillefolk, men hæftet mangler de nødvendige melodibuer til teksten. På PDF-side 14 står 'Gre-' allerede i takt 8, hvor kilden afslutter 'sjunge'; 'Grenen' skal begynde i takt 9. Teksten slutter før melodiens sidste toner. Det er ikke en fejl i antallet af toner, men i fordelingen af 66 tekstled på 70 angreb.",
+      "lyrics": "Fire ekstra melodiangreb kræver korrekt melismatik. Kontroller fra takt 7 og resten af verset mod en vokal kilde; behold ordgrænser og optakter. Hele melodien ligger A4-H5, én oktav over Spillefolk-udgaven.",
+      "action": "Ret tekstunderlægningen ud fra den vokale kilde uden at fjerne korrekte meloditoner. Vurdér lavere højrehåndsregister og omskriv 14 venstrehåndsgreb."
+    },
+    {
+      "number": 12, "title": "Søren Banjomus", "page": 15,
+      "melody_status": "Afvigelser fundet",
+      "source": "xx-szzrenbanjomus.pdf",
+      "source_note": "Spillefolk xx-szzrenbanjomus, revideret 18.12.2021, A-dur/2/4, side 1, melodilinjen og de to slutninger. Den angivne Warner/Brandenburg-indspilning er ikke aflyttet i denne gennemgang; den kan derfor ikke bruges som belæg for at kalde hæftets variant 'kanonisk'.",
+      "finding": "Allerede takt 1, sidste sekstendedel, står A3 mod kildens C#4; takt 2 står C#4-E4-C#4 mod F#4-G#4-F#4. Talrige senere toner og rytmer afviger. Under fixed c' giver bare b H4, mens b, er H3; den blanding skaber flere spring i hæftet. Kildens alternative slutning og anvisning for sidste gennemgang findes ikke som fuldt noterede forløb i hæftet.",
+      "lyrics": "103 tekstled til 108 angreb uden melodibuer. Allerede 'Hør på' forskydes omkring takt 4-5, og tekstens slutord når ikke til satsens slutning. Familien synger desuden to vers og en særskilt slutning, som kræver en tydelig formplan.",
+      "action": "Transskriber melodi og tekstunderlægning på ny fra den valgte version. Skriv omkvæd, vers og sidste slutning med gentagelsesanvisninger. Krydstjek derefter med den navngivne indspilning før godkendelse. Slutakkorden i takt 32 er for stor til niveauet."
+    },
+    {
+      "number": 13, "title": "Dejlig er jorden", "page": 16,
+      "melody_status": "Toner matcher; frasering og afslutning afviger",
+      "source": "commons-13.png",
+      "source_note": "Wikimedia: Dejlig er jorden.png, C-dur, og Spillefolk xx-dejligerjorden, revideret 22.12.2022, side 1. Begge sammenlignes i D-dur ved +2 halvtoner.",
+      "finding": "Alle 42 tonehøjder og starttider matcher Spillefolk. Sidste D står som punkteret halvnode + fjerdedelspause i stedet for en helnode. Kildeudgavens vokalbuer er ikke medtaget i den aktuelle melodi, så den mekaniske tekstplacering kan ikke bruges som fraseringskontrol.",
+      "lyrics": "37 tekstled til 42 melodiangreb. Den kunstige puls skjuler de nødvendige melismer, bl.a. ved ord, som synges over flere toner.",
+      "action": "Sæt teksten direkte på melodien med dokumenterede melismer. Dokumentér slutpausen som et valgt åndedræt eller gendan helnoden. Forenkling af fire venstrehåndsgreb er nødvendig."
+    },
+    {
+      "number": 14, "title": "Nu er det jul igen", "page": 17,
+      "melody_status": "Afvigelser fundet",
+      "source": "14-nodedyrene.pdf",
+      "source_note": "Nodedyrene, NuDetJulIgen, G-dur/3/4, side 1, uden dateret udgave; PDF/MIDI hentet 16.11.2026. Østjydernes G-dur-node er en kortere, rytmisk anderledes spillemandsvariant med gentagelser. Julestads-noden nævnt i projektet er ikke verificeret som konkret fil.",
+      "finding": "I takt 8 gentager hæftet en klingende D-halvnode, hvor Nodedyrene har pause efter den foregående frase. Takt 10 udvider ikke den gentagne C-tone som i kilden, og fra takt 11 bliver rækkefølge og placering af flere toner forskellige. Begge har 39 klingende angreb, men kun 27 matcher i tone og starttid. Hele slutfrasen er forskudt; forskellen er ikke dokumenteret af den kilde, projektet påstår at følge.",
+      "lyrics": "39 tekstled/pladser, men den ekstra tone synges som optakt 'Nej' i hæftets takt 8. Det passer ikke til Nodedyrenes pause og tekststart. Ens antal stavelser er ikke tilstrækkelig godkendelse.",
+      "action": "Vælg én navngiven sanglegsversion og tilpas både melodi, tekststart, gentagelser og slutning til den. Klavergrebene er inden for en oktav; prøvespil ved fjerdedel = 180 før endelig tempomærkning."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+/build/
+/tmp/
+__pycache__/
+*.pyc
+/output/archive/
+/output/source/*.zip

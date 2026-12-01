@@ -1,0 +1,8 @@
+OK: 14 complete LilyPond piano sources, 14 vector scores and 14 two-hand MIDI files
+OK: 8 corrected songs attach lyrics directly to the audible melody
+OK: 10.5 pt lyrics, with one 9.5 pt S�ren Banjomus exception, and mirrored 22/14 mm binding margins
+OK: grand staff with right hand, left hand and acoustic-piano MIDI
+OK: 17 A4 pages; only Sikken voldsom has an intentional continuation page
+
+Exit code: 0
+Warnings: missing optional fontTools for PDF font parsing.

@@ -1,0 +1,1159 @@
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!-- Cookie Consent Component (CCC) - START in head - from https://github.com/magenta-aps/cookie-consent TG-2020-11-25 --> 
+<script type='text/javascript' src='../cookie-consent-magenta/fhs-cookie-consent-config_da.js?ver=1008'></script>
+<link rel='stylesheet' href='../cookie-consent-magenta/fhs-cookie-consent-theme-udenfor-wordpress-visnode.css?ver=1008'>
+<script type='text/javascript' defer src="../cookie-consent-magenta/cookie-consent.js?ver=1008"></script>
+<!-- Cookie Consent Component (CCC) - END end in head --> 
+
+
+<title>Søren Banjomus</title>
+<script LANGUAGE="JavaScript">
+
+function lukSoeg(){ //TG-2024-07-23: Rewritten
+//	if(confirm('Tryk på genopfrisk for at få søg igen. \n Vil du lukke søgevinduet?')){ 
+//	Old code was her
+//	}
+	
+	let SoegVindueBtn=document.getElementById('SoegVindueBtn'); 
+	let LastTunes=document.getElementById('LastTunes');
+	let messageShownAboutContinueCheckingYourIpAddress = ((lastConsentStatus===1) && (totalIntervalDelayTime>maxTotalIntervalDelayTime));   
+
+	if((LastTunes.style.visibility=='hidden') || (messageShownAboutContinueCheckingYourIpAddress)){
+		LastTunes.style.visibility='visible'
+		SoegVindueBtn.innerHTML=yesToSoegVindueBtn;
+		//Turn on the CheckKey interval functionality
+		doTheGetNewList(); //Required, otherwise the user will not immediately see a response.
+		if(lastConsentStatus===1) { //Turn on the interval functionality but only when the user has answered "Yes" to cookie-content
+			totalIntervalDelayTime=0;
+			currentIntervalDelayTime = intervalDelayTime;
+			setupRunningCheckKeyByInterval();
+		}	
+		userStopOfCheckKeyInterval=false;
+		intervalIsRunning = true;
+	} else {
+		LastTunes.style.visibility='hidden'
+		SoegVindueBtn.innerHTML=noToSoegVindueBtn;
+		LastTunes.innerHTML="<p>&nbsp;<p>";   //Kan også laves sådan: $('#LastTunes').html("<p>&nbsp;<p>"); 
+		//Stop the CheckKey interval functionality
+		clearInterval(intervalIdForCheckKey);
+		userStopOfCheckKeyInterval=true;
+		intervalIsRunning = false;
+	}
+}
+
+function ChangePolska(e){
+Vaerdier=e.split("-");
+Pols1=document.getElementById("pols1");
+Pols2=document.getElementById("pols2");
+Pols3=document.getElementById("pols3");
+styrke1=document.getElementById("Styrke1");
+styrke2=document.getElementById("Styrke2");
+styrke3=document.getElementById("Styrke3");
+switch(e){
+case "3-3-2":
+  styrke1.value=100;
+  styrke2.value=100;
+  styrke3.value=80;
+break;
+case "85-135-95":
+  styrke1.value=80;
+  styrke2.value=100;
+  styrke3.value=75;
+break;
+case "90-135-95":
+  styrke1.value=90;
+  styrke2.value=110;
+  styrke3.value=85;
+break;
+default:
+  styrke1.value=90;
+  styrke2.value=100;
+  styrke3.value=85;
+}
+Pols1.value=Vaerdier[0];
+Pols2.value=Vaerdier[1];
+Pols3.value=Vaerdier[2];
+if(Vaerdier.length>4){;
+  styrke1.value=Vaerdier[3];
+  styrke2.value=Vaerdier[4];
+  styrke3.value=Vaerdier[5];
+};
+}
+function StopPolska(key){;
+ Myaudio=document.getElementById("myaudio");
+   Myaudio.src='' ;
+}
+function PlayPolska(){;
+	Pols1=document.getElementById("pols1");
+   e1=Pols1.value ;
+	Pols2=document.getElementById("pols2");
+   e2=Pols2.value ;
+	Pols3=document.getElementById("pols3");
+   e3=Pols3.value ;
+	S1=document.getElementById("Styrke1");
+   s1=S1.value ;
+	S2=document.getElementById("Styrke2");
+   s2=S2.value ;
+	S3=document.getElementById("Styrke3");
+   s3=S3.value ;
+   Inst=document.getElementById("instrument");
+   INSTRUMENT=Inst.value ;
+	TheMel="midi/PolskaConverter.php?T1="+e1+"&T2="+e2+"&T3="+e3+"&key=xx-szzrenbanjomus&S1="+s1+"&S2="+s2+"&S3="+s3+"&inst="+INSTRUMENT;
+init(TheMel,'xx-szzrenbanjomus','','','','da', '','1','', '',true,true );
+}
+
+var lan='da';
+var file = 'xx-szzrenbanjomus';
+var TheKey = 'xx-szzrenbanjomus';
+
+
+var Playing=false;
+function SpilMelodi(TheMel)
+{
+if(Version!=''){
+  Mels=TheMel.split('.');
+  TheMel=Mels[0]+'_'+Version+'.'+Mels[1];
+}
+Playing=!Playing;
+if(Playing){
+AudioPlay.src= TheMel ;
+AudioPlay.play()} else  {
+AudioPlay.src='';}
+}
+</script>
+<link rel="stylesheet" href="../FH.css">
+<meta http-equiv="X-UA-Compatible" content="requiresActiveX=true" />
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<!-- <link rel="stylesheet" type="text/css" href="player.css"> -->
+<!-- <script id=MainScript  src="player.js" type="text/javascript"></script>
+-->
+ <script src="/js/midi.js-master/js/MIDI/AudioDetect.js" type="text/javascript"></script>
+ <script src="/js/midi.js-master/js/MIDI/LoadPlugin.js" type="text/javascript"></script>
+ <script src="/js/midi.js-master/js/MIDI/Plugin.js" type="text/javascript"></script>
+ <script src="/js/midi.js-master/js/MIDI/Player.js" type="text/javascript"></script>
+
+ <script src="/js/midi.js-master/js/Widgets/Loader.js" type="text/javascript"></script>
+ <!-- <script src="/js/midi.js-master/js/Window/Event.js" type="text/javascript"></script> -->
+ <script src="/js/midi.js-master/js/Window/DOMLoader.XMLHttp.js" type="text/javascript"></script>
+ <!-- jasmid package -->
+ <script src="/js/midi.js-master/inc/jasmid/stream.js"></script>
+ <script src="/js/midi.js-master/inc/jasmid/midifile.js"></script>
+ <script src="/js/midi.js-master/inc/jasmid/replayer.js"></script>
+ <!-- extras -->
+ <script src="/js/midi.js-master/inc/Base64.js" type="text/javascript"></script>
+ <script src="/js/midi.js-master/inc/base64binary.js" type="text/javascript"></script>
+<script language="javascript">
+
+
+var IsMidMp3=true;
+var MidMp3File='mid/midmp3/xx-szzrenbanjomus.mp3?t=1639864562';
+var isIe=false;
+	
+</script>
+
+<script id=MainScript  src="FHSPlayer.js?ft=1645299397" type="text/javascript"></script>
+
+<script language="javascript">
+var cntMarker=1;
+var Version='';
+var TaktTid=0;
+var taktTimeout;
+var TidAvg=500;	
+var isSVG=false;
+var andenStemme = 0 
+isSVG=true 
+// Update $_SESSION['andenstemme'] med 1 for første stemme og 2 for andenstemme når brugeren skifter mellem 1. og 2. stemme-nodevisning
+// via link som har onclick='AndenStemme(1)' eller onclick='AndenStemme(2)'.
+var xhttp = new XMLHttpRequest();
+
+xhttp.onreadystatechange=function() {
+	//console.log ("this.readyState=",this.readyState," this.status=",this.status)
+    if (this.readyState == 4 && this.status == 200) {
+		location.reload(); 
+    }
+};
+  
+function AndenStemme(Type){
+	//console.log ("Type=",Type)
+	xhttp.open("GET", 'setAndenStemme.php?type='+Type, true);
+	andenStemme=Type
+	xhttp.send();
+	//location.reload(); //TG-2022-02-18: Commented out and replaced by the above xhttp.onreadystatechange=function() 
+}
+
+var winH
+var winW
+var MenuSkjul
+var jQuery;
+var latestOnIP='xx-szzrenbanjomus';
+function MeasWidth(){
+var bl1;
+
+
+bl1=document.getElementById("Noden")
+TheRel=parseInt(bl1.height)/parseInt(bl1.width)	
+//width="800" height="515"
+//width="795" height="469"
+if (parseInt(navigator.appVersion)>3) {
+
+ if (navigator.appName=="Netscape") { 
+  	winW = parseInt(window.innerWidth);  
+  	winH = parseInt(window.innerHeight); 	
+
+ }
+ if (navigator.appName.indexOf("Microsoft")!=-1) {
+  	winW = parseInt(document.body.offsetWidth);
+  	winH = parseInt(document.body.offsetHeight);
+
+
+
+	//LayMenu.style.height=winH-175
+	
+ }
+ }
+	if(winW<600){
+	
+	bl1.width=400
+	bl1.height=parseInt(400*TheRel)
+	}
+	//width="427" height="570"
+
+}
+
+
+function Variation(e){
+Nod=document.getElementById("Noden");
+Midi=document.getElementById("MidiFil");
+PdfFil=document.getElementById("PdfFil");
+hoerMidi=document.getElementById("hoerMidi");
+
+//id=hoerMidi onclick=\"init('$FileLink','$TheKey','$prikker','','','$lan', '','$hast','$A_punkt', '$B_punkt',true,false )
+for( i=0;i<10;i++){
+	r=document.getElementsByClassName('var'+i);
+	if(r[0])	r[0].style.fontWeight='normal'
+}
+
+r=document.getElementsByClassName('var'+e);
+if(r[0]) r[0].style.fontWeight='bold'
+try{
+	MidMp3Link=document.getElementById("MidMp3Link");
+	//if(e==0){
+		
+		hoerMidi.setAttribute( "onClick", "init('mid/midmp3/xx-szzrenbanjomus.mp3','xx-szzrenbanjomus','','','','da', '','1','', '',true,false )")
+	
+	
+		MidMp3Link.href="mid/midmp3/xx-szzrenbanjomus.mp3";
+	/*}	else {
+		console.log(hoerMidi.onclick)		
+		hoerMidi.setAttribute( "onClick","init('mid/midmp3/xx-szzrenbanjomus_"+e+".mp3','xx-szzrenbanjomus','','','','da', '','1','', '',true,false )")
+			console.log(hoerMidi)
+			console.log(hoerMidi.onclick)
+		MidMp3Link.href="mid/midmp3/xx-szzrenbanjomus_"+e+".mp3";	
+	
+	} */
+	NotIE1=document.getElementById("isNotIE1");
+	if(e==0){
+  		NotIE1.href="mp3/xx-szzrenbanjomus.mp3";
+		
+	}
+	else {
+		NotIE1.href="mp3/xx-szzrenbanjomus_"+e+".mp3";
+	}	
+}
+catch(p) {
+
+}
+if(e==0){
+	Version='';
+	if(isSVG){
+		Nod.src="svg/xx-szzrenbanjomus.svg";
+	} else {
+		Nod.src="gif/xx-szzrenbanjomus.gif";
+	}
+	Midi.href="mid/xx-szzrenbanjomus.mid";
+	PdfFil.href="pdf/xx-szzrenbanjomus.pdf";
+
+	
+} else {
+	Version=e;
+
+
+
+if(andenStemme==2){
+
+		Nod.src="gif/2stemme/xx-szzrenbanjomus_"+e+".gif";
+		
+	PdfFil.href="pdf/2stemme/xx-szzrenbanjomus_"+e+".pdf";
+} else {
+	Nod.src="gif/xx-szzrenbanjomus_"+e+".gif";
+}	
+	Midi.href="mid/xx-szzrenbanjomus_"+e+".mid";
+	PdfFil.href="pdf/xx-szzrenbanjomus_"+e+".pdf";
+	}
+
+} // End of function Variation()
+
+function checkValue(e){
+	if(e.value>127) {
+		e.value=90;
+		alert("v&aelig;rdien er for stor")
+	}
+	if(e.value<1){
+		e.value=90
+		alert("v&aelig;rdien er for lille")
+	}
+
+}
+
+function VisMenu(){
+	//LayMenu=document.getElementById('layMenu');
+	//LayMenu.style.visibility='visible';
+	//LayMenu.innerHTML='<a href="http://spillefolk.dk">Forside</a> | <a href=visnode.php?key=xx-szzrenbanjomus target=node>Kun noden</a> | <a href="http://spillefolk.dk/nodesamling/listnode.php?Sidste=SQL" >Sidste s&oslash;gning</a> | <a href=findnode.php >Ny s&oslash;gning</a>  | <a href="http://spillefolk.dk/nodesamling/stats/ShowDetails.php?IP=212.130.111.195">Mine spillede melodier</a> | <a href=http://spillefolk.dk/nodesamling/findreplist.php>Repertoirelister</a>'
+	//MenuSkjul=setTimeout("Skjul()",6000);
+}
+function SkjulMenu(){
+//MenuSkjul.clearTimeout();
+//MenuSkjul=setTimeout("Skjul()",6000);
+
+}
+function Skjul(){
+	//LayMenu=document.getElementById('layMenu');
+	//LayMenu.innerHTML='';
+	//LayMenu.style.visibility='hidden';
+}	
+
+function initvisnode(){
+jQuery=$;
+}
+
+function ChangeBox(e){
+SkiftAuto= $('#chkGoto').is(":checked");
+	if(SkiftAuto){
+		window.location.href='visnode.php?key='+latestOnIP+'&skift=1'
+	}
+
+}
+function ImgResize(that,Key,page){
+
+	evt="";
+	
+	h=that.clientHeight;
+	w=that.clientWidth;
+	
+	if(MyAudio){
+		if(MyAudio.duration > 0 && !MyAudio.paused){
+			console.log('Playing')
+			w=that.clientWidth+134;  //adding width of player
+		} else {
+			w=that.clientWidth;
+		}
+	
+	}
+	
+	 //document.body.style.zoom = "120%";
+	 var debug;
+	
+	picAspect=h/w
+	
+	if(window.visualViewport){	
+		H=window.visualViewport.height
+		W=window.visualViewport.width	
+	} else {	
+		H=window.innerHeight
+		W=window.innerWidth
+		
+	}
+		
+
+	
+	winAspect=H/W
+	if(picAspect>winAspect){
+		debug='pic'
+		zoomPct=(H/h)*98
+	} else {
+		zoomPct=(W/w)*98
+	debug='win'
+	}
+	console.log( 'Z:'+zoomPct+'h:'+h+ ' w:'+w +' H:'+H+' W:'+W + "deubg:"+debug  )
+
+	document.body.style.zoom = zoomPct +"%";
+	
+	window.location.href='#nodetop'+page;
+	const TheDiv=document.getElementById('fixInfo');
+	TheDiv.style.left='3px'
+
+   CalcTakt();
+
+}
+function CalcTakt(){
+ 
+		 //var TaktTid=0;
+		 //T
+		 const TheDiv=document.getElementById('fixInfo');
+		 const d = new Date();
+		 let BPM
+		 let afVig
+		 nytid=d.getTime();
+		 if(nytid-TaktTid>2000){
+		 	TaktTid=nytid;
+		 } else{
+		 	clearTimeout(taktTimeout)
+		 	alpha=0.2
+			Delta=nytid-TaktTid;
+			afVig=parseInt(((Delta-TidAvg)/TidAvg)*1000)/10
+			
+			
+			TidAvg=TidAvg + alpha*(Delta-TidAvg)
+				
+			BPM=60000/TidAvg
+			console.log(TidAvg,"ms,  BPM:", BPM, " AFVig:",afVig, "%");
+			TaktTid=nytid;
+			
+			TheDiv.style.visibility='visible'
+			TheDiv.innerHTML='<b>'+parseInt(BPM)+" BPM</b>";
+			
+			
+			taktTimeout=window.setTimeout(hideDiv,20000 );
+			TaktTid=nytid;
+		 }
+
+}	
+
+//TG-2024-07-11 to 07-26: Simple forbedringer af CheckKey-interval-funktionaliteten
+
+//The CheckKey interval functionality. Short name: The interval functionality.  
+//-----------------------------------
+//Declare later needed variables and functions regarding the CheckKey interval functionality 
+//that updates the list of latest played sheet music on the IP address of the user. 
+//The rules for starting the interval functionality is documented in the function initme(), 
+//as it is the place where interval functionality "setupRunningCheckKeyByInterval()" is initiated.  
+
+var intervalIdForCheckKey;
+var intervalIsRunning = false; //Used to control unexpected behaviour of the EventListener for "visibilitychange".
+var loggedInOnWp=false; //To adjust the interval time. Logged on users get shorter interval time.
+//console.log('loggedOnWp=' + loggedInOnWp);
+
+//Set initially a long delay (in milliseconds). (The original delay time was 4200, and it was not modified).
+var intervalDelayTime = 5000; 
+if (loggedInOnWp) {
+	intervalDelayTime = 4000; 
+}
+//Delaytime
+//4000 gives 15 intervals per minute. Logged on users.
+//5000 gives 12 intervals per minute. Logged on users after extension facter 1.
+//5000 gives 12 intervals per minute. Not logged on users.
+//6250 gives 9.6 intervals per minute. Not logged on users after extension facter 1.
+//6000 gives 10 intervals per minute.
+//7500 gives  8 intervals per minute. 
+
+
+//The total interval delay time since start is measured. The time is only measured on the running active browser tab.
+//It is used to decide when to add a delay extension factor due to no activity for a long time on the same ip-address, or when to
+//do a permananet stop of the interval functionality.
+//The count is reset to 0 each time new activity has been detected, or when the user has turned off and hereafter on to "Hide/show last played ...".
+var totalIntervalDelayTime=0; // In milliseconds. 	
+var totalIntervalDelayTimeLevel_1=360000;//  6 minutes ( 6*60*1000).
+var maxTotalIntervalDelayTime=600000;    // 10 minutes (10*60*1000).
+
+//Totally 138 intervals in 10 minutes for logged on users.
+//4.00 seconds delaytime results in 90 intervals on 6 minutes.
+//5.00 seconds delaytime results in 48 intervals on 4 minutes.
+
+//Totally 110.4 intervals in 10 minutes for not logged on users.
+//5.00 seconds delaytime results in 72.0 intervals on 6 minutes.
+//6.25 seconds delaytime results in 38.4 intervals on 4 minutes.
+
+//Debug lines:
+//totalIntervalDelayTimeLevel_1=12000;//  12000 = 12 seconds. 3*4000.
+//maxTotalIntervalDelayTime=30000;    // 30000 = 12 seconds + 18 seconds (3*6000).  
+
+//Interval time extension factor to be used when a no new sheet music key is registered as added on the same IP-address for some time.
+var intervalDelayExtensionFactorLevel_1 = 1.25; //Used when no new activity detected for TimeLevel_1. currentIntervalDelayTime becomes 5000 or 6250.
+var usingIntervalDelayExtensionFactorLevel_1 = false; //True when the level_1 extension has been activated 
+
+//Current delaytime. Is later modified by a delay extension factors as specified above.
+var currentIntervalDelayTime = intervalDelayTime; 
+
+
+//Rules for temporarily stopping the interval functionality: 
+//1) The interval functionality is stopped temporarilly when visnode.php is not on the active browser tab, 
+//and it is restored when it again becomes the active browsertab. This is done by the EventListener for "visibilitychange".
+//2) The interval functionality is stopped temporarilly when the user chooses not to see the list of latest played sheet music. 
+//I.e. when the user clicks at the button "Hide ..." above the list. See the function lukSoeg().
+var userStopOfCheckKeyInterval=false;
+
+//Set the button text for the button that switch on/off the list of recent notes shown on the ip address
+var yesToSoegVindueBtn='Skjul sidst spillede noder på min ip-adresse';
+var noToSoegVindueBtn='Vis sidst spillede noder på min ip-adresse';
+
+//Set the text displayed to the user when no new sheet music have been detected on the ip address for maxTotalIntervalDelayTime.
+var noActivityStopText='<p style="text-align: left; font-weight: normal;">I lang tid er der ikke blevet set andre<br>noder på din ip-adresse.<br><br>Vælg ”Vis sidst spillede noder på min ip-adresse”<br>for fortsat at lede efter nye nodeopslag.</p>';
+
+//In initme() the ihe interval functionality will only be started if the user has given cookie-consent "Yes" regarding
+//saving the IP address and allow embedded Youtube video.
+//lastConsentStatus===-1 The user has not answered. 
+//lastConsentStatus===1  The user has answered "Yes".
+//lastConsentStatus===0  The user has answered "No".
+//Set the text that informs about the consequence of no to cookie-consent.
+var informationTextAboutNoCookies='<div style="font-weight: normal;">Listen opdateres ikke automatisk,<br>og dine melodier tilføjes ikke, da<br>du har valgt nej til cookies.</div>';
+
+
+//This function informs about the consequence of no to cookie-consent. Also used in initme().
+function tellAboutNoCookies(){
+	let LastTunes=document.getElementById('LastTunes');
+	LastTunes.innerHTML+=informationTextAboutNoCookies; 
+}
+
+//This function gets a new html-ready list of recently played sheet musiv on the user's IP address.
+//The function is also used later at the cookies-consent stuff.
+function doTheGetNewList(Skift=0){ 
+	$.post('../Nodesoeg/CheckKey-update.php',{ 	//2024-07-13: Use CheckKey-update.php instead of CheckKey.php to make Website statistics easier to follow.	
+	whereto:"getNewList",
+	antal:10,
+	SkiftAuto:0,  //skift har aldrig virket
+	loggedInOnWp:loggedInOnWp,
+	}).done(function( data,suc ) {		
+		//Opdater tabel med "Sidst spillede melodier"
+        //
+		$('#Mine5').html(data);
+		if(lastConsentStatus!==1) { 
+			tellAboutNoCookies();
+		}	
+	})
+}
+
+//This function checks whether new sheet music has been shown on the users IP address, and updates the list of last played sheet music if new is added.
+//The function does first the CheckKey-pre-check------.php () and hereafter CheckKey-update.php when new sheet music has been shown on the users IP address.
+function updateListOfLatestSheetMusicIfNewIsAdded() {
+	let preCheckNname ="";
+	SkiftAuto= $('#chkGoto').is(":checked");
+	//Skift=0; //TG-2025-06-19: Why is this statement commented out. It was not commented out in visnode.php date 2024-07-29.
+			   //Later where "if(Skift==1)"is used it needs to be defined. I have therefore added the next line: 
+	let Skift;
+	if(SkiftAuto) Skift=1;
+	if (loggedInOnWp) {
+		preCheckName ="CheckKey-pre-check-user.php";
+	} else {
+		preCheckName ="CheckKey-pre-check-guest.php";
+	}
+
+	totalIntervalDelayTime+=currentIntervalDelayTime;
+//	$.post('../Nodesoeg/CheckKey-pre-check.php',{
+	$.post('../Nodesoeg/' + preCheckName,{
+			whereto:"checkSearch",
+		key:'xx-szzrenbanjomus',
+		SkiftAuto:0   //skift har aldrig virket
+	}).done(function( data,suc ) {
+		//alert(data+' '+suc)
+		if(latestOnIP!=data){
+			//Handle detection of later added sheet music key on the same IP-address.
+			if(Skift==1){
+				window.location.href='visnode.php?key='+data+'&skift=1'
+			}
+			latestOnIP=data;
+			//Make the CheckKey-update.php stuff to show the later added sheet music keys found on the same IP-address.
+			doTheGetNewList(Skift); 
+			//Resets the time count for deciding when to stop the interval functionality.
+			totalIntervalDelayTime=0;
+			//Resets the currentIntervalDelayTime.
+			currentIntervalDelayTime = intervalDelayTime;
+
+			//Til Ole: 
+			//Jeg tror at det er her at man kan lægge et tjek ind for at se om andre "devices" eller andre browsere eller andre brugere 
+			//gemmer ip-statistik fra noder set på samme ipadresse.
+		}
+	})
+
+	//console.log('currentIntervalDelayTime:' + currentIntervalDelayTime);
+
+	//Decide a delay extension factor should be added due to no activity for a long time on the same ip-address, 
+	//or when to do a permananet stop of the interval functionality.
+
+	//Use intervalDelayExtensionFactorLevel_1 when appropriate. For the time being after no activity in 6 minutes.
+	if(!(usingIntervalDelayExtensionFactorLevel_1) && totalIntervalDelayTime>totalIntervalDelayTimeLevel_1) {
+		clearInterval(intervalIdForCheckKey);
+		intervalIsRunning = false;
+		usingIntervalDelayExtensionFactorLevel_1 = true;
+		//for positive numbers ~~ "double tilde" is faster alternative to Math.floor(). Handles only positive 32 bit values. 
+		currentIntervalDelayTime= ~~(intervalDelayTime*intervalDelayExtensionFactorLevel_1); 
+		setupRunningCheckKeyByInterval(); //Updates totalIntervalDelayTime.
+		//console.log('Level_1 currentIntervalDelayTime:' + currentIntervalDelayTime);
+	}
+
+	//Stop the interval functionality when no later added node keys are found on the same IP address for 7 minutes.
+	if(totalIntervalDelayTime>maxTotalIntervalDelayTime) {
+		clearInterval(intervalIdForCheckKey);
+		intervalIsRunning = false;
+		SoegVindueBtn.innerHTML=noToSoegVindueBtn;
+		LastTunes.innerHTML=noActivityStopText;
+	}
+}
+
+//This function sets up the interval functionality.
+function setupRunningCheckKeyByInterval() {
+	intervalIdForCheckKey=window.setInterval(function(){
+		updateListOfLatestSheetMusicIfNewIsAdded();
+	},currentIntervalDelayTime); // Delaytime in milliseconds between the interval function runs.
+	intervalIsRunning = true;
+}
+
+
+function initme(){ 	
+
+
+	//setTimeout("VisMenu()",300);
+	//MenuSkjul=setTimeout("Skjul()",2000);
+/*
+//Markers for undervisning
+	document.getElementById('Noden').addEventListener("click", function(e){
+	cntMarker++;
+    if(cntMarker>2) cntMarker=1;
+   	TheMarker=document.getElementById('Marker'+cntMarker)
+	TheMarker.style.left= e.pageX;
+	TheMarker.style.top=e.pageY;
+
+   
+});
+*/
+   andenStemme=0 
+
+	var fixInfo=document.getElementById('fixInfo');
+		fixInfo.addEventListener('click',function(){
+		fixInfo.style.visibility='hidden';
+	})
+
+
+	//TG-2024-07-11 to 07-24: Flere tilføjelser til projektet "Simple forbedringer af CheckKey-interval-funktionaliteten".
+
+	//Note: initme() is called after the cookie-consent-stuff is handled at the buttom of the html body tag.
+	//Therefore we have knowledge about the cookie-consent settings ready here.
+	//And as we also know whether the user is logged in, we can decide the initial speed af the interval function and other things.
+	//console.log('initme() is run.');
+
+	//==================================================================================
+	//Set up the interval functionality that updates the list of last shown sheet music 
+	//on the same IP address that the user is on.
+	//The setinterval function runs at a specified delay. 
+	//First CheckKey-pre-check-user.php or CheckKey-pre-check-guest.php is run to detect if new sheet music keys have been added, and hereafter CheckKey-update.php is run if new sheet music has been shown on the users IP address.
+	//==================================================================================
+
+	//The interval functionality will only be started if the user has given consent to Youtube cookies and that we store the IP address for 30 days.
+
+	//Below an addEventListener of "visibilitychange" is also aded. 
+	//It takes care of stoppng the interval functionality on not active browser tabs.
+	//And restart it again when the tab becomes active.
+
+	//See further details about the ChecKey interval functionality where the function setupRunningCheckKeyByInterval() is declared abowe (outside initme()).
+	
+  	if(lastConsentStatus===1) {
+		//Turn on the interval functionality.
+		setupRunningCheckKeyByInterval();
+
+		//TG-2024-07-04: Added the Visibility control
+		// Visibility control around the old code that takes care of start and stop of interval execution of CheckKey()
+		// When the browser tab is active the interval execution will be running, and when the tab is not active it is stopped.
+		// https://developer.mozilla.org/en-US/docs/Web/API/Document/visibilityState
+		// https://javascript.plainenglish.io/detect-when-a-user-switches-tabs-using-javascript-711a6c883c99
+		
+		document.addEventListener("visibilitychange", () => {
+			let visnodeIsVisible;
+
+			//Do only handle visibilichange when the interval functionality runs.
+			if(totalIntervalDelayTime<=maxTotalIntervalDelayTime && !userStopOfCheckKeyInterval) {
+				//console.log(document.visibilityState);
+				visnodeIsVisible = document.visibilityState == 'visible';
+				if(visnodeIsVisible) {
+					if(intervalIsRunning) {
+						console.log("Note 1: The eventlistener did detected a 'visibilitychange' by a mistake. The false change is handled correctly.");
+						//Here you will end with two intervals running if setupRunningCheckKeyByInterval() is called.
+					} else {
+						setupRunningCheckKeyByInterval(); //This one sets intervalIsRunning to true;
+					}	
+					//Debug code
+					//console.log('Interval function is running ' + intervalIdForCheckKey);
+					//document.title = "CheckKey runs";
+				} else {
+					if(!intervalIsRunning)  {
+						console.log("Note 2: The eventlistener did detected a 'visibilitychange' by a mistake. The false change is handled correctly.");
+					} else {
+						//There is nothing special to take care of here.
+					}
+					clearInterval(intervalIdForCheckKey);
+					intervalIsRunning = false;
+					//Debug code
+					//console.log('Interval function is stopped ' + intervalIdForCheckKey);
+					//document.title = "CheckKey stopped";
+				}
+			}				
+		});
+
+	} else { //Same code in doTheGetNewList()
+		//An earlier "echo $findNode->Sidste5(false,10,$skift);" has made it unnecessary to call doTheGetNewList() here, because the list is already collected.
+		tellAboutNoCookies();
+	}
+	
+
+	document.addEventListener('keydown',function(e){
+	var newRate;
+	switch(e.keyCode){
+		
+			
+		case 116:
+	 	case 84: //T
+		 //var TaktTid=0;
+         //var AvgTakt=0;
+		 CalcTakt();
+		 
+		break;
+	
+	}
+	})
+	
+}
+function SkjulPolskaficator(skjul){
+	polskaSpec=document.getElementById('PolskaSpec');
+	visPolskaf=DE('VisPolskaf')
+	if(skjul){
+	polskaSpec.style.visibility='hidden';
+	visPolskaf.innerHTML="<font size=1>Show the fantastic Polskaficator again!!</font>"
+	} else {
+	polskaSpec.style.visibility='hidden';
+	visPolskaf.text='';
+	}
+}
+function hideDiv(){
+	const TheDiv=document.getElementById('fixInfo');
+	TheDiv.style.visibility='hidden'
+}
+
+</script>
+
+<style type="text/css">
+#fixInfo {
+  position: fixed;
+  left: 500px;
+  top: 50px;
+  width:120px;
+  visibility:hidden;
+  z-index:20;
+}
+.flex-container {
+    display: flex;
+
+	
+	
+	
+}
+#fri_text {
+   height:40px;
+    font-size:18pt;
+}
+.var0{
+	font-weight:bold;
+}
+.flex-child {
+    flex: 1;
+	padding:2px;
+	
+	
+
+	
+}  
+
+.flex-child:first-child {
+    margin-right: 20px;
+	border: 2px solid blue;
+	
+} 
+#layMenu {
+	position:absolute;
+	width:628px;
+	height:35px;
+	z-index:12;
+	left: 3px;
+	top: 4px;
+	
+}
+#layMenu1 {
+	position:absolute;
+	width:659px;
+	height:40px;
+	z-index:25;
+	left: 4px;
+	top: 35px;
+
+}
+
+#bottom{
+	position:absolute;
+	top:600px;
+	left:0px;
+	width:600px;
+}
+
+#Layer1 {
+	position:absolute;
+	width:130px;
+	height:68px;
+	z-index:1;
+	visibility:hidden;
+	left: 738px;
+	top: 279px;	
+}
+#playarea{
+	z-index:10;
+}
+
+#layDebugPrint {
+	position:absolute;
+	width:168px;
+	height:35px;
+	z-index:5;
+	left: 454px;
+	top: 0px;
+
+	visibility: hidden;
+}
+
+
+#SoegVindue{ /*TG-2020-12-25*/
+	text-align:right;
+}
+
+#sValues{
+ 	position:relative;
+	left:0px;
+	top:10px;
+	width:370px;
+	background-color:#eee;
+	padding:10px
+}
+
+@media only screen and (max-width: 1200px) {
+  /* For mobile phones: */
+.flex-container {
+	flex-direction:column;
+	
+}
+#SoegVindue{ /*TG-2020-12-30*/
+	width:290px;
+	text-align:left; 
+}
+#Mine5{
+	text-align:right; 
+	font-size:14px;
+	font-weight: bold;
+}
+#sValues{
+	position:relative;
+	top:-200px; /* TG-2020-12-30 Ændret fra -300 til -200 herved sidder det grå søgefelts resultat ikke oppe på noden på mobiltelefoner */
+	left:300px;
+	width:370px;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.stroke-dotted {
+  opacity: 0;
+  stroke-dasharray: 4,5;
+  stroke-width: 1px;
+  transform-origin: 50% 50%;
+  animation: spin 4s infinite linear;
+  transition: opacity 1s ease, 
+              stroke-width 1s ease;
+}
+.stroke-solid {
+  stroke-dashoffset: 0;
+  stroke-dashArray: 300;
+  stroke-width: 4px;
+  transition: stroke-dashoffset 1s ease, 
+              opacity 1s ease;
+}
+
+.icon {
+  transform-origin: 50% 50%;
+  transition: transform 200ms ease-out;
+}
+
+// Hover
+#svgplay:hover {
+  .stroke-dotted {
+    stroke-width: 4px;
+    opacity: 1;
+  }
+  .stroke-solid {
+    opacity: 0;
+    stroke-dashoffset: 300;
+  }
+  .icon {
+    transform: scale(1.05);
+  }
+}
+
+
+
+
+#svgplay {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateY(-50%) translateX(-50%);
+}
+
+
+
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body  STYLE="font-family: arial" onload="initme()" >
+
+		<div id="TMenu1" class="noPrint" style="position:absolute;top: 0px;left: 0px;width: 30px;height: 1px;visibility:hidden;z-index:30">
+		<a href="#"  onclick="ShowMenu()" ondblclick="document.getElementById('TMenu1').style.visibility='hidden'" title="KLIK på denne kanap for menu. DOBBELT KLIK for at få (burger-)knappen til at forsvinde">
+		<img src="/img/Menu.png" /></a>
+		</div>
+		<div id="VMenu" style="position:absolute;top:20px;left:35px;width:20px;visibility:hidden;z-index:30">
+		<img src="/img/KlikHer.png"  />
+		</div>
+		<div class="noPrint" id=SMenu style="visibility:visible;position:absolute;top: 0px;left:26px;width:700px;height:50px;z-index=50" >
+		<ul class="menuUL" >
+		    <li   class="MenuLi" style="float: left;" ><a  href="/?lang=da"  class="aMenu" style="color:#FFFFFF" >Forside</a></li>  <li   class="MenuLi" style="float: left;" ><a  href="/nodesamlingen/?lang=da"  class="aMenu" style="color:#FFFFFF" >Find node</a></li>  <li style="float: left;"><a   class="aMenu" style="color:#FFFFFF;"  href="/nodesamling/RepListe_Lister/index.php" target="_blank" >Repertoire lister</a></li>		
+		
+		</ul>
+		
+		
+		</div>
+		<script type="text/javascript">
+		var pageWidth
+		;
+		function VisMenuen(){
+		
+			tMenu=document.getElementById('TMenu1')
+			
+		
+			tMenu.style.visibility='visible'
+		}
+		if (self==top){
+			//window.setTimeout(HideMenu,4000);
+			VisMenuen()
+						
+			
+			//setTimeout("VisBilled()",1150)
+			//setTimeout("VisBilled()",1300)	
+			//setTimeout("VisBilled()",1800)
+			//setTimeout("VisBilled()",2800)	
+			
+						} else {
+			window.setTimeout(HideMenu,200);
+		}
+		function ShowMenu(){
+		sMenu=document.getElementById('SMenu')
+			if(sMenu.style.visibility=='hidden'){
+				sMenu.style.visibility='visible';
+			}
+			else {
+				sMenu.style.visibility='hidden';
+			}
+		}
+		function HideMenu(){
+			sMenu=document.getElementById('SMenu')
+			sMenu.style.visibility='hidden';
+			
+		}
+		
+		function VisBilled(){
+		vMenu=document.getElementById('VMenu')
+	
+		if(vMenu.style.visibility=='hidden'){
+			vMenu.style.visibility='visible';
+		}
+		else {
+			vMenu.style.visibility='hidden';
+				
+		}
+		}
+		
+		function initMenu(){
+			//TopMenu.left= screen.width-100;
+		
+		}
+		
+		
+		initMenu();
+		</script>
+		<div id=BodyDiv style="position:absolute;top: 50px" >
+        <div id="fixInfo"></div>
+<div id="layDebugPrint">&nbsp;</div>
+<font size=2>	
+<audio id="AudioPlay" ></audio>
+<div id="Layer1" > </div>
+ <div id="playarea"  ></div>
+
+
+ <!--<div id="layMenu"  onmousemove="VisMenu()" onMouseOut="SkjulMenu()" ></div> -->
+
+
+
+ <div id=LayPrik>&nbsp;</div>
+ <div class="flex-container">
+  <div class="flex-child magenta" style="position:relative;">
+
+ <bgsound id=myaudio src='' >
+<a name=nodetop1></a><br><img   " id=Noden src=svg/xx-szzrenbanjomus.svg?t=1639866501 onclick="ImgResize(this,'xx-szzrenbanjomus',1)"  alt="Resize noden" ></img>
+<table width="615" border=0><tr><td ><font size=2><a href=# id=hoerMidi onclick="init('mid/xx-szzrenbanjomus.mid','xx-szzrenbanjomus','','','','da', '','1','', '',true,false ) " >&#9658; Hør MIDI</a></font></td>
+<td width="30%" align="right"><font size=2><a href='pdf/xx-szzrenbanjomus.pdf?t=1639866504' id=PdfFil title='Klik her for at hente filen. Den er p&#229 69 KB og den kan udskrives (p&#230;nt!) med programmet Adobe Acrobat Reader (som er gratis).'>PDF node</a> til print
+</td></tr><tr>
+<td ><font size=2></td></tr><tr><td></td><td align=right><a href=VisYouTube.php?key=xx-szzrenbanjomus><font size=1><b>YouTube Video</b></font></a></td></tr><tr>
+</tr><br>   | 
+<td colspan=5><font size=2>&nbsp;</td><tr><td colspan=5><font size=2><p><b>Søren Banjomus</b>  (julesang) Skille-ma-dinke dinke-du,(DK)</p>
+</td></tr><tr><td colspan=4 align="left"><font size=1><FONT SIZE=1>Node fra Folkets Hus Spillefolk: www.spillefolk.dk (Filnavn: xx-szzrenbanjomus, Lavet 18/12-2021 og sidst revideret 18/12-2021)</font></p></td><tr><td><font size=1><a href=Forkortelser.php title='List forkortelser'>Uploadet</a>:  OQ </td></tr><tr><td><font size=1><a href=Forkortelser.php title='List forkortelser'>Node</a>:  OQ, </td></tr></tr>
+<tr><td colspan=4 align="center"><font size=1><a href="skrivkom.php?id=xx-szzrenbanjomus&titel="Søren Banjomus" target="skrivkommentar" onClick="window.open('','skrivkommentar','toolbar=no,scrollbars=yes,width=380, height=480')" >Skriv kommentar til denne node</a></td></tr><tr><td colspan=4 align="center"><font size=1><a href="/nodesamlingen/"><font size=1>Tilbage til find noder</font></a> | <a href="listnode.php?Sidste=SQL" ><font size=1>Sidste søgning</font></a>
+</tr>
+<tr><td colspan=4 align="center"><font size=1><a href=visnode.php?key=xx-szzrenbanjomus&lang= ><img src=../img/da.png> <a href="visnode.php?key=xx-szzrenbanjomus&lang=sv" ><img src=../img/sv.png> <a href="visnode.php?key=xx-szzrenbanjomus&lang=en" ><img src=../img/en.png> </td></tr>
+</table>
+</font>
+ | <a href="stats/ShowDetails.php?IP=212.130.111.195"><font size=1> <b>&quot;Fritspils listen&quot;</b> (Mine spillede melodier)</FONT></a>  | <a href=midi/Tabulatur.php?key=xx-szzrenbanjomus title='her kan du se tabulatur for mundharpe eller violin'><font size=1>Tabulatur</font></a><font size=1 > | <a href=# id=hoerMidi onclick="init('mid/xx-szzrenbanjomus.mid','xx-szzrenbanjomus','','','','da', '','1','', '',true,false ) " >&#9658; Hør MIDI</a>   </font></p><input name="TheKey" id="TheKey" type="hidden" value='xx-szzrenbanjomus'><input name="IP" id="IP" type="hidden" value='212.130.111.195'></form></div><div id=layPlay></div><script>
+function SetIP(ip){
+if (confirm("Vil du sætte Spillefolks IP - Fritspils listen til " + ip)) {
+	$.post('SetIP.php',
+	{'whereto':'setip','ip':'212.130.111.195'} ,
+	function(data,success){alert('Fritspilslisten er nu flyttet til '+data+' '+success) } );
+} else {
+  txt = "You pressed Cancel!";
+}
+
+}
+</script>
+
+¨<div class="flex-child green" style="" ><p>&nbsp;</p><div id=SoegVindue><button id=SoegVindueBtn class=btn onclick="lukSoeg()">Skjul sidst spillede noder på min ip-adresse</button><div id=Mine5 ><p>Tonesøg: <a href=../Nodesoeg/Piano.php>Klaver</a> | <a href=../Nodesoeg/Violin.php>Violin</a> | <a href=../Nodesoeg/ABCSoeg.php>ABC</a> | <a href="/listen/listen.html" target=_blank ><span style="color:red;font-size:1.6em;font-weight:850" title='Den var i hvert fald ny 14. oktober  2026  &#013; OG DEN VIRKER &#013; NÅR ORKESTERET SPILLER &#013;ok det kan godt tage 10 - 40 sekunder &#010; at finde den rigtige melodi)' >Ny ver 2.00 &nbsp;</span>Spil og Find</a> <br><a href=https://www.spillefolk.dk/nodesamlingen/tips-og-tricks/sidst-spillede-melodier/ >Sidst spillede melodier</a></p ><span id="LastTunes" style="font-size:1em;"><ul></span ></ul><input id=chkGoto name="chkGoto" onclick=ChangeBox() type="checkbox"  value=""  />Gå til node ved skift<br /></div></div><div id=FriText  ><form id="fritext" action="/nodesamling/listnode.php" method="POST"><input id="KnapTryk" name="KnapTryk" type="hidden" value="Fri" /><a href="/nodesamlingen/">Find node&nbsp;</a><input type="submit" value="S&oslash;g" /><br />
+		<input id="fri_text" name="T1" size="20"  style="height:30px;font-size:18pt" type="text" value="" />  <div style="position:relative;left:0px;top:0px" > <input name="utf" type="hidden" value="utf" /><br /><input name="egn" type="hidden" value="alle" /><input type="hidden" id="danse"  name="danse" value="alle" /><div id=sValues style="background-color:#eee;padding:10px" > </div></form>
+<script>
+$('#fri_text').on('input', function(e) {
+   txtVal=$('#fri_text').val();
+   dans='alle' 
+   egn='alle' ;
+   toneart='' ;
+   MaxNode=10;
+   MaxSoeg=150;
+     $('#sValues').html('');  
+ if(txtVal.length>1){                       
+    $.post('/nodesamling/searchTxt.php', 
+    {   whereto:'txtsearch',                 
+        txtval:txtVal,                         
+        egn:egn,                         
+        dans:dans,                         
+        toneart:toneart,                         
+        MaxNode:MaxNode,                         
+        MaxSoeg:MaxSoeg,                         
+    }).done(function( data ) {                                     
+  Antal=0;  
+  str='';  
+    dataObj=JSON.parse(data)  
+	var Antal=dataObj['antal'] 
+	var keys=dataObj['keys']; 
+	var str=''; 
+	var ATitle=''; 
+	if(Antal>MaxNode){ 
+	  ATitle="&#010; * Når kun en node er funden vil du gå til noden automatisk &#010; * mindre end 10 fundne viser mini node &#010; *  10 - 150 fundne viser links    &#010; * Mere end 150 viser kun antal"; 
+		str=Antal+' fundne <a href=# onclick=alert(this.title) title="'+ATitle+'" > (ingen link)</a><br />' ; 
+	} 
+		if(Antal<MaxSoeg&&Antal>0){ 
+		   str=Antal+' Fundne noder <a href=# onclick=alert(this.title) title="'+ATitle+'" > (klik på link)</a><br /><br />' ; 
+		}    
+	    if(Antal<MaxNode&&Antal>0){	
+			str=Antal+' <a href=# onclick=alert(this.title) title="'+ATitle+'" >Fundne noder (klik på node)</a><br />' ; 
+		} 
+	    keys.forEach(function(keys,index){ 
+			Key=keys['Key']; 
+			Left=keys['Left'];
+			Top=keys['Top'];
+			title=keys['title'];
+			if(Antal<MaxNode){ 
+			     strShow= title+'<br><img  class=lillebilled id='+Key+' alt="'+Key+'" src="/nodesamling/RepListe_Lister/cropImage.php?key='+Key+'&l='+Left+'&t='+Top+'&h=85&w=200&z=1.1&txt='+title+'&color=red&fsz=5"  ></img>'; 
+			} else  { 
+				if(title==''){ 
+					strShow=Key; 
+				} else{ 
+					strShow=title; 
+				} 
+			} 
+	    if(Antal<MaxSoeg&&Antal>0){	
+			str+='<a href="/nodesamling/visnode.php?key='+Key+'" >'+strShow+'</a> <br /> ';  
+		} 
+	    })//forEach	
+	    if(Antal=='1'){ 
+		     //Tommmy syntes at dette var en dårlig ide window.location='../nodesamling/visnode.php?key='+Key; 
+		}		
+	    if(Antal=='0'){ 
+		     txt='0 noder fundet' 
+		}		
+     $('#sValues').html(str);  
+ }); //done  
+} else {;   //if Len>2 
+   txt='' 
+} 
+ }); // post  
+</script>
+</div></div></div></div> <!-- ending bodyDiv --></div><script>
+	//console.log('Cookies-consent is handled at bottum of the html body tag.');
+
+    //Cookie Consent Component (CCC) - from https://github.com/magenta-aps/cookie-consent //TG-2020-11-26
+
+	//TG-2024-07-13: I updated the description of the functionality regarding these addEventListeners.
+	//Note: These addEventListener are also called when the php-file is loaded.
+	let lastConsentStatus=-1; //For control of later interval CheckKey functionality regarding consentgiven, consentdeclined or none of these.
+	let stat_key='xx-szzrenbanjomus';
+	let stat_ip='212.130.111.195';
+
+	document.addEventListener('consentgiven', function() {
+		//alert("Consent is given!");
+		//console.log("Consent is given!");
+		$.post('visnode-gem-key-and-ip-address.php',{
+				'key': stat_key,
+				'ip': stat_ip,
+				'save_ip': 'ja' //TG-2022-01-26: Removed , 	SKAL IKKE RAPPORTERES - TJEK OM DER ER FLERE LIGNENDE
+				},
+					function(data,status){
+					if(status!='success'){ //TG-debug-kode - dvs behøves ikkke 
+						alert('Statuscheck: '+data+' '+status);
+					}
+					if(data!=='true'){
+						alert('Datacheck: '+data+' '+status);
+					}
+					doTheGetNewList(); //TG-2024-07-13: Replaces earllier code doing the same as the function.
+				}
+			)
+		if (lastConsentStatus===0) location.reload(); //TG-2024-07-13: To reset the interval CheckKey functionality
+		lastConsentStatus=1;
+	})
+
+	document.addEventListener('consentdeclined', function() {
+		// Stop scripts from saving data and clean up existing cookies/localstorage/etc.
+		//alert("Consent is declined!");
+		//console.log("Consent is declined!");
+		$.post('visnode-gem-key-and-ip-address.php',{
+				'key': stat_key,
+				'ip': stat_ip,
+				'save_ip': 'nej',	
+				},
+					function(data,status){
+					if(status!='success'){ //TG-debug - dvs behøves ikkke 
+						alert('Statuscheck: '+data+' '+status);
+					}
+					if(data!=='true'){
+						alert('Datacheck: '+data+' '+status);
+					}
+				}
+			)
+			if (lastConsentStatus===1) location.reload(); //TG-2024-07-13: To reset the interval CheckKey functionality
+			lastConsentStatus=0; 	
+	})
+
+</script>
+
+</body>
+</html>

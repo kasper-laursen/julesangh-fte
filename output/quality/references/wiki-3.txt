@@ -1,0 +1,201 @@
+{{Sang Infomation
+       | Navn = Thomas Laubs melodi
+       | Billed = Dejlig er den himmel blå TL.png
+       | Forfatter = [[Forfatter:Nikolai Frederik Severin Grundtvig| N.F.S. Grundtvig]], 1810/1853
+       | Komponist = [[w:Thomas Laub|Thomas Laub]], 1914
+       | Midi = 
+       | Ogg = [[Fil:Dejlig er den himmel blå TL.ogg|Lyt her]]
+       | Lilypond = 		
+       | violin =
+       | Link = Dejlig er den himmel blå 
+}}{{Sang Infomation
+       | Navn = C.E.F. Weyse melodi
+       | Billed = Dejlig er den himmel blå CEFW.png
+       | Forfatter = [[Forfatter:Nikolai Frederik Severin Grundtvig| N.F.S. Grundtvig]], 1810/1853
+       | Komponist = [[w:C.E.F. Weyse|C.E.F. Weyse]]
+       | Midi = 
+       | Ogg = [[Fil:Dejlig er den himmel blå CEFW.ogg|Lyt her]]
+       | Lilypond = 		
+       | violin =
+       | Link = Dejlig er den himmel blå
+}}
+{{Sang Infomation
+       | Navn = J.G. Meidells melodi
+       | Billed = Dejlig er den himmel blå JGM.png
+       | Forfatter = [[Forfatter:Nikolai Frederik Severin Grundtvig| N.F.S. Grundtvig]], 1810/1853
+       | Komponist = [[w:J.G. Meidell|J.G. Meidell]], 1846
+       | Midi = 
+       | Ogg = [[Fil:Dejlig er den himmel blå JGM.ogg|Lyt her]]
+       | Lilypond = 		
+       | violin =
+       | Link = Dejlig er den himmel blå
+}}
+
+== Den korte udgave fra 1853 ==
+Dejlig er den himmel blå, <br/>
+lyst det er at se derpå, <br/>
+hvor de gyldne stjerner blinke,  <br/>
+hvor de smile, hvor de vinke <br/>
+//: os fra jorden op til sig, :// <br/> <br/>
+
+Det var midt i julenat, <br/>
+hver en stjerne glimted mat, <br/>
+men med ét der blev at skue <br/>
+én så klar på himlens bue <br/>
+//: som en lille stjernesol, :// <br/> <br/>
+
+Når den stjerne lys og blid <br/>
+sig lod se ved midnatstid, <br/>
+var det sagn fra gamle dage, <br/>
+at en konge uden mage <br/>
+//: skulle fødes på vor jord, :// <br/> <br/>
+
+Vise mænd fra østerland <br/>
+drog i verden ud på stand <br/>
+for den konge at oplede, <br/>
+for den konge at tilbede, <br/>
+//: som var født i samme stund, :// <br/> <br/>
+
+De ham fandt i Davids hjem, <br/>
+de ham fandt i Betlehem, <br/>
+uden spir og kongetrone, <br/>
+der kun sad en fattig kone, <br/>
+//: vugged barnet i sit skød, :// <br/> <br/>
+
+Stjernen ledte vise mænd <br/>
+til vor Herre Kristus hen; <br/>
+vi har og en ledestjerne, <br/>
+og når vi den følger gerne, <br/>
+//: kommer vi til Jesus Krist, :// <br/> <br/>
+
+Denne stjerne lys og mild, <br/>
+som kan aldrig lede vild, <br/>
+er hans guddoms-ord det klare, <br/>
+som han os lod åbenbare <br/>
+//: til at lyse for vor fod, ://<br/><br>
+
+== Den lange udgave fra 1810 ==
+Dejlig er den himmel blå, <br>
+lyst det er at se derpå, <br>
+hvor de gyldne stjerner blinke, <br>
+hvor de smile, hvor de vinke <br>
+//: os fra jorden op til sig. ://<br>
+<br>
+Kommer små og hører til! <br>
+Jeg for eder sjunge vil <br>
+om så lys og mild en stjerne, <br>
+jeg det ved, I hører gerne, <br>
+//: Himlen eder hører til! :// <br>
+<br>
+Det var midt i julenat, <br>
+hver en stjerne glimted mat, <br>
+men med ét der blev at skue <br>
+en så klar på himlens bue, <br>
+//: som en lille stjernesol :// <br>
+<br>
+Langt herfra i Østerland <br>
+stod en gammel stjernemand, <br>
+så fra tårnet vist på himlen, <br>
+så det lys i stjernevrimlen, <br>
+//: blev i sind så barneglad. :// <br>
+<br>
+Når den stjerne, lys og blid, <br>
+sig lod se ved midnatstid, <br>
+var det sagn fra gamle dage, <br>
+at en konge uden mage <br>
+//: skulle fødes på vor jord. :// <br>
+<br>
+Derfor blev i Østerland <br>
+nu så glad den gamle mand; <br>
+thi han ville dog så gerne <br>
+se den lyse kongestjerne, <br>
+//: før han lagdes i sin grav. :// <br>
+<br>
+Han gik til sin konges slot, <br>
+kongen kendte han så godt, <br>
+hørte og med hjertensglæde, <br>
+at det lys var nu tilstede, <br>
+//: hvorom gamle spådom lød :// <br>
+<br>
+Han med søn og stjernemand <br>
+fluks uddrog af Østerland, <br>
+for den konge at oplede, <br>
+for den konge at tilbede, <br>
+//: som var født i Jødeland. :// <br>
+<br>
+Klare stjerne ledte dem, <br>
+lige til Jerusalem; <br>
+kongens slot de gik at finde, <br>
+der var vel en konge inde, <br>
+//: men ej den, de ledte om. :// <br>
+<br>
+Klare stjerne hasted frem, <br>
+ledte dem til Bethlehem; <br>
+over hytten lav og lille <br>
+stod så pludselig den stille, <br>
+//: strålede så lyst og mildt. :// <br>
+<br>
+Glade da i sjæl og sind <br>
+ginge de i hytten ind, <br>
+der var ingen kongetrone, <br>
+der kun sad en fattig kone, <br>
+//: vugged barnet i sit skød :// <br>
+<br>
+Østerlands de vise mænd <br>
+fandt dog stjernen der igen, <br>
+som de skued i det høje, <br>
+thi i barnets milde øje <br>
+//: funklende og klar den sad. :// <br>
+<br>
+Den var dem et tegn så vist, <br>
+at de så den sande Krist, <br>
+derfor bøjed de sig glade, <br>
+ofrede på gyldne fade <br>
+røgelse med søden lugt! <br>
+<br>
+Vil I små ej også gerne <br>
+se den lyse, milde stjerne! <br>
+For den konge dybt jer bøje, <br>
+som Guds rige har for øje, <br>
+og vil lukke jer derind! <br>
+<br>
+Ser jer til den himmel blå <br>
+med de gyldne stjerner på! <br>
+Der den stjerne ej I finde, <br>
+men den er dog vist derinde: <br>
+over Jesu kongestol! <br>
+<br>
+Thi Han, som var barn på jord, <br>
+blevet er en konge stor, <br>
+og Han sidder nu deroppe, <br>
+over alle stjernetoppe, <br>
+//: ved Gud Faders højre hånd! :// <br>
+<br>
+Bøjer eder kun, I små, <br>
+Han fra Himlen ser derpå! <br>
+Sender Ham med hjertensglæde <br>
+lov og pris till høje sæde, <br>
+det er røgelse for Ham! <br>
+<br>
+Stjernen ledte vise mænd <br>
+til nyfødte konge hen, <br>
+I har og en sådan stjerne, <br>
+og når I den følge gerne, <br>
+komme I til Jesus vist! <br>
+<br>
+Denne stjerne, lys og mild, <br>
+som kan aldrig lede vild, <br>
+er Hans guddomsord det klare, <br>
+som Han os lod åbenbare <br>
+til at lyse for vor fod! <br>
+<br>
+
+[[Kategori:Salmer]]
+[[Kategori:Julesange]]
+[[Kategori:N.F.S. Grundtvig forfatter]]
+[[Kategori:J.G. Meidell komponist]]
+[[Kategori: Christoph Ernst Friedrich Weyse komponist]]
+[[Kategori:Thomas Laub komponist]]
+
+[[sv:Härlig är Guds himmel blå]]
+[[Kategori:Årstal mangler]]

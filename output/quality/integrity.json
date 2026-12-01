@@ -1,0 +1,637 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "A4": true,
+      "score_forms_matching_build": []
+    },
+    {
+      "page": 2,
+      "A4": true,
+      "score_forms_matching_build": []
+    },
+    {
+      "page": 3,
+      "A4": true,
+      "score_forms_matching_build": [
+        "01-juletraeet-med-sin-pynt.cropped.pdf"
+      ]
+    },
+    {
+      "page": 4,
+      "A4": true,
+      "score_forms_matching_build": [
+        "02-hoejt-fra-traeets-groenne-top.cropped.pdf"
+      ]
+    },
+    {
+      "page": 5,
+      "A4": true,
+      "score_forms_matching_build": [
+        "03-dejlig-er-den-himmel-blaa.cropped.pdf"
+      ]
+    },
+    {
+      "page": 6,
+      "A4": true,
+      "score_forms_matching_build": [
+        "04-sikken-voldsom-traengsel-og-alarm.cropped.pdf"
+      ]
+    },
+    {
+      "page": 7,
+      "A4": true,
+      "score_forms_matching_build": []
+    },
+    {
+      "page": 8,
+      "A4": true,
+      "score_forms_matching_build": [
+        "05-paa-loftet-sidder-nissen.cropped.pdf"
+      ]
+    },
+    {
+      "page": 9,
+      "A4": true,
+      "score_forms_matching_build": [
+        "06-glade-jul-dejlige-jul.cropped.pdf"
+      ]
+    },
+    {
+      "page": 10,
+      "A4": true,
+      "score_forms_matching_build": [
+        "07-en-rose-saa-jeg-skyde.cropped.pdf"
+      ]
+    },
+    {
+      "page": 11,
+      "A4": true,
+      "score_forms_matching_build": [
+        "08-o-du-dejlige-groenne-trae.cropped.pdf"
+      ]
+    },
+    {
+      "page": 12,
+      "A4": true,
+      "score_forms_matching_build": [
+        "09-det-kimer-nu-til-julefest.cropped.pdf"
+      ]
+    },
+    {
+      "page": 13,
+      "A4": true,
+      "score_forms_matching_build": [
+        "10-der-er-noget-i-luften.cropped.pdf"
+      ]
+    },
+    {
+      "page": 14,
+      "A4": true,
+      "score_forms_matching_build": [
+        "11-julen-har-bragt-velsignet-bud.cropped.pdf"
+      ]
+    },
+    {
+      "page": 15,
+      "A4": true,
+      "score_forms_matching_build": [
+        "12-soeren-banjomus.cropped.pdf"
+      ]
+    },
+    {
+      "page": 16,
+      "A4": true,
+      "score_forms_matching_build": [
+        "13-dejlig-er-jorden.cropped.pdf"
+      ]
+    },
+    {
+      "page": 17,
+      "A4": true,
+      "score_forms_matching_build": [
+        "14-nu-er-det-jul-igen.cropped.pdf"
+      ]
+    }
+  ],
+  "archives": [
+    {
+      "archive": "output\\midi-kontrol\\14 klaver-MIDI-filer.zip",
+      "files": [
+        {
+          "entry": "01-juletraeet-med-sin-pynt.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "02-hoejt-fra-traeets-groenne-top.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "03-dejlig-er-den-himmel-blaa.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "04-sikken-voldsom-traengsel-og-alarm.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "05-paa-loftet-sidder-nissen.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "06-glade-jul-dejlige-jul.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "07-en-rose-saa-jeg-skyde.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "08-o-du-dejlige-groenne-trae.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "09-det-kimer-nu-til-julefest.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "10-der-er-noget-i-luften.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "11-julen-har-bragt-velsignet-bud.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "12-soeren-banjomus.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "13-dejlig-er-jorden.midi",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "14-nu-er-det-jul-igen.midi",
+          "exists_locally": true,
+          "identical": true
+        }
+      ]
+    },
+    {
+      "archive": "output\\midi-kontrol\\Syv korrigerede MIDI-filer.zip",
+      "files": [
+        {
+          "entry": "02-hoejt-fra-traeets-groenne-top.midi",
+          "exists_locally": true,
+          "identical": false
+        },
+        {
+          "entry": "05-paa-loftet-sidder-nissen.midi",
+          "exists_locally": true,
+          "identical": false
+        },
+        {
+          "entry": "07-en-rose-saa-jeg-skyde.midi",
+          "exists_locally": true,
+          "identical": false
+        },
+        {
+          "entry": "08-o-du-dejlige-groenne-trae.midi",
+          "exists_locally": true,
+          "identical": false
+        },
+        {
+          "entry": "10-der-er-noget-i-luften.midi",
+          "exists_locally": true,
+          "identical": false
+        },
+        {
+          "entry": "11-julen-har-bragt-velsignet-bud.midi",
+          "exists_locally": true,
+          "identical": false
+        },
+        {
+          "entry": "12-soeren-banjomus.midi",
+          "exists_locally": true,
+          "identical": false
+        }
+      ]
+    },
+    {
+      "archive": "output\\source\\Julesange - A4 kilder.zip",
+      "files": [
+        {
+          "entry": "README.md",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "Makefile",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/12-soeren-banjomus.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/book.tex",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/song-pages.tex",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/generate_song_pages.py",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/score-sources.md",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/07-rose.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/10-der-luften.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/05-loftet.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/04-sikken.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/02-hoejt.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/03-dejlig-himmel.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/14-nu-jul.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/09-det-kimer.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/08-groenne-trae.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/11-jul-bud.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/13-dejlig-jorden.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/01-juletrae.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/12-soeren-banjomus.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/scores/06-glade-jul.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/illustrations/image8.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/illustrations/image9.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/illustrations/image10.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/illustrations/image11.jpeg",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/illustrations/image7.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/illustrations/image6.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/illustrations/image4.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/illustrations/image5.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/illustrations/image1.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/illustrations/image2.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "assets/illustrations/image3.png",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/04-sikken-voldsom-traengsel-og-alarm.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/14-nu-er-det-jul-igen.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/11-julen-har-bragt-velsignet-bud.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/03-dejlig-er-den-himmel-blaa.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/song-template.ily",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/01-juletraeet-med-sin-pynt.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/13-dejlig-er-jorden.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/10-der-er-noget-i-luften.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/08-o-du-dejlige-groenne-trae.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/09-det-kimer-nu-til-julefest.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/06-glade-jul-dejlige-jul.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/05-paa-loftet-sidder-nissen.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/02-hoejt-fra-traeets-groenne-top.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/07-en-rose-saa-jeg-skyde.ly",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/verify_build.py",
+          "exists_locally": true,
+          "identical": true
+        },
+        {
+          "entry": "src/songs/song-template-direct.ily",
+          "exists_locally": true,
+          "identical": true
+        }
+      ]
+    }
+  ],
+  "midi_extra_tracks": [
+    {
+      "song": "01-juletraeet-med-sin-pynt",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 50,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "02-hoejt-fra-traeets-groenne-top",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 41,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "03-dejlig-er-den-himmel-blaa",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 49,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "04-sikken-voldsom-traengsel-og-alarm",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 91,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "05-paa-loftet-sidder-nissen",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 79,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "06-glade-jul-dejlige-jul",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 39,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "07-en-rose-saa-jeg-skyde",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 111,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "08-o-du-dejlige-groenne-trae",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 104,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "09-det-kimer-nu-til-julefest",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 52,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "10-der-er-noget-i-luften",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 69,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "11-julen-har-bragt-velsignet-bud",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 71,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "12-soeren-banjomus",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 108,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "13-dejlig-er-jorden",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 55,
+      "left_hand_outside_chord_pitch_classes": []
+    },
+    {
+      "song": "14-nu-er-det-jul-igen",
+      "additional_audible_tracks": 1,
+      "additional_note_events": 46,
+      "left_hand_outside_chord_pitch_classes": []
+    }
+  ],
+  "existing_verify_exit_code": 0,
+  "build_tools_available": {
+    "lilypond": false,
+    "tectonic": false,
+    "make": false
+  },
+  "snapshot": {
+    "src\\book.tex": "6c7c5cb3b45f359d147045d4e949de8ffe5ef9570cd7af44de0a064140151874",
+    "src\\generate_song_pages.py": "3b332dd5b8e72fb3040e64fd3cb99f01bf33f71730ae59947253ec31d79a48fd",
+    "src\\score-sources.md": "93f172b1f7cba5d127e923b22b4294a2e8d9def8a0454c2b19121cf9e62f9b0c",
+    "src\\song-pages.tex": "25d733cef49d98268fb3a92bc66e28473aaebb1757582cf0ac9bdedc9eac279d",
+    "src\\verify_build.py": "8c72bac953471beadd6e3d1a1f2644d80570d055046d8a4864b7e854e19d976d",
+    "src\\songs\\01-juletraeet-med-sin-pynt.ly": "6954e3c94a15fc60f174cac4ebd70e92d5a04ac89e070c15f4d61a15a0bdec76",
+    "src\\songs\\02-hoejt-fra-traeets-groenne-top.ly": "2142235e6da910de5ea668a6c80df6bb989733bdb2462e8004d7d92c31126074",
+    "src\\songs\\03-dejlig-er-den-himmel-blaa.ly": "e194a668b83ce3312b390db456f390e9815e76685790134ca22824cfe229a629",
+    "src\\songs\\04-sikken-voldsom-traengsel-og-alarm.ly": "03a6aae1831771d5f3341050c5dfc9e816eef3c7d5692a4e27ae5c8145828816",
+    "src\\songs\\05-paa-loftet-sidder-nissen.ly": "ddc368e7de2541eb9ab9cc4fd2a37f8e37dae8fabccf399ba38e37a8a40bf2d0",
+    "src\\songs\\06-glade-jul-dejlige-jul.ly": "bebd83c987ac993ad80778e633a489361a4ca68dea3d9bd597d395b3d71930d8",
+    "src\\songs\\07-en-rose-saa-jeg-skyde.ly": "73a8b68a40f4cdfee6cca4076a598035606ee98fc7ea793fe6d9bbf5067523c5",
+    "src\\songs\\08-o-du-dejlige-groenne-trae.ly": "b186cc845bb4944f8a9bea38ac17b8da99b13065582dbbb467afaac73ed613f0",
+    "src\\songs\\09-det-kimer-nu-til-julefest.ly": "c757155643bd67a9def95beb74cf5a8c934e68d6e9464cb2a427a3836a562b48",
+    "src\\songs\\10-der-er-noget-i-luften.ly": "519d8322acc763527b2227fa72ef98a21600519b4b3b601950bdddee0a9dcccb",
+    "src\\songs\\11-julen-har-bragt-velsignet-bud.ly": "239ecb4a5f6b13d55f90054854151dd48c015799ed9c0bda622cc164a613bb45",
+    "src\\songs\\12-soeren-banjomus.ly": "29f9e4dac5923d7f78bcf48c1f3560997bdf626bcfe9b9ddaeecb681a4e55720",
+    "src\\songs\\13-dejlig-er-jorden.ly": "b31ce913d58ca73705e84317709b17c5f7fb335df7b901bb78e6a751ec191f16",
+    "src\\songs\\14-nu-er-det-jul-igen.ly": "19226378b3c3b94f3bb378f28b113e98ebf0a48f330becddec29e25f17cd40d4",
+    "src\\songs\\song-template-direct.ily": "27b3271f687e958a0bb786ae52a50aa94ab77a33fffe9175d60b54a1a49d9b11",
+    "src\\songs\\song-template.ily": "64c4b70338ba99264add0bc5e0431aff77362c75b370dc350860445eec2ed72c",
+    "build\\scores\\01-juletraeet-med-sin-pynt.midi": "14bf057c71bd63a394bade5591187373800314c1c6552a8b8e2f40adbe3bca8c",
+    "build\\scores\\02-hoejt-fra-traeets-groenne-top.midi": "717a9920b2aaf2d646d018920c81acdf7ad9e1b8969df64e39b763c740239f10",
+    "build\\scores\\03-dejlig-er-den-himmel-blaa.midi": "4a4e7c9fa8ff9a2e58c1254009834b60d4aa9e19301fabca328c37bea184ed42",
+    "build\\scores\\04-sikken-voldsom-traengsel-og-alarm.midi": "45037533bda48f67ab358d7ea3835bb685a07fcac4823db7c21d7d60c82327d9",
+    "build\\scores\\05-paa-loftet-sidder-nissen.midi": "439714af57cddd98321c1258121d82a90c0258a14c08a8ba1f2284117a49f26f",
+    "build\\scores\\06-glade-jul-dejlige-jul.midi": "995d52b74ca20aa9e98ed69301431d1c8b3bdc00679e63f66f84a59ad2440174",
+    "build\\scores\\07-en-rose-saa-jeg-skyde.midi": "b75ee486baf721370b7932eef94fba15f23da157a1e77fda625412e5bef9ea4a",
+    "build\\scores\\08-o-du-dejlige-groenne-trae.midi": "7a3df6ae40c7101cb6978deb1e09d803efedca8d1b7d50da63b1ff270bc79160",
+    "build\\scores\\09-det-kimer-nu-til-julefest.midi": "458240ce8928658562ed1ba32cf11326a037524790b894c195bea12de1b8d9d2",
+    "build\\scores\\10-der-er-noget-i-luften.midi": "6710f1993aa9fa407ec255eed6720d05d28aafb9124d8c396e485a93e9d0cabc",
+    "build\\scores\\11-julen-har-bragt-velsignet-bud.midi": "fd7dd4e498124977db9b8a81f2c747c16e640bb7afc422fb2f76dd2bd917dab9",
+    "build\\scores\\12-soeren-banjomus.midi": "f80884fe3b8f673816f6c3742c622c2faf6c494b109079d0df96118b0a1b2c2e",
+    "build\\scores\\13-dejlig-er-jorden.midi": "86a10de1b44b19066697ef1bed56ba502d0596a8c008fa84f00b7b8035d2a6aa",
+    "build\\scores\\14-nu-er-det-jul-igen.midi": "c97ea22ff926a6e6b4d02746feab4fc8cdd9571488c72c23008cf2c79ba039e5",
+    "build\\scores\\01-juletraeet-med-sin-pynt.cropped.pdf": "36f3f428df51cf8752921aeb56b8ee93a05cd99bf1699e49439510a4083eb255",
+    "build\\scores\\02-hoejt-fra-traeets-groenne-top.cropped.pdf": "5c9c59fed2b11892581860082e95fdb1b0f353a20d8a32fe7478f8fd9403ce7c",
+    "build\\scores\\03-dejlig-er-den-himmel-blaa.cropped.pdf": "ca4f6848c38388604fdf643411a19adfbb6002edf0256b59ad70ffd9497f3ae2",
+    "build\\scores\\04-sikken-voldsom-traengsel-og-alarm.cropped.pdf": "e6d13c15ee6855b9bc55fc2ae67b85bbfca567fa93a258e3192497907af6d353",
+    "build\\scores\\05-paa-loftet-sidder-nissen.cropped.pdf": "fcf45c285f822215f38e40eabd88e07fc708dfb3a3ec52c870df0903e985e942",
+    "build\\scores\\06-glade-jul-dejlige-jul.cropped.pdf": "20b5d020c26bf1f218d43e7f5d363aecb195214fe7ba31e97163d61c3c4b2a1e",
+    "build\\scores\\07-en-rose-saa-jeg-skyde.cropped.pdf": "3539cd2304e02e69d05199e7fdd4e33f7e53deb4b56d33d31091c457dec8cac4",
+    "build\\scores\\08-o-du-dejlige-groenne-trae.cropped.pdf": "07036c9ba2eb5f6d7a667921034f6e1f5721826ad7dc7e7e15a392f23f83bc29",
+    "build\\scores\\09-det-kimer-nu-til-julefest.cropped.pdf": "960d19b1506c848884b9b7b59dc574504561da4e6468527d1d1ccce76849a7e8",
+    "build\\scores\\10-der-er-noget-i-luften.cropped.pdf": "f2ccad1560e3b48e087ae8188d561934a24dc2747e77d4c0d6afd9e38023e0bb",
+    "build\\scores\\11-julen-har-bragt-velsignet-bud.cropped.pdf": "6de0bc196d322c81d1e819ecb75f62da51c6057a664b67e0f4fec7c193f473d3",
+    "build\\scores\\12-soeren-banjomus.cropped.pdf": "f66e4b6557e9516b38a4df54107a7db3709ef6c4cc08bde52ed515164da9872d",
+    "build\\scores\\13-dejlig-er-jorden.cropped.pdf": "8cc15530eb9646f9b9a152c66dae26c340fcc69fcb2480cc6cee404d57b85802",
+    "build\\scores\\14-nu-er-det-jul-igen.cropped.pdf": "8b59f550dd25110777f7142dcd626d1ddb48efd093d6ee06eea97a8da641b0a2",
+    "output\\pdf\\Julesange - A4 med noder.pdf": "67efbde560c027788388091c6f9e01b0af8f5199695a6fb31af5f69a33dbb879",
+    "output\\midi-kontrol\\01-juletraeet-med-sin-pynt.midi": "14bf057c71bd63a394bade5591187373800314c1c6552a8b8e2f40adbe3bca8c",
+    "output\\midi-kontrol\\02-hoejt-fra-traeets-groenne-top.midi": "717a9920b2aaf2d646d018920c81acdf7ad9e1b8969df64e39b763c740239f10",
+    "output\\midi-kontrol\\03-dejlig-er-den-himmel-blaa.midi": "4a4e7c9fa8ff9a2e58c1254009834b60d4aa9e19301fabca328c37bea184ed42",
+    "output\\midi-kontrol\\04-sikken-voldsom-traengsel-og-alarm.midi": "45037533bda48f67ab358d7ea3835bb685a07fcac4823db7c21d7d60c82327d9",
+    "output\\midi-kontrol\\05-paa-loftet-sidder-nissen.midi": "439714af57cddd98321c1258121d82a90c0258a14c08a8ba1f2284117a49f26f",
+    "output\\midi-kontrol\\06-glade-jul-dejlige-jul.midi": "995d52b74ca20aa9e98ed69301431d1c8b3bdc00679e63f66f84a59ad2440174",
+    "output\\midi-kontrol\\07-en-rose-saa-jeg-skyde.midi": "b75ee486baf721370b7932eef94fba15f23da157a1e77fda625412e5bef9ea4a",
+    "output\\midi-kontrol\\08-o-du-dejlige-groenne-trae.midi": "7a3df6ae40c7101cb6978deb1e09d803efedca8d1b7d50da63b1ff270bc79160",
+    "output\\midi-kontrol\\09-det-kimer-nu-til-julefest.midi": "458240ce8928658562ed1ba32cf11326a037524790b894c195bea12de1b8d9d2",
+    "output\\midi-kontrol\\10-der-er-noget-i-luften.midi": "6710f1993aa9fa407ec255eed6720d05d28aafb9124d8c396e485a93e9d0cabc",
+    "output\\midi-kontrol\\11-julen-har-bragt-velsignet-bud.midi": "fd7dd4e498124977db9b8a81f2c747c16e640bb7afc422fb2f76dd2bd917dab9",
+    "output\\midi-kontrol\\12-soeren-banjomus.midi": "f80884fe3b8f673816f6c3742c622c2faf6c494b109079d0df96118b0a1b2c2e",
+    "output\\midi-kontrol\\13-dejlig-er-jorden.midi": "86a10de1b44b19066697ef1bed56ba502d0596a8c008fa84f00b7b8035d2a6aa",
+    "output\\midi-kontrol\\14-nu-er-det-jul-igen.midi": "c97ea22ff926a6e6b4d02746feab4fc8cdd9571488c72c23008cf2c79ba039e5"
+  }
+}

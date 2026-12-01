@@ -1,0 +1,229 @@
+﻿song,bar,local,reference,equal_onsets_pitches_durations,reference_file
+01-juletraeet-med-sin-pynt,1,1:A4/1; 2:A4/1; 3:G4/1; 4:F#4/1,1:A4/1; 2:A4/1; 3:G4/1; 4:F#4/1,True,xx-juletrzet.mid
+01-juletraeet-med-sin-pynt,2,1:E4/1; 2:F#4/1; 3:D4/1,1:E4/1; 2:F#4/1; 3:D4/1,True,xx-juletrzet.mid
+01-juletraeet-med-sin-pynt,3,1:B3/1; 2:C#4/1; 3:D4/1; 4:A3/1,1:B3/1; 2:C#4/1; 3:D4/1; 4:A3/1,True,xx-juletrzet.mid
+01-juletraeet-med-sin-pynt,4,1:E4/1; 2:A3/1; 3:F#3/1,1:E4/1; 2:A3/1; 3:F#4/1,False,xx-juletrzet.mid
+01-juletraeet-med-sin-pynt,5,1:F#3/1; 2:G3/1; 3:F#3/1; 4:E3/1,1:F#4/1; 2:G4/1; 3:F#4/1; 4:E4/1,False,xx-juletrzet.mid
+01-juletraeet-med-sin-pynt,6,1:D3/1; 2:F#3/1; 3:E3/1,1:D4/1; 2:F#4/1; 3:E4/1,False,xx-juletrzet.mid
+01-juletraeet-med-sin-pynt,7,1:A3/1; 2:B3/1; 3:A3/1; 4:G#3/1,1:A4/1; 2:B4/1; 3:A4/1; 4:G#4/1,False,xx-juletrzet.mid
+01-juletraeet-med-sin-pynt,8,1:F#3/1; 2:G#3/1; 3:A3/1,1:F#4/1; 2:G#4/1; 3:A4/1,False,xx-juletrzet.mid
+01-juletraeet-med-sin-pynt,9,1:D4/1; 2:D4/1; 3:B3/1; 4:D4/1,1:D5/1; 2:D5/1; 3:B4/1; 4:D5/1,False,xx-juletrzet.mid
+01-juletraeet-med-sin-pynt,10,1:A3/1; 2:G3/1; 3:F#3/1,1:A4/1; 2:G4/1; 3:F#4/1,False,xx-juletrzet.mid
+01-juletraeet-med-sin-pynt,11,1:B3/1; 2:A3/1; 3:G3/1; 4:F#3/1,1:B4/1; 2:A4/1; 3:G4/1; 4:F#4/1,False,xx-juletrzet.mid
+01-juletraeet-med-sin-pynt,12,1:E3/1; 2:F#3/1; 3:D3/1,1:E4/1; 2:F#4/1; 3:D4/1,False,xx-juletrzet.mid
+02-hoejt-fra-traeets-groenne-top,1,1:A4/1/2; 3/2:C5/1/2; 2:Bb4/1/2; 5/2:G4/1/2; 3:A4/1/2; 7/2:F5/1/2; 4:C5/1,1:A4/1/2; 3/2:C5/1/2; 2:Bb4/1/2; 5/2:G4/1/2; 3:A4/1/2; 7/2:F5/1/2; 4:C5/1,True,02-nodedyrene.mid
+02-hoejt-fra-traeets-groenne-top,2,1:D5/1/2; 3/2:C5/1/2; 2:A4/1/2; 5/2:F4/1/2; 3:G4/1; 4:A4/1,1:D5/1/2; 3/2:C5/1/2; 2:A4/1/2; 5/2:F4/1/2; 3:G4/1; 4:A4/1,True,02-nodedyrene.mid
+02-hoejt-fra-traeets-groenne-top,3,1:G4/1/2; 3/2:C5/1/2; 2:E5/1/2; 5/2:G4/1/2; 3:G4/3/4; 15/4:F4/1/4; 4:E4/1,1:G4/1/2; 3/2:C5/1/2; 2:E5/1/2; 5/2:G4/1/2; 3:G4/3/4; 15/4:F4/1/4; 4:E4/1,True,02-nodedyrene.mid
+02-hoejt-fra-traeets-groenne-top,4,1:E4/1/2; 3/2:G4/1/2; 2:C5/1/2; 5/2:E4/1/2; 3:D4/1; 4:C4/1,1:E4/1/2; 3/2:G4/1/2; 2:C5/1/2; 5/2:E4/1/2; 3:D4/1; 4:C4/1,True,02-nodedyrene.mid
+02-hoejt-fra-traeets-groenne-top,5,1:D4/1/2; 3/2:E4/1/2; 2:F4/1/2; 5/2:A4/1/2; 3:C5/3/4; 15/4:Bb4/1/4; 4:A4/1,1:D4/1/2; 3/2:E4/1/2; 2:F4/1/2; 5/2:A4/1/2; 3:C5/3/4; 15/4:Bb4/1/4; 4:A4/1,True,02-nodedyrene.mid
+02-hoejt-fra-traeets-groenne-top,6,1:G4/1/2; 3/2:A4/1/2; 2:Bb4/1/2; 5/2:D5/1/2; 3:F5/3/4; 15/4:Eb5/1/4; 4:D5/1,1:G4/1/2; 3/2:A4/1/2; 2:Bb4/1/2; 5/2:D5/1/2; 3:F5/3/4; 15/4:Eb5/1/4; 4:D5/1,True,02-nodedyrene.mid
+02-hoejt-fra-traeets-groenne-top,7,1:C5/1/2; 3/2:F5/1/2; 2:D5/1/2; 5/2:Bb4/1/2; 3:G4/1; 4:A4/1,1:C5/1/2; 3/2:F5/1/2; 2:D5/1/2; 5/2:Bb4/1/2; 3:G4/1; 4:A4/1,True,02-nodedyrene.mid
+02-hoejt-fra-traeets-groenne-top,8,1:Bb4/1/2; 3/2:D5/1/2; 2:Bb4/1/2; 5/2:G4/1/2; 3:E4/1; 4:F4/1,1:Bb4/1/2; 3/2:D5/1/2; 2:Bb4/1/2; 5/2:G4/1/2; 3:E4/1; 4:F4/1,True,02-nodedyrene.mid
+03-dejlig-er-den-himmel-blaa,1,1:D4/1; 2:E4/1; 3:F#4/1; 4:G4/1,1:D4/1; 2:E4/1; 3:F#4/1; 4:G4/1,True,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,2,1:A4/2; 3:D5/1; 4:A4/1,1:A4/1; 2:D5/1; 3:A4/2,False,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,3,1:B4/1; 2:A4/1; 3:G4/1; 4:F#4/1,1:B4/3/2; 5/2:A4/1/2; 3:G4/1; 4:F#4/1,False,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,4,1:A4/2; 3:E4/2,1:A4/1; 2:A4/1; 3:E4/2,False,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,5,1:E4/1; 2:F#4/1; 3:G4/1; 4:E4/1,1:E4/3/2; 5/2:F#4/1/2; 3:G4/1; 4:E4/1,False,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,6,1:F#4/1; 2:G4/1; 3:A4/1; 4:F#4/1,1:F#4/3/2; 5/2:G4/1/2; 3:A4/1; 4:F#4/1,False,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,7,1:E4/1; 2:F#4/1; 3:G4/1; 4:E4/1,1:E4/3/2; 5/2:F#4/1/2; 3:G4/1; 4:E4/1,False,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,8,1:F#4/1; 2:G4/1; 3:A4/1; 4:F#4/1,1:F#4/3/2; 5/2:G4/1/2; 3:A4/1; 4:F#4/1,False,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,9,1:A4/1; 2:D5/1; 3:A4/1; 4:F#4/1,1:A4/1; 2:D5/1; 3:A4/1; 4:F#4/1,True,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,10,1:G4/1; 2:E4/1; 3:F#4/2,1:G4/1; 2:E4/1; 3:F#4/2,True,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,11,1:A4/1; 2:D5/1; 3:A4/1; 4:F#4/1,1:A4/1; 2:D5/1; 3:A4/1; 4:F#4/1,True,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,12,1:G4/2; 3:E4/2,1:G4/2; 3:E4/2,True,xx-dejligerdenhimmel.mid
+03-dejlig-er-den-himmel-blaa,13,1:D4/4,1:D4/3,False,xx-dejligerdenhimmel.mid
+04-sikken-voldsom-traengsel-og-alarm,1,1:F4/1/2; 3/2:G4/1/2; 2:A4/1/2; 5/2:C5/1/2; 3:Bb4/1/2; 7/2:G4/1/2,1:F4/1/2; 3/2:G4/1/2; 2:A4/1/2; 5/2:C5/1/2; 3:Bb4/1/2; 7/2:G4/1/2,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,2,1:C5/1; 2:A4/1; 3:F5/1,1:C5/1; 2:A4/1; 3:F5/1,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,3,1:F4/1/2; 3/2:G4/1/2; 2:A4/1/2; 5/2:C5/1/2; 3:Bb4/1/2; 7/2:G4/1/2,1:F4/1/2; 3/2:G4/1/2; 2:A4/1/2; 5/2:C5/1/2; 3:Bb4/1/2; 7/2:G4/1/2,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,4,1:A4/1; 2:G4/1; 3:F4/1,1:A4/1; 2:G4/1; 3:F4/1,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,5,1:F4/1/2; 3/2:G4/1/2; 2:A4/1/2; 5/2:C5/1/2; 3:Bb4/1/2; 7/2:G4/1/2,1:F4/1/2; 3/2:G4/1/2; 2:A4/1/2; 5/2:C5/1/2; 3:Bb4/1/2; 7/2:G4/1/2,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,6,1:C5/1; 2:A4/1; 3:F5/1,1:C5/1; 2:A4/1; 3:F5/1,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,7,1:E5/1/2; 3/2:D5/1/2; 2:C5/1/2; 5/2:G4/1/2; 3:B4/1/2; 7/2:G4/1/2,1:E5/1/2; 3/2:D5/1/2; 2:C5/1/2; 5/2:G4/1/2; 3:B4/1/2; 7/2:G4/1/2,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,8,1:C5/1; 2:G4/1; 3:C4/1,1:C5/1; 2:G4/1; 3:C4/1,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,9,1:Bb4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:D5/1/2; 3:C5/1/2; 7/2:Bb4/1/2,1:Bb4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:D5/1/2; 3:C5/1/2; 7/2:Bb4/1/2,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,10,1:A4/1; 2:F5/1; 3:C5/1,1:A4/1; 2:F5/1; 3:C5/1,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,11,1:Bb4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:D5/1/2; 3:C5/1/2; 7/2:Bb4/1/2,1:Bb4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:D5/1/2; 3:C5/1/2; 7/2:Bb4/1/2,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,12,1:A4/1; 2:F5/1; 3:C5/1,1:A4/1; 2:F5/1; 3:C5/1,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,13,1:A4/1/2; 3/2:C5/1/2; 2:Bb4/1/2; 5/2:A4/1/2; 3:G4/1/2; 7/2:F4/1/2,1:A4/1/2; 3/2:C5/1/2; 2:Bb4/1/2; 5/2:A4/1/2; 3:G4/1/2; 7/2:F4/1/2,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,14,1:Bb4/1; 2:C5/1; 3:D5/1,1:Bb4/1; 2:C5/1; 3:D5/1,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,15,1:C5/1/2; 3/2:F5/1/2; 2:A4/1/2; 5/2:C5/1/2; 3:F4/1/2; 7/2:A4/1/2,1:C5/1/2; 3/2:F5/1/2; 2:A4/1/2; 5/2:C5/1/2; 3:F4/1/2; 7/2:A4/1/2,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,16,1:C5/1; 2:G4/1; 3:A4/1,1:C5/1; 2:G4/1/2; 5/2:A4/1/2; 3:F4/1,False,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,17,1:F4/1; 2:A4/1; 3:C5/1,1:F4/1; 2:A4/1; 3:C5/1,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,18,1:F5/1; 2:E5/1; 3:D5/1,1:F5/1; 2:E5/1; 3:D5/1,True,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,19,1:C5/1; 2:C5/1; 3:D5/1,1:C5/1/2; 3/2:C5/1/2; 2:D5/1/2; 5/2:D5/1/2; 3:Bb4/1/2; 7/2:Bb4/1/2,False,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,20,1:Bb4/1; 2:A4/1; 3:Bb4/1,1:A4/1; 2:Bb4/1; 3:G4/1,False,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,21,1:G4/1; 2:F4/1; 3:A4/1,1:F4/1; 2:A4/1; 3:C5/1,False,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,22,1:C5/1; 2:F5/1; 3:E5/1,1:F5/1; 2:E5/1; 3:D5/1,False,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,23,1:D5/1; 2:C5/1; 3:C5/1,1:C5/1/2; 3/2:C5/1/2; 2:D5/1/2; 5/2:D5/1/2; 3:Bb4/1/2; 7/2:Bb4/1/2,False,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,24,1:D5/1; 2:Bb4/1; 3:A4/1,1:A4/1; 2:Bb4/1; 3:G4/1,False,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,25,1:Bb4/1; 2:G4/1; 3:F4/1,1:F4/3,False,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,26,1:A4/1; 2:C5/1; 3:F5/1,,False,xx-sikkenvoldsom.mid
+04-sikken-voldsom-traengsel-og-alarm,27,1:F5/3,,False,xx-sikkenvoldsom.mid
+05-paa-loftet-sidder-nissen,0,1:A4/1,1:A3/1,False,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,1,1:D4/1/2; 3/2:C#4/1/2; 2:D4/1/2; 5/2:E4/1/2; 3:F#4/1/2; 7/2:E4/1/2; 4:F#4/1/2; 9/2:G4/1/2,1:D4/1/2; 3/2:C#4/1/2; 2:D4/1/2; 5/2:E4/1/2; 3:F#4/1/2; 7/2:E4/1/2; 4:F#4/1/2; 9/2:G4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,2,1:B4/1; 2:A4/1; 3:A4/3/2; 9/2:F#4/1/2,1:B4/1; 2:A4/1; 3:A4/3/2; 9/2:F#4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,3,1:A4/1; 2:G4/1; 3:G4/3/2; 9/2:E4/1/2,1:A4/1; 2:G4/1; 3:G4/1; 9/2:E4/1/2,False,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,4,1:G4/1; 2:F#4/1; 3:F#4/3/2; 9/2:A3/1/2,1:G4/1; 2:F#4/1; 3:F#4/3/2; 9/2:A3/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,5,1:D4/1/2; 3/2:C#4/1/2; 2:D4/1/2; 5/2:E4/1/2; 3:F#4/1/2; 7/2:E4/1/2; 4:F#4/1/2; 9/2:G4/1/2,1:D4/1/2; 3/2:C#4/1/2; 2:D4/1/2; 5/2:E4/1/2; 3:F#4/1/2; 7/2:E4/1/2; 4:F#4/1/2; 9/2:G4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,6,1:B4/1; 2:A4/1; 3:A4/3/2; 9/2:F#4/1/2,1:B4/1; 2:A4/1; 3:A4/3/2; 9/2:F#4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,7,1:A4/1; 2:G4/1; 3:G4/1/2; 7/2:C#4/1/2; 4:C#4/1/2; 9/2:C#4/1/2,1:A4/1; 2:G4/1; 3:G4/1/2; 7/2:C#4/1/2; 4:C#4/1/2; 9/2:C#4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,8,1:D4/1; 2:F#4/1; 3:D4/3/2; 9/2:D4/1/2,1:D4/1; 2:F#4/1; 3:D4/3/2; 9/2:D4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,9,1:B4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:F#4/1/2; 3:A4/1/2; 7/2:G4/1/2; 4:F#4/1/2; 9/2:E4/1/2,1:B4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:F#4/1/2; 3:A4/1/2; 7/2:G4/1/2; 4:F#4/1/2; 9/2:E4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,10,1:D4/2; 3:B3/1; 4:D4/1/2; 9/2:D4/1/2,1:D4/2; 3:B3/1; 4:D4/1/2; 9/2:D4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,11,1:C4/2; 3:A3/1; 4:E4/1/2; 9/2:E4/1/2,1:C4/2; 3:A3/1; 4:E4/1/2; 9/2:E4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,12,1:D4/2; 3:B3/1; 4:D4/1,1:D4/2; 3:B3/1; 4:D4/1,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,13,1:B4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:F#4/1/2; 3:A4/1/2; 7/2:G4/1/2; 4:F#4/1/2; 9/2:E4/1/2,1:B4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:F#4/1/2; 3:A4/1/2; 7/2:G4/1/2; 4:F#4/1/2; 9/2:E4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,14,1:D4/2; 3:B3/1; 4:D4/1/2; 9/2:D4/1/2,1:D4/2; 3:B3/1; 4:D4/1/2; 9/2:D4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,15,1:E4/1; 2:A4/1; 3:G4/1/2; 7/2:F#4/1/2; 4:E4/1/2; 9/2:F#4/1/2,1:E4/1; 2:A4/1; 3:G4/1/2; 7/2:F#4/1/2; 4:E4/1/2; 9/2:F#4/1/2,True,xx-pzzzloftetsidder.mid
+05-paa-loftet-sidder-nissen,16,1:G4/3,1:G4/3,True,xx-pzzzloftetsidder.mid
+06-glade-jul-dejlige-jul,1,1:G4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:E4/3/2,1:G4/3/4; 7/4:A4/1/4; 2:G4/1/2; 5/2:E4/3/2,False,xx-gladejul.mid
+06-glade-jul-dejlige-jul,2,1:G4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:E4/3/2,1:G4/3/4; 7/4:A4/1/4; 2:G4/1/2; 5/2:E4/3/2,False,xx-gladejul.mid
+06-glade-jul-dejlige-jul,3,1:D5/1; 2:D5/1/2; 5/2:B4/3/2,1:D5/1; 2:D5/1/2; 5/2:B4/1; 7/2:B4/1/2,False,xx-gladejul.mid
+06-glade-jul-dejlige-jul,4,1:C5/1; 2:C5/1/2; 5/2:G4/3/2,1:C5/1; 2:C5/1/2; 5/2:G4/3/2,True,xx-gladejul.mid
+06-glade-jul-dejlige-jul,5,1:A4/1; 2:A4/1/2; 5/2:C5/1/2; 3:B4/1/2; 7/2:A4/1/2,1:A4/1; 2:A4/1/2; 5/2:C5/3/4; 13/4:B4/1/4; 7/2:A4/1/2,False,xx-gladejul.mid
+06-glade-jul-dejlige-jul,6,1:G4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:E4/3/2,1:G4/3/4; 7/4:A4/1/4; 2:G4/1/2; 5/2:E4/3/2,False,xx-gladejul.mid
+06-glade-jul-dejlige-jul,7,1:A4/1; 2:A4/1/2; 5/2:C5/1/2; 3:B4/1/2; 7/2:A4/1/2,1:A4/1; 2:A4/1/2; 5/2:C5/3/4; 13/4:B4/1/4; 7/2:A4/1/2,False,xx-gladejul.mid
+06-glade-jul-dejlige-jul,8,1:G4/1/2; 3/2:A4/1/2; 2:G4/1/2; 5/2:E4/3/2,1:G4/3/4; 7/4:A4/1/4; 2:G4/1/2; 5/2:E4/3/2,False,xx-gladejul.mid
+06-glade-jul-dejlige-jul,9,1:D5/1; 2:D5/1/2; 5/2:F5/1/2; 3:D5/1/2; 7/2:B4/1/2,1:D5/3/4; 7/4:D5/1/4; 2:D5/1/2; 5/2:F5/1/2; 3:D5/1/2; 7/2:B4/1/2,False,xx-gladejul.mid
+06-glade-jul-dejlige-jul,10,1:C5/3/2; 5/2:E5/3/2,1:C5/3/2; 5/2:E5/3/2,True,xx-gladejul.mid
+06-glade-jul-dejlige-jul,11,1:C5/1; 2:G4/1/2; 5/2:E4/1/2; 3:G4/1/2; 7/2:F4/1/2,1:C5/3/4; 7/4:G4/1/4; 2:E4/1/2; 5/2:G4/1/2; 3:F4/1/2; 7/2:D4/1/2,False,xx-gladejul.mid
+06-glade-jul-dejlige-jul,12,1:D4/3/2; 5/2:C4/3/2,1:C4/3/2,False,xx-gladejul.mid
+07-en-rose-saa-jeg-skyde,1,1:A4/2,1:A4/2,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,2,1:A4/1; 2:A4/1; 3:B4/1; 4:A4/1,1:A4/1; 2:A4/1; 3:B4/1; 4:A4/1,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,3,1:A4/2; 3:F#4/2; 5:G4/2,1:A4/2; 3:F#4/2; 5:G4/2,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,4,1:F#4/1; 2:E4/1; 3:E4/1; 4:D4/2; 6:C#4/1,1:F#4/1; 2:E4/1; 3:E4/1; 4:D4/2; 6:C#4/1,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,5,1:D4/2; 3:A4/2,1:D4/2; 3:A4/2,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,6,1:A4/1; 2:A4/1; 3:B4/1; 4:A4/1,1:A4/1; 2:A4/1; 3:B4/1; 4:A4/1,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,7,1:A4/2; 3:F#4/2; 5:G4/2,1:A4/2; 3:F#4/2; 5:G4/2,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,8,1:F#4/1; 2:E4/1; 3:E4/1; 4:D4/2; 6:C#4/1,1:F#4/1; 2:E4/1; 3:E4/1; 4:D4/2; 6:C#4/1,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,9,1:D4/2; 4:F#4/1,1:D4/2; 4:F#4/1,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,10,1:E4/1; 2:C#4/1; 3:D4/1; 4:B3/1,1:E4/1; 2:C#4/1; 3:D4/1; 4:B3/1,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,11,1:A3/2; 4:A4/1,1:A3/2; 4:A4/1,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,12,1:A4/1; 2:A4/1; 3:B4/1; 4:A4/1,1:A4/1; 2:A4/1; 3:B4/1; 4:A4/1,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,13,1:A4/2; 3:F#4/2; 5:G4/2,1:A4/2; 3:F#4/2; 5:G4/2,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,14,1:F#4/1; 2:E4/1; 3:E4/1; 4:D4/2; 6:C#4/1,1:F#4/1; 2:E4/1; 3:E4/1; 4:D4/2; 6:C#4/1,True,xx-enroseszzzjegskyde.mid
+07-en-rose-saa-jeg-skyde,15,1:D4/4,1:D4/4,True,xx-enroseszzzjegskyde.mid
+08-o-du-dejlige-groenne-trae,1,1:D5/1; 2:B4/1; 3:D5/1; 4:C5/1/2; 9/2:B4/1/2,1:D5/1; 2:B4/1; 3:D5/1; 4:C5/1/2; 9/2:B4/1/2,True,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,2,1:D5/1; 2:E5/1; 3:D5/1; 4:G4/1,1:D5/1; 2:D5/1; 3:D5/1; 4:G5/1,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,3,1:D5/1; 2:B4/1/2; 5/2:A4/1/2; 3:G4/1; 4:B4/1,1:D5/1; 2:B4/1/2; 5/2:A4/1/2; 3:G4/1; 4:B4/1,True,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,4,1:A4/2; 3:G4/1,1:B4/2; 3:A4/1,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,5,1:D6/1; 2:B4/1; 3:D5/1; 4:C5/1/2; 9/2:B4/1/2,1:D5/1; 2:B4/1; 3:D5/1; 4:C5/1/2; 9/2:B4/1/2,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,6,1:D5/1; 2:D5/1; 3:D5/1; 4:G4/1,1:D5/1; 2:D5/1; 3:D5/1; 4:G5/1,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,7,1:F#5/1; 2:E5/1; 3:E5/1; 4:D5/1,1:F#5/1; 2:E5/1/2; 5/2:E5/1/2; 3:D5/1; 4:C#5/1,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,8,1:C#5/2; 3:D5/1,1:E5/2; 3:D5/1,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,9,1:E5/1; 2:C5/1; 3:E5/1; 4:G4/1/2; 9/2:E5/1/2,1:E5/1; 2:C5/1; 3:E5/1; 4:G5/1/2; 9/2:E5/1/2,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,10,1:D5/1; 2:B4/1; 3:D5/1; 4:G4/1,1:D5/1; 2:B4/1; 3:D5/1; 4:G5/1,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,11,1:B3/1; 2:A4/1; 3:B4/1; 4:D5/1,1:C5/1; 2:B4/1/2; 5/2:B4/1/2; 3:A4/1; 4:G4/1,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,12,1:A4/2; 3:G4/1,1:B4/2; 3:A4/1,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,13,1:D6/1; 2:B4/1; 3:D5/1; 4:C5/1/2; 9/2:B4/1/2,1:D5/1; 2:B4/1; 3:D5/1; 4:C5/1/2; 9/2:B4/1/2,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,14,1:D5/1; 2:D5/1; 3:D5/1; 4:G4/1,1:D5/1; 2:D5/1; 3:D5/1; 4:G5/1,False,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,15,1:D5/1; 2:B4/1/2; 5/2:A4/1/2; 3:G4/1; 4:B4/1,1:D5/1; 2:B4/1/2; 5/2:A4/1/2; 3:G4/1; 4:B4/1,True,manual-08-furefolk.ly
+08-o-du-dejlige-groenne-trae,16,1:A4/2; 3:G4/1,1:A4/2; 3:G4/1,True,manual-08-furefolk.ly
+09-det-kimer-nu-til-julefest,0,1:F#4/1,1:F#4/1,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,1,1:F#4/2; 3:F#4/1,1:F#4/2; 3:F#4/1,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,2,1:D4/2; 3:F#4/1,1:D4/2; 3:F#4/1,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,3,1:A4/1; 2:B4/1; 3:A4/1,1:A4/3/2; 5/2:B4/1/2; 3:A4/1,False,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,4,1:F#4/2; 3:F#4/1,1:F#4/2; 3:F#4/1,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,5,1:G4/2; 3:E4/1,1:G4/2; 3:E4/1,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,6,1:F#4/2; 3:D4/1/2; 7/2:E4/1/2,1:F#4/2; 3:D4/1/2; 7/2:E4/1/2,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,7,1:F#4/1; 2:G4/1; 3:F#4/1,1:F#4/3/2; 5/2:G4/1/2; 3:F#4/1,False,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,8,1:E4/2; 3:E4/1,1:E4/2; 3:E4/1,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,9,1:E4/1; 2:F#4/1; 3:G4/1,1:E4/1; 2:F#4/1; 3:G4/1,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,10,1:F#4/2; 3:F#4/1,1:F#4/2; 3:F#4/1,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,11,1:E4/1; 2:F#4/1; 3:G4/1,1:E4/1; 2:F#4/1; 3:G4/1,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,12,1:F#4/2; 3:A4/1,1:F#4/2; 3:A4/1,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,13,1:D5/2; 3:F#4/1,1:D5/2; 3:F#4/1,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,14,1:E4/1; 2:F#4/1; 3:G4/1,1:E4/3/2; 5/2:F#4/1/2; 3:G4/1,False,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,15,1:D4/2; 3:C#4/1/2; 7/2:E4/1/2,1:D4/2; 3:C#4/1/2; 7/2:E4/1/2,True,xx-detkimer.mid
+09-det-kimer-nu-til-julefest,16,1:D4/2,1:D4/2,True,xx-detkimer.mid
+10-der-er-noget-i-luften,0,3/2:C4/1/4; 7/4:C4/1/4,3/2:C4/1/4; 7/4:C4/1/4,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,1,1:F4/3/4; 7/4:E4/1/4; 2:D4/1/2; 5/2:D4/1/2; 3:C4/1/2; 7/2:E4/1/2,1:F4/3/4; 7/4:E4/1/4; 2:D4/1/2; 5/2:D4/1/2; 3:C4/1/2; 7/2:E4/1/2,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,2,1:G4/3/4; 7/4:F4/1/4; 2:G4/1/2; 5/2:A4/1; 7/2:C4/1/2,1:G4/3/4; 7/4:F4/1/4; 2:G4/1/2; 5/2:A4/1; 7/2:C4/1/2,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,3,1:F4/3/4; 7/4:E4/1/4; 2:D4/1/2; 5/2:D4/1/2; 3:C4/1/2; 7/2:E4/1/2,1:F4/3/4; 7/4:E4/1/4; 2:D4/1/2; 5/2:D4/1/2; 3:C4/1/2; 7/2:E4/1/2,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,4,1:G4/3/4; 7/4:F4/1/4; 2:E4/1/2; 5/2:F4/1; 7/2:F4/1/4; 15/4:F4/1/4,1:G4/3/4; 7/4:F4/1/4; 2:E4/1/2; 5/2:F4/1; 7/2:F4/1/4; 15/4:F4/1/4,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,5,1:G4/3/4; 7/4:F4/1/4; 2:G4/1/2; 5/2:A4/1/2; 3:F4/1/2; 7/2:A4/1/2,1:G4/3/4; 7/4:F4/1/4; 2:G4/1/2; 5/2:A4/1/2; 3:F4/1/2; 7/2:A4/1/2,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,6,1:Bb4/3/4; 7/4:A4/1/4; 2:G4/1/2; 5/2:C5/1/2; 3:A4/1/2; 7/2:C5/1/2,1:Bb4/3/4; 7/4:A4/1/4; 2:G4/1/2; 5/2:C5/1/2; 3:A4/1/2; 7/2:C5/1/2,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,7,1:D5/3/2; 5/2:C5/1; 7/2:A4/1/2,1:D5/3/2; 5/2:C5/1; 7/2:A4/1/2,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,8,1:G4/5/2; 7/2:C4/1/2,1:G4/5/2; 7/2:C4/1/2,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,9,1:F4/3/4; 7/4:G4/1/4; 2:A4/1/2; 5/2:C4/1/2; 3:F4/1/2; 7/2:A4/1/2,1:F4/3/4; 7/4:G4/1/4; 2:A4/1/2; 5/2:C4/1/2; 3:F4/1/2; 7/2:A4/1/2,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,10,1:C5/3/2; 5/2:A4/1; 7/2:F4/1/2,1:C5/3/2; 5/2:A4/1; 7/2:F4/1/2,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,11,1:G4/3/2; 5/2:F4/1; 7/2:C4/1/2,1:G4/3/2; 5/2:F4/1; 7/2:C4/1/2,True,manual-10-oestjyderne.ly
+10-der-er-noget-i-luften,12,1:F4/5/2,1:F4/5/2,True,manual-10-oestjyderne.ly
+11-julen-har-bragt-velsignet-bud,1,1:F#5/1/2; 3/2:D5/1/2; 2:F#5/1/2; 5/2:A5/1; 7/2:F#5/1/2,1:F#5/1/2; 3/2:D5/1/2; 2:F#5/1/2; 5/2:A5/1; 7/2:F#5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,2,1:D5/1; 2:E5/1/2; 5/2:F#5/1; 7/2:D5/1/2,1:D5/1; 2:E5/1/2; 5/2:F#5/1; 7/2:D5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,3,1:B5/1; 2:B5/1/2; 5/2:A5/3/4; 13/4:G5/1/4; 7/2:F#5/1/2,1:B5/1; 2:B5/1/2; 5/2:A5/3/4; 13/4:G5/1/4; 7/2:F#5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,4,1:E5/3/2; 5/2:A4/1/2; 7/2:A5/1/2,1:E5/3/2; 5/2:A4/1/2; 7/2:A5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,5,1:F#5/1/2; 3/2:D5/1/2; 2:F#5/1/2; 5/2:A5/1; 7/2:F#5/1/2,1:F#5/1/2; 3/2:D5/1/2; 2:F#5/1/2; 5/2:A5/1; 7/2:F#5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,6,1:D5/1; 2:E5/1/2; 5/2:F#5/1; 7/2:A5/1/2,1:D5/1; 2:E5/1/2; 5/2:F#5/1; 7/2:A5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,7,1:E5/3/4; 7/4:F#5/1/4; 2:E5/1/2; 5/2:A5/3/4; 13/4:G#5/1/4; 7/2:A5/1/2,1:E5/3/4; 7/4:F#5/1/4; 2:E5/1/2; 5/2:A5/3/4; 13/4:G#5/1/4; 7/2:A5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,8,1:B5/3/2; 5/2:A5/1,1:B5/3/2; 5/2:A5/1,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,9,1:E5/3/4; 7/4:D5/1/4; 2:E5/1/2; 5/2:F#5/1; 7/2:F#5/1/2,1:E5/3/4; 7/4:D5/1/4; 2:E5/1/2; 5/2:F#5/1; 7/2:F#5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,10,1:G5/1; 2:E5/1/2; 5/2:F#5/1; 7/2:D5/1/2,1:G5/1; 2:E5/1/2; 5/2:F#5/1; 7/2:D5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,11,1:G5/1; 2:F#5/1/2; 5/2:E5/3/4; 13/4:F#5/1/4; 7/2:E5/1/2,1:G5/1; 2:F#5/1/2; 5/2:E5/3/4; 13/4:F#5/1/4; 7/2:E5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,12,1:E5/3/2; 5/2:A4/1/2; 7/2:A5/1/2,1:E5/3/2; 5/2:A4/1/2; 7/2:A5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,13,1:A5/1/2; 3/2:F#5/1/2; 2:G5/1/2; 5/2:A5/1; 7/2:F#5/1/2,1:A5/1/2; 3/2:F#5/1/2; 2:G5/1/2; 5/2:A5/1; 7/2:F#5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,14,1:E5/1/2; 3/2:G5/1/2; 2:F#5/1/2; 5/2:E5/1; 7/2:A5/1/2,1:E5/1/2; 3/2:G5/1/2; 2:F#5/1/2; 5/2:E5/1; 7/2:A5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,15,1:F#5/1/2; 3/2:G5/1/2; 2:B5/1/2; 5/2:A5/3/4; 13/4:G5/1/4; 7/2:F#5/1/2,1:F#5/1/2; 3/2:G5/1/2; 2:B5/1/2; 5/2:A5/3/4; 13/4:G5/1/4; 7/2:F#5/1/2,True,xx-julenharbragt.mid
+11-julen-har-bragt-velsignet-bud,16,1:F#5/1; 2:E5/1/2; 5/2:D5/3/2,1:F#5/1; 2:E5/1/2; 5/2:D5/3/2,True,xx-julenharbragt.mid
+12-soeren-banjomus,1,1:E4/1/3; 4/3:E4/1/3; 5/3:E4/1/3; 2:E4/3/4; 11/4:A3/1/4,1:E4/1/3; 4/3:E4/1/3; 5/3:E4/1/3; 2:E4/3/4; 11/4:C#4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,2,1:C#4/3/4; 7/4:E4/1/4; 2:C#4/1,1:F#4/3/4; 7/4:G#4/1/4; 2:F#4/1,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,3,1:E4/1/3; 4/3:E4/1/3; 5/3:E4/1/3; 2:E4/3/4; 11/4:A3/1/4,1:E4/1/3; 4/3:E4/1/3; 5/3:E4/1/3; 2:E4/3/4; 11/4:C#4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,4,1:C#4/1; 5/2:E4/1/2,1:F#4/3/2,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,5,1:C#4/3/4; 7/4:B4/1/4; 2:C#4/3/4; 11/4:B4/1/4,1:E4/3/4; 7/4:E4/1/4; 2:E4/3/4; 11/4:E4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,6,1:C#4/3/4; 7/4:E4/1/4; 2:C#4/3/4; 11/4:B4/1/4,1:F#4/3/4; 7/4:F#4/1/4; 2:F#4/3/4; 11/4:F#4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,7,1:E4/3/4; 7/4:F#4/1/4; 2:E4/3/4; 11/4:C#4/1/4,1:G#4/3/4; 7/4:A4/1/4; 2:G#4/3/4; 11/4:F#4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,8,1:A4/1,1:E4/3/2,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,9,1:F#4/1/3; 4/3:F#4/1/3; 5/3:F#4/1/3; 2:F#4/3/4; 11/4:B3/1/4,1:F#4/1/3; 4/3:F#4/1/3; 5/3:F#4/1/3; 2:F#4/3/4; 11/4:D4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,10,1:Eb4/3/4; 7/4:F#4/1/4; 2:Eb4/1,1:G#4/3/4; 7/4:A4/1/4; 2:G#4/1,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,11,1:F#4/1/3; 4/3:F#4/1/3; 5/3:F#4/1/3; 2:F#4/3/4; 11/4:B3/1/4,1:F#4/1/3; 4/3:F#4/1/3; 5/3:F#4/1/3; 2:F#4/3/4; 11/4:D4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,12,1:Eb4/1; 5/2:F#4/1/2,1:G#4/3/2,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,13,1:B3/3/4; 7/4:Eb4/1/4; 2:B4/3/4; 11/4:Eb4/1/4,1:F#4/3/4; 7/4:F#4/1/4; 2:F#4/3/4; 11/4:F#4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,14,1:C#4/3/4; 7/4:E4/1/4; 2:C#4/3/4; 11/4:E4/1/4,1:G#4/3/4; 7/4:A4/1/4; 2:G#4/3/4; 11/4:F#4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,15,1:A3/1; 5/2:A4/1/2,1:E4/3/4; 7/4:F#4/1/4; 2:E4/3/4; 11/4:F#4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,16,1:C#4/3/4; 7/4:E4/1/4; 2:C#4/3/4; 11/4:E4/1/4,1:E4/1; 5/2:E4/1/2,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,17,1:C#4/3/4; 7/4:A4/1/4; 2:B4/3/4; 11/4:C5/1/4,1:A4/3/4; 7/4:A4/1/4; 2:A4/3/4; 11/4:A4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,18,1:C#4/3/4; 7/4:B4/1/4; 2:A4/3/4; 11/4:G#4/1/4,1:A4/3/4; 7/4:E4/1/4; 2:F#4/3/4; 11/4:G4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,19,1:A4/1,1:G4/3/4; 7/4:F#4/1/4; 2:F#4/3/4; 11/4:F4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,20,1:B4/3/4; 7/4:B4/1/4; 2:B4/3/4; 11/4:B4/1/4,1:F#4/1; 5/2:F#4/1/2,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,21,1:C#4/3/4; 7/4:B4/1/4; 2:G#4/3/4; 11/4:B4/1/4,1:B4/3/4; 7/4:B4/1/4; 2:B4/3/4; 11/4:B4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,22,1:A4/3/4; 7/4:G#4/1/4; 2:A4/3/4; 11/4:Bb4/1/4,1:B4/3/4; 7/4:F#4/1/4; 2:G#4/3/4; 11/4:A4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,23,1:B4/1,1:G#4/3/4; 7/4:G#4/1/4; 2:A4/3/4; 11/4:Bb4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,24,1:E4/1/3; 4/3:E4/1/3; 5/3:E4/1/3; 2:E4/3/4; 11/4:A3/1/4,1:B4/3/2,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,25,1:C#4/3/4; 7/4:E4/1/4; 2:C#4/1,1:E4/1/3; 4/3:E4/1/3; 5/3:E4/1/3; 2:E4/3/4; 11/4:C#4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,26,1:E4/1/3; 4/3:E4/1/3; 5/3:E4/1/3; 2:E4/3/4; 11/4:A3/1/4,1:F#4/3/4; 7/4:G#4/1/4; 2:F#4/1,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,27,1:C#4/1; 5/2:E4/1/2,1:E4/1/3; 4/3:E4/1/3; 5/3:E4/1/3; 2:E4/3/4; 11/4:C#4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,28,1:C#4/3/4; 7/4:E4/1/4; 2:B4/3/4; 11/4:E4/1/4,1:G#4/3/2,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,29,1:C#4/1; 2:B4/3/4; 11/4:A4/1/4,1:F#4/3/4; 7/4:F4/1/4; 2:F#4/3/4; 11/4:G4/1/4,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,30,1:B4/3/4; 7/4:C5/1/4; 2:C#4/3/4; 11/4:D4/1/4,1:G#4/1; 2:E4/1,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,31,1:E4/1; 2:A3/1,1:A4/2,False,xx-szzrenbanjomus.mid
+12-soeren-banjomus,32,1:A4/2,,False,xx-szzrenbanjomus.mid
+13-dejlig-er-jorden,1,1:D4/2; 3:D4/1; 4:D4/1,1:D4/2; 3:D4/1; 4:D4/1,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,2,1:E4/1; 2:C#4/1; 3:D4/2,1:E4/1; 2:C#4/1; 3:D4/2,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,3,1:F#4/1; 2:F#4/1; 3:F#4/1; 4:F#4/1,1:F#4/1; 2:F#4/1; 3:F#4/1; 4:F#4/1,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,4,1:G4/1; 2:E4/1; 3:F#4/2,1:G4/1; 2:E4/1; 3:F#4/2,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,5,1:A4/2; 3:D5/1; 4:B4/1,1:A4/2; 3:D5/1; 4:B4/1,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,6,1:A4/2; 3:G4/1; 4:F#4/1,1:A4/2; 3:G4/1; 4:F#4/1,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,7,1:G4/2; 3:F#4/2,1:G4/2; 3:F#4/2,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,8,1:E4/3,1:E4/3,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,9,1:A4/2; 3:B4/1; 4:A4/1,1:A4/2; 3:B4/1; 4:A4/1,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,10,1:A4/1; 2:F#4/1; 3:G4/2,1:A4/1; 2:F#4/1; 3:G4/2,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,11,1:G4/2; 3:A4/1; 4:G4/1,1:G4/2; 3:A4/1; 4:G4/1,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,12,1:G4/1; 2:E4/1; 3:F#4/1; 4:F#4/1,1:G4/1; 2:E4/1; 3:F#4/1; 4:F#4/1,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,13,1:F#4/1; 2:F#4/1; 3:A4/1; 4:G4/1,1:F#4/1; 2:F#4/1; 3:A4/1; 4:G4/1,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,14,1:F#4/2; 3:E4/2,1:F#4/2; 3:E4/2,True,xx-dejligerjorden.mid
+13-dejlig-er-jorden,15,1:D4/3,1:D4/4,False,xx-dejligerjorden.mid
+14-nu-er-det-jul-igen,1,1:G4/1; 2:G4/1; 3:G4/1,1:G4/1; 2:G4/1; 3:G4/1,True,14-nodedyrene.mid
+14-nu-er-det-jul-igen,2,1:D4/1; 2:B3/1; 3:D4/1,1:D4/1; 2:B3/1; 3:D4/1,True,14-nodedyrene.mid
+14-nu-er-det-jul-igen,3,1:G4/1; 2:G4/1; 3:G4/1,1:G4/1; 2:G4/1; 3:G4/1,True,14-nodedyrene.mid
+14-nu-er-det-jul-igen,4,1:D4/1; 2:B3/1; 3:D4/1,1:D4/1; 2:B3/1; 3:D4/1,True,14-nodedyrene.mid
+14-nu-er-det-jul-igen,5,1:G4/1; 2:F#4/1; 3:G4/1,1:G4/1; 2:F#4/1; 3:G4/1,True,14-nodedyrene.mid
+14-nu-er-det-jul-igen,6,1:A4/1; 2:B4/1; 3:C5/1,1:A4/1; 2:B4/1; 3:C5/1,True,14-nodedyrene.mid
+14-nu-er-det-jul-igen,7,1:D5/2; 3:D5/1,1:D5/2; 3:D5/2,False,14-nodedyrene.mid
+14-nu-er-det-jul-igen,8,1:D5/2,,False,14-nodedyrene.mid
+14-nu-er-det-jul-igen,9,1:C5/1; 2:C5/1; 3:E5/1,1:C5/1; 2:C5/1; 3:E5/1,True,14-nodedyrene.mid
+14-nu-er-det-jul-igen,10,1:C5/2; 3:B4/1,1:C5/1; 2:C5/2,False,14-nodedyrene.mid
+14-nu-er-det-jul-igen,11,1:B4/1; 2:D5/1; 3:B4/1,1:B4/1; 2:B4/1; 3:D5/1,False,14-nodedyrene.mid
+14-nu-er-det-jul-igen,12,1:B4/1; 2:B4/1; 3:A4/1,1:B4/1; 2:B4/1; 3:B4/1,False,14-nodedyrene.mid
+14-nu-er-det-jul-igen,13,1:B4/1; 2:C5/1; 3:A4/1,1:A4/1; 2:B4/1; 3:C5/1,False,14-nodedyrene.mid
+14-nu-er-det-jul-igen,14,1:G4/1; 2:F#4/1; 3:A4/2,1:A4/1; 2:G4/1; 3:F#4/1,False,14-nodedyrene.mid
+14-nu-er-det-jul-igen,15,2:G4/2,1:A4/2; 3:G4/2,False,14-nodedyrene.mid

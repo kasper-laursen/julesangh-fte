@@ -1,0 +1,1013 @@
+[
+  {
+    "number": 1,
+    "title": "Juletræet med sin pynt",
+    "credit": "Tekst: Mogens Lorentzen | Melodi: Egil Harder, 1940 | D-dur | 4/4 | Moderato",
+    "score": "01-juletraeet-med-sin-pynt",
+    "columns": 2,
+    "split": 3,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "Juletræet med sin pynt",
+          "venter på, vi får begyndt.",
+          "Aldrig har det vær't så grønt,",
+          "aldrig har det vær't så kønt.",
+          "Og fra selve himlen gled",
+          "vist den store stjerne ned."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "Hjerter klippet med en saks",
+          "af den fingernemme slags,",
+          "kræmmerhus med krøllet hank,",
+          "som så let får en skavank,",
+          "kurve, kugler, fugle, flag,",
+          "op og ned og for og bag ..."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "Når de mange fine ting",
+          "hænger roligt rundt omkring,",
+          "og når alle lys er tændt,",
+          "og her lugter brunt og brændt,",
+          "er det som en sommerdag",
+          "dér, hvor træet kommer fra."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 4,
+        "lines": [
+          "Alle vegne ud og ind",
+          "glimrer edderkoppespind ...",
+          "mon der ikke bor en spurv",
+          "her i denne lille kurv?",
+          "Kræmmerhus med nødder i",
+          "er grangiv'lig kogleri."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 5,
+        "lines": [
+          "Juletræet på besøg",
+          "hilser os fra eg og bøg",
+          "med besked derude fra,",
+          "at det lysner dag for dag,",
+          "og at solen fra sit skjul",
+          "ønsker os en glæd'lig jul."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Højt fra træets grønne top",
+    "credit": "Tekst: Peter Faber | Melodi: Emil Horneman, 1848 | F-dur | 4/4 | Lystigt",
+    "score": "02-hoejt-fra-traeets-groenne-top",
+    "columns": 2,
+    "split": 4,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "Højt fra træets grønne top",
+          "stråler juleglansen",
+          "spillemand, spil lystigt op",
+          "nu begynder dansen.",
+          "Læg nu smukt din hånd i min",
+          "ikke rør' ved den rosin!",
+          "Først skal træet vises",
+          "siden skal det spises."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "Se, børnlil', nu går det godt",
+          "I forstår at trave,",
+          "lad den lille Signe blot",
+          "få sin julegave.",
+          "Løs kun selv det røde bånd!",
+          "Hvor du ryster på din hånd",
+          "Når du strammer garnet,",
+          "kvæler du jo barnet!"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "Peter har den gren så kær,",
+          "hvorpå trommen hænger",
+          "hver gang han den kommer nær",
+          "vil han ikke længere.",
+          "Hvad du ønsker, skal du få",
+          "når jeg blot kan stole på",
+          "at du ej vil tromme",
+          "før min sang er omme."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 4,
+        "lines": [
+          "Anna, hun har ingen ro",
+          "før hun får sin pakke",
+          "fire alen merino",
+          "til en vinterfrakke.",
+          "Barn, du bli'r mig alt for dyr",
+          "men da du så propert syr",
+          "sparer vi det atter,",
+          "ikke sandt, min datter?"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 5,
+        "lines": [
+          "Denne fane ny og god",
+          "giver jeg til Henrik.",
+          "Du er stærk og du har mod",
+          "du skal være fændrik.",
+          "Hvor han svinger fanen kækt",
+          "Børn, I skylder ham respekt",
+          "vid, det er en ære,",
+          "Dannebrog at bære."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 6,
+        "lines": [
+          "O, hvor er den blød og rar",
+          "sikken dejlig hue!",
+          "Den skal sikre bedstefar",
+          "imod frost og snue.",
+          "Lotte, hun kan være stolt",
+          "tænk jer, hun har garnet holdt!",
+          "Det kan Hanne ikke,",
+          "hun kan bare strikke."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 7,
+        "lines": [
+          "Børn, nu er jeg bleven træt",
+          "og I får ej mere.",
+          "Moder er i køkkenet,",
+          "nu skal hun traktere.",
+          "Derfor får hun denne pung,",
+          "løft engang, hvor den er tung!",
+          "Julen varer længe,",
+          "koster mange penge."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Dejlig er den himmel blå",
+    "credit": "Tekst: N.F.S. Grundtvig | Melodi: J.G. Meidell | D-dur | 4/4 | Roligt",
+    "score": "03-dejlig-er-den-himmel-blaa",
+    "columns": 2,
+    "split": 4,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "Dejlig er den himmel blå,",
+          "lyst det er at se derpå,",
+          "hvor de gyldne stjerner blinke,",
+          "hvor de smile, hvor de vinke",
+          "//: os fra jorden op til sig. ://"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "Det var midt i julenat,",
+          "hver en stjerne glimted mat,",
+          "men med ét der blev at skue",
+          "én så klar på himlens bue",
+          "//: som en lille stjernesol. ://"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "Når den stjerne lys og blid",
+          "sig lod se ved midnatstid,",
+          "var det sagn fra gamle dage,",
+          "at en konge uden mage",
+          "//: skulle fødes på vor jord. ://"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 4,
+        "lines": [
+          "Vise mænd fra Østerland",
+          "drog i verden ud på stand",
+          "for den konge at oplede,",
+          "for den konge at tilbede,",
+          "//: som var født i samme stund. ://"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 5,
+        "lines": [
+          "De ham fandt i Davids hjem,",
+          "de ham fandt i Betlehem",
+          "uden spir og kongetrone,",
+          "der kun sad en fattig kone,",
+          "//: vugged barnet i sit skød. ://"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 6,
+        "lines": [
+          "Stjernen ledte vise mænd",
+          "til vor Herre Kristus hen;",
+          "vi har og en ledestjerne,",
+          "og når vi den følger gerne,",
+          "//: kommer vi til Jesus Krist. ://"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 7,
+        "lines": [
+          "Denne stjerne lys og mild,",
+          "som kan aldrig lede vild,",
+          "er hans Guddoms-ord det klare,",
+          "som han os lod åbenbare",
+          "//: til at lyse for vor fod. ://"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Sikken voldsom trængsel og alarm",
+    "credit": "Tekst: Peter Faber | Melodi: efter Adolf Müller, dansk variant | F-dur | 3/4",
+    "score": "04-sikken-voldsom-traengsel-og-alarm",
+    "columns": 2,
+    "split": 4,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "Sikken voldsom trængsel og alarm,",
+          "det er koldt, og man må gå sig varm.",
+          "Lygten tændes klokken fire alt,",
+          "det skal være aften med gevalt.",
+          "Midt på gaden sælges træ'r og frugt,",
+          "se butikken, hvor den stråler smukt!",
+          "Varer kan man få i tusindvis,",
+          "tænk dem bare: under indkøbspris.",
+          "Pris, pris, pris, pris, pris, pris,",
+          "tænk dem bare: under indkøbspris,",
+          "pris, pris, pris, pris, pris,",
+          "tænk dem bare: under indkøbspris!"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "Håndværksmanden han må holde her,",
+          "kunstneren har også sit besvær.",
+          "Og hans værker spredes vidt omkring,",
+          "takket være Hornemann og Bing!",
+          "Man af kundskabsvæsnet daglig ser,",
+          "at poeterne bli'r fler og fler.",
+          "Selv min lille bly forfrosne fugl",
+          "kvidrer med i dag, for det er jul.",
+          "Jul, jul, jul, jul, jul,",
+          "kvidrer med i dag, for det er jul,",
+          "jul, jul, jul, jul, jul,",
+          "kvidrer med i dag, for det er jul,"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "Pyntet smukt af en usynlig hånd",
+          "står nu træet der med lys og bånd.",
+          "Døren åbnes, og man strømmer ind,",
+          "kredsen sluttes med begejstret sind.",
+          "Børnene de hopper rask af sted,",
+          "bedstefader han er også med,",
+          "lad os tage del i deres sang,",
+          "brødre, vi var også børn engang.",
+          "Gang, gang, gang, gang, gang, gang,",
+          "brødre, vi var også børn engang,",
+          "gang, gang, gang, gang, gang,",
+          "brødre, vi var også børn engang."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 4,
+        "lines": [
+          "Juleaften, o hvor er du sød,",
+          "så skal alle folk ha' risengrød,",
+          "æbleskiven bliver flittigt vendt,",
+          "gåsestegen er til bag'ren sendt.",
+          "Bonden sidder tidligt ved sit fad,",
+          "sikken Guds velsignelse af mad,",
+          "lænkehunden selv får dobbelt sul,",
+          "den skal også vide, det er jul.",
+          "Jul, jul, jul, jul, jul, jul,",
+          "den skal også vide, det er jul,",
+          "jul, jul, jul, jul, jul,",
+          "den skal også vide, det er jul."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 5,
+        "lines": [
+          "Når man ikke er en doven krop,",
+          "står man julemorgen tidligt op.",
+          "Klokken kimer, gaden er så glat,",
+          "kirken lyser i den stille nat.",
+          "Indenfor er sang og festlig fred,",
+          "og man føler sig så vel derved,",
+          "allerhelst når præk'nen ikke du'r,",
+          "thi så får man sig en lille lur.",
+          "Lur, lur, lur, lur, lur, lur,",
+          "thi så får man sig en lille lur,",
+          "lur, lur, lur, lur, lur,",
+          "thi så får man sig en lille lur."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 6,
+        "lines": [
+          "Op ad dagen går man byen rundt,",
+          "trækker vejret lidt, det er så sundt.",
+          "Alle folk er i den nye stads,",
+          "men om aftnen er der fint kalas.",
+          "Gud velsigne den, som først opfandt",
+          "det at lege jul og give pant.",
+          "Unge pige, lad os lege skjul,",
+          "giv mig kun et kys, det er jo jul.",
+          "Jul, jul, jul, jul, jul, jul,",
+          "giv mig kun et kys, det er jo jul,",
+          "jul, jul, jul, jul, jul,",
+          "giv mig kun et kys, det er jo jul."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 7,
+        "lines": [
+          "Du som skænkte os den skønne fest,",
+          "hvad der båder os, det ved du bedst,",
+          "dog har jeg det håb, at - før jeg dør -",
+          "du ej nægter mig en vis favør:",
+          "Drej kun universet helt omkring,",
+          "vend kun op og ned på alle ting,",
+          "jorden med, thi den er falsk og hul,",
+          "rør blot ikke ved min gamle jul.",
+          "Jul, jul, jul, jul, jul, jul,",
+          "rør blot ikke ved min gamle jul,",
+          "jul, jul, jul, jul, jul,",
+          "rør blot ikke ved min gamle jul."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "På loftet sidder nissen med sin julegrød",
+    "credit": "Tekst: Margrethe Munthe | Melodi: tysk Rheinländer, tilskrevet Otto Teich | D-dur til G-dur | 4/4",
+    "score": "05-paa-loftet-sidder-nissen",
+    "columns": 2,
+    "split": 2,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "På loftet sidder nissen med sin julegrød,",
+          "sin julegrød, så god og sød,",
+          "han nikker, og han spiser, og han er så glad",
+          "for julegrød er hans bedste mad.",
+          "Men rundt omkring står alle de små rotter,",
+          "og de skotter, og de skotter:",
+          "\"Vi vil så gerne ha' lidt julegodter,\"",
+          "og de danser, danser rundt i ring."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "Men nissefar han truer med sin store ske:",
+          "\"Vil I nu se at kom' af sted,",
+          "for jeg vil ha' min julegrød i ro og fred,",
+          "og ingen, ingen vil jeg dele med.\"",
+          "Men rotterne de hopper, og de danser,",
+          "og de svinser, og de svanser,",
+          "de kikker efter grøden, og de standser,",
+          "og de står om nissen tæt i ring."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "Men nissefar han er en lille hidsigprop,",
+          "og med sin krop han gør et hop:",
+          "\"Jeg henter katten, hvis I ikke holder op,",
+          "når katten kommer, skal det nok bli' stop.\"",
+          "Så bliver alle rotterne så bange,",
+          "åh, så bange, åh, så bange,",
+          "de vender sig og danser et par gange,",
+          "og en, to, tre, så er de væk!"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Glade jul, dejlige jul",
+    "credit": "Dansk tekst: B.S. Ingemann | Melodi: Franz Xaver Gruber, 1818 | C-dur | 6/8",
+    "score": "06-glade-jul-dejlige-jul",
+    "columns": 1,
+    "split": null,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "Glade jul, dejlige jul,",
+          "engle daler ned i skjul!",
+          "Hid de flyver med paradisgrønt,",
+          "hvor de ser, hvad for Gud er kønt,",
+          "lønlig iblandt os de går,",
+          "- lønlig iblandt os de går!"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "Julefryd, evige fryd,",
+          "hellig sang med himmelsk lyd!",
+          "Det er englene, hyrderne så,",
+          "dengang Herren i krybben lå,",
+          "evig er englenes sang,",
+          "- evig er englenes sang."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "Fred på jord, fryd på jord,",
+          "Jesusbarnet blandt os bor!",
+          "Engle sjunger om barnet så smukt,",
+          "han har Himmerigs dør oplukt,",
+          "salig er englenes sang,",
+          "- salig er englenes sang."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 4,
+        "lines": [
+          "Salig fred, himmelsk fred",
+          "toner julenat herned!",
+          "Engle bringer til store og små",
+          "bud om ham, som i krybben lå;",
+          "fryd dig, hver sjæl, han har frelst,",
+          "- fryd dig, hver sjæl, han har frelst!"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "En rose så jeg skyde",
+    "credit": "Dansk tekst: Thomas Laub | Melodi: Köln 1599, efter Spillefolk | D-dur | skiftende taktarter",
+    "score": "07-en-rose-saa-jeg-skyde",
+    "columns": 1,
+    "split": null,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "En rose så jeg skyde",
+          "op af den frosne jord,",
+          "alt som os fordum spå'de",
+          "profetens trøsteord.",
+          "Den rose spired frem",
+          "midt i den kolde vinter",
+          "om nat ved Betlehem."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "For rosen nu jeg kvæder",
+          "om kap med Himlens hær.",
+          "En jomfru var hans moder,",
+          "Maria ren og skær.",
+          "I ham brød lyset frem",
+          "midt i den mørke vinter",
+          "om nat ved Betlehem."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "Den rose fin og lille",
+          "har dejlig duft og skær;",
+          "den lyse for os ville",
+          "og sprede mørket her;",
+          "i sandhed mand og Gud;",
+          "af syndens nød og pine",
+          "han nådig hjalp os ud."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "O, du dejlige grønne træ",
+    "credit": "Tekst: Hans Ahlmann | Melodi: Ludolf Nielsen, 1922 | G-dur | 4/4",
+    "score": "08-o-du-dejlige-groenne-trae",
+    "columns": 2,
+    "split": 3,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "O, du dejlige, grønne træ,",
+          "som stråler til julens ære!",
+          "Stuen dufter så grønt og godt,",
+          "hvor kommer du fra, du kære?",
+          "Stod du skjult mellem birk og bøg.",
+          "hvor ekko i skoven runger?",
+          "Fik du tit af en ræv besøg",
+          "der leged' med sine unger?"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "O, du dejlige, grønne træ,",
+          "vi hilser dig glad og gerne!",
+          "Højt i toppen har moder hængt.",
+          "en strålende julestjerne.",
+          "Juleaften er skøn at se,",
+          "og sorgernes skarer fløjne,",
+          "julelyset og glimmersne",
+          "er spejlet i alles øjne."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "O, du dejlige, grønne træ",
+          "med lys, som Vorherre tænder!",
+          "Se, vi danner en krans om dig",
+          "af unge og gamle hænder;",
+          "her går lille, og her går stor,",
+          "af hjertets dyb vi sjunger;",
+          "her går far og min søde mor,",
+          "og nikker til deres unger."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 4,
+        "lines": [
+          "Der går Bedste med smil om kind,",
+          "og der har vi tante Lene,",
+          "der går søster og kigger ind",
+          "imellem de grønne grene.",
+          "Her er alle i ly og læ",
+          "i skæret af juleflammen -",
+          "o, du dejlige, grønne træ,",
+          "som samler os allesammen!"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 5,
+        "lines": [
+          "Vintertiden er mørk og lang,",
+          "og døgnet så langsomt skrider;",
+          "du er kommet med lys og sang",
+          "og budskab om grønne tider;",
+          "du fortæller, at vinterblæst",
+          "og kulde er snarlig omme.",
+          "Vær du altid vor gode gæst,",
+          "når julen har meldt sit komme!"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "Det kimer nu til julefest",
+    "credit": "Tekst: N.F.S. Grundtvig | Melodi: C.C.N. Balle | D-dur | 3/4",
+    "score": "09-det-kimer-nu-til-julefest",
+    "columns": 2,
+    "split": 5,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "Det kimer nu til julefest,",
+          "det kimer for den høje gæst,",
+          "som steg til lave hytter ned",
+          "med nytårsgaver: fryd og fred."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "O, kommer med til Davids by,",
+          "hvor engle sjunge under sky;",
+          "o, ganger med på marken ud,",
+          "hvor hyrder høre nyt fra Gud!"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "Og lad os gå med stille sind",
+          "som hyrderne til barnet ind,",
+          "med glædestårer takke Gud",
+          "for miskundhed og nådebud!"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 4,
+        "lines": [
+          "O Jesus, verden vid og lang",
+          "til vugge var dig dog for trang,",
+          "for ringe, om med guld tilredt",
+          "og perlestukken, silkebredt."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 5,
+        "lines": [
+          "Men verdens ære, magt og guld",
+          "for dig er ikkun støv og muld;",
+          "i krybben lagt, i klude svøbt,",
+          "et himmelsk liv du har mig købt."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 6,
+        "lines": [
+          "Velan, min sjæl, så vær nu glad,",
+          "og hold din jul i Davids stad!",
+          "ja, pris din Gud i allen stund",
+          "med liflig sang af hjertens grund!"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 7,
+        "lines": [
+          "Ja, sjunge hver, som stamme kan:",
+          "Nu tændtes lys i skyggers land,",
+          "og ret som midnats-hanen gol,",
+          "blev Jakobs stjerne til en sol."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 8,
+        "lines": [
+          "Nu kom han, patriarkers håb,",
+          "med flammeord og himmeldåb;",
+          "og barnet tyder nu i vang,",
+          "hvad David dunkelt så og sang."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 9,
+        "lines": [
+          "Kom, Jesus! vær vor hyttegæst,",
+          "hold selv i os din julefest,",
+          "da skal med Davids harpe-klang",
+          "dig takke højt vor nytårssang!"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Der er noget i luften",
+    "credit": "Tekst og melodi: Vilhelm Gregersen | F-dur | 6/8 | Vuggende",
+    "score": "10-der-er-noget-i-luften",
+    "columns": 1,
+    "split": null,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "Der er noget i luften, jeg ved ikke hvad,",
+          "som forår, skønt skoven har mistet hvert blad.",
+          "Der er noget i luften, som rosernes duften,",
+          "som fuglenes fryd,",
+          "skønt rosen er falmet, og fuglen er draget mod syd."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "Der er noget i luften, som gør mig så glad,",
+          "som frisker mit hjerte i ungdommens bad.",
+          "Der er noget herinde, et strålende minde",
+          "med kærter og sang",
+          "om julen derhjemme, derhjemme hos moder en gang."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "Der er noget i luften, et barndommens bud,",
+          "som lyser imod mig som stjernen fra Gud,",
+          "som leder mig stille til frelseren lille",
+          "med barndommens fryd,",
+          "skønt barndommen flygted' som fuglen, der rejste mod syd."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 4,
+        "lines": [
+          "O kom til os alle, du højtidens drot,",
+          "om lokken er gylden, om håret er gråt,",
+          "udbred dine hænder, mens lysene brænder,",
+          "og skænk os din fred,",
+          "thi evig, ja evig er glæden, når du følger med."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "title": "Julen har bragt velsignet bud",
+    "credit": "Tekst: B.S. Ingemann | Melodi: C.E.F. Weyse | D-dur | 6/8",
+    "score": "11-julen-har-bragt-velsignet-bud",
+    "columns": 2,
+    "split": 2,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "Julen har bragt velsignet bud.",
+          "Nu glædes gamle og unge:",
+          "Hvad englene sang i verden ud,",
+          "nu alle små børn skal sjunge.",
+          "Grenen fra livets træ står skønt",
+          "med lys som fugle på kviste.",
+          "Det barn, som sig glæder fromt og kønt,",
+          "skal aldrig den glæde miste."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "Glæden er jordens gæst i dag",
+          "med himmelkongen den lille.",
+          "Du fattige spurv! Flyv ned fra tag",
+          "med duen til julegilde!",
+          "Dans, lille barn, på moders skød!",
+          "En dejlig dag er oprunden:",
+          "I dag blev vor kære frelser fød",
+          "og paradisvejen funden."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "Frelseren selv var barn som vi,",
+          "i dag han lå i sin vugge.",
+          "Den have, Guds engle flyve i,",
+          "vil Jesus for os oplukke.",
+          "Himmerigs konge blandt os bor,",
+          "han juleglæden os bringer,",
+          "han favner hver barnesjæl på jord",
+          "og lover os englevinger."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "title": "Søren Banjomus",
+    "credit": "Tekst: Otto Brandenburg | Melodi: traditionel amerikansk | A-dur | 2/4 | Muntert",
+    "score": "12-soeren-banjomus",
+    "columns": 2,
+    "split": 2,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "chorus",
+        "number": null,
+        "lines": [
+          "Skillema-dinka-dinka-du, skillema-dinka-du",
+          "Hør på Søren Banjomus, han spiller nemlig nu",
+          "Skillema-dinka-dinka-du, skillema-dinka-du",
+          "Kom og syng og dans med os, det syn's vi, at I sku'",
+          "Vi glæder os til juleaften, så bli'r træet tændt",
+          "Og vi får fine julegaver, ih, hvor er vi spændt",
+          "Skillema-dinka-dinka-du, skillema-dinka-du",
+          "Bar' det altså snart var jul"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "På loftet sidder nissen, ham, I ved, der er så sød",
+          "Han er så mæt, for han har spist et stort fad julegrød",
+          "Nu sidder han i stolen, og han snorker som en bjørn",
+          "Og drømmer om de gaver han skal gi' til byens børn",
+          "Og Lurifax, hans kat, der ellers altid er så fræk",
+          "Den drømmer sødt om røget sild med flødeovertræk",
+          "Så pusler det og pludselig fra musehullet klang",
+          "En munter lille banjo-sang"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "\"Kom med,\" sa' Søren Banjomus, \"de sover begge to",
+          "Nu ska' vi lave skæg\", \"juhu\", sa' musene og lo",
+          "Og frem fra musehullet myldrede store mus og små",
+          "Ja, selv den allermindste Tim, der knap nok kunne gå",
+          "Om Lurifax og nissefar de dansede en vals",
+          "Og lille Tim bandt nissens skæg i missekattens hals",
+          "Og mens de slæbte bort med ost og julelækkeri",
+          "Sang alle med på denne melodi:"
+        ]
+      },
+      {
+        "kind": "songending",
+        "number": null,
+        "lines": [
+          "Skillema-dinka-dinka-du, skillema-dinka-du...",
+          "...",
+          "Bar' det altså snart var jul - ka' ikke vente",
+          "Bar' det altså snart var jul - ka' ikke vente",
+          "Bar' det altså snart var jul"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "title": "Dejlig er jorden",
+    "credit": "Dansk tekst: B.S. Ingemann | Schlesisk folkemelodi | D-dur | 4/4 | Højtideligt",
+    "score": "13-dejlig-er-jorden",
+    "columns": 1,
+    "split": null,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "Dejlig er jorden,",
+          "prægtig er Guds himmel,",
+          "skøn er sjælenes pilgrimsgang!",
+          "Gennem de fagre",
+          "riger på jorden",
+          "gå vi til paradis med sang!"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "Tider skal komme,",
+          "tider skal henrulle,",
+          "slægt skal følge slægters gang;",
+          "aldrig forstummer",
+          "tonen fra himlen",
+          "i sjælens glade pilgrimssang."
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 3,
+        "lines": [
+          "Englene sang den",
+          "først for markens hyrder;",
+          "skønt fra sjæl til sjæl det lød:",
+          "Fred over jorden!",
+          "Menneske, fryd dig,",
+          "os er en evig frelser fød!"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "title": "Nu er det jul igen",
+    "credit": "Traditionel dansk sangleg | G-dur | 3/4, sluttakt 4/4 | Rask",
+    "score": "14-nu-er-det-jul-igen",
+    "columns": 1,
+    "split": null,
+    "font_size": 10.5,
+    "leading": 12,
+    "blocks": [
+      {
+        "kind": "vers",
+        "number": 1,
+        "lines": [
+          "//: Nu' det jul igen og",
+          "nu' det jul igen",
+          "og julen varer li' til påske ://"
+        ]
+      },
+      {
+        "kind": "vers",
+        "number": 2,
+        "lines": [
+          "//: Nej det' ikke sandt,",
+          "nej det ikke sandt,",
+          "for ind imellem kommer fasten. ://"
+        ]
+      }
+    ]
+  }
+]

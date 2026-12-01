@@ -1,0 +1,44 @@
+{{Sang Infomation
+       | Navn = 
+       | Billed = Dejlig er jorden.png
+       | Forfatter = [[Forfatter:Bernhard Severin Ingemann| B.S. Ingemann]], 1850
+       | Komponist = ukendt komponist fra Schlesien (sydvestlige Polen), 18. årh.  
+       | Midi = [http://musescore.com/sheetmusic?text=Dejlig+er+jorden MuseScore noder]
+       | Ogg = [[media: Dejlig er jorden.ogg|Lyt her]]
+       | MuseScore = [http://musescore.com/sheetmusic?text=Dejlig+er+jorden MuseScore]
+       | Lilypond = 		
+       | violin =
+       | Link = Dejlig er jorden
+}}
+
+Dejlig er jorden, <br/>
+prægtig er Guds himmel, <br/>
+skøn er sjælenes pilgrimsgang! <br/>
+Gennem de fagre <br/>
+riger på jorden <br/>
+gå vi til paradis med sang! <br/> <br/>
+
+Tider skal komme, <br/>
+tider skal henrulle, <br/>
+slægt skal følge slægters gang. <br/>
+Aldrig forstummer <br/>
+tonen fra himlen <br/>
+i sjælens glade pilgrimssang. <br/> <br/>
+
+Englene sang den <br/>
+først for markens hyrder, <br/>
+skønt fra sjæl til sjæl det lød: <br/>
+Fred over jorden! <br/>
+Menneske, fryd dig, <br/>
+os er en evig frelser fød!
+
+{{PD-old-70-1923}}
+
+[[Kategori:1850]]
+[[Kategori:Julesange]]
+[[Kategori:Salmer]]
+[[Kategori:B.S. Ingemann forfatter]]
+[[Kategori:Anonym komponist]]
+
+[[no:Deilig er jorden]]
+[[sv:Härlig är jorden]]

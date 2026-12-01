@@ -1,0 +1,49 @@
+{{Sang Infomation
+       | Navn = 
+       | Billed = Glade jul, dejlige jul.png
+       | Forfatter = [[Forfatter:Bernhard Severin Ingemann | B.S. Ingemann]], 1850
+       | Komponist = [[w:Frans Xaver Gruber|Frans Xaver Gruber]], 1818
+       | Midi = [http://musescore.com/sheetmusic?text=glade+jul MuseScore noder]
+       | Ogg = [[media:Glade jul, dejlige jul.ogg|Lyt her]]
+       | MuseScore = [http://musescore.com/sheetmusic?text=glade+jul MuseScore]
+       | Lilypond = 		
+       | violin =
+       | Link = Glade jul, dejlige jul
+}}
+
+
+Glade jul, dejlige jul,<br/>
+engle daler ned i skjul<br/>
+Hid de flyver med paradisgrønt<br/>
+hvor de ser, hvad for Gud er kønt<br/>
+lønlig iblandt os de går<br/>
+lønlig iblandt os de går.<br/>
+<br/>
+Julefred, evige fred<br/>
+hellig sang med himmelsk lyd<br/>
+Det er englene, hyrderne så<br/>
+dengang Herren i krybben lå<br/>
+evig er englenes sang<br/>
+evig er englenes sang.<br/>
+<br/>
+Fred på jord, fryd på jord<br/>
+Jesusbarnet blandt os bor!<br/>
+Engle sjunger om barnet så smukt,<br/>
+han har Himmerigs dør oplukt,<br/>
+salig er englenes sang<br/>
+salig er englenes sang.<br/>
+<br/>
+Salig fred, himmelsk fred<br/>
+toner julenat herned!<br/>
+Engle bringer til store og små<br/>
+bud om ham, som i krybben lå;<br/>
+fryd dig, hver sjæl han har frelst!<br/>
+fryd dig, hver sjæl han har frelst!<br/>
+
+{{PD-old-70-1923}}
+
+[[Kategori:1850]]
+[[Kategori:Julesange]]
+[[Kategori:Salmer]]
+[[Kategori:B.S. Ingemann forfatter]]
+[[Kategori:Franz Xaver Gruber komponist]]

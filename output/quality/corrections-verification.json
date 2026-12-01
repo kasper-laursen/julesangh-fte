@@ -1,0 +1,166 @@
+{
+  "date": "2026-11-17",
+  "songs": [
+    {
+      "song": "01-juletraeet-med-sin-pynt",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 42,
+      "lyric_slots": 42,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "02-hoejt-fra-traeets-groenne-top",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 52,
+      "lyric_slots": 52,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 8,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "03-dejlig-er-den-himmel-blaa",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 44,
+      "lyric_slots": 44,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "04-sikken-voldsom-traengsel-og-alarm",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 102,
+      "lyric_slots": 102,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "05-paa-loftet-sidder-nissen",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 81,
+      "lyric_slots": 81,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "06-glade-jul-dejlige-jul",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 45,
+      "lyric_slots": 45,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "07-en-rose-saa-jeg-skyde",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 45,
+      "lyric_slots": 45,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "08-o-du-dejlige-groenne-trae",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 64,
+      "lyric_slots": 64,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "09-det-kimer-nu-til-julefest",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 32,
+      "lyric_slots": 32,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "10-der-er-noget-i-luften",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 55,
+      "lyric_slots": 55,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "11-julen-har-bragt-velsignet-bud",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 66,
+      "lyric_slots": 66,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "12-soeren-banjomus",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 103,
+      "lyric_slots": 103,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0,
+      "last_ending_syllables": 13
+    },
+    {
+      "song": "13-dejlig-er-jorden",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 37,
+      "lyric_slots": 37,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    },
+    {
+      "song": "14-nu-er-det-jul-igen",
+      "melody_matches_locked_reference": true,
+      "lyric_syllables": 39,
+      "lyric_slots": 39,
+      "audible_midi_tracks": 2,
+      "max_lh_span_semitones": 9,
+      "max_simultaneous_lh_notes": 3,
+      "shared_keys": 0,
+      "lilypond_warnings": 0
+    }
+  ],
+  "pdf_pages": 18,
+  "pdf_sha256": "1c44adb21e9d3e6103b4c59e6f33ec0b0a23e273437e6665382a64ff7a927cf5",
+  "all_A4": true,
+  "all_lyric_blocks_preserved": true,
+  "physical_piano_trial": false,
+  "audio_listening_performed": false
+}
