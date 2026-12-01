@@ -66,7 +66,3 @@ Kør kommandoen nedenfor for at opdatere
 ZIP-filen med kildefiler i output/source/.
 
     python src/build_book.py --package-only
-
-De tidligere klaverarrangementer, MIDI-filer og kontrolrapporter i
-src/songs/, output/midi-kontrol/ og output/quality/ dokumenterer
-novemberudgaven fra før omlægningen til billedforlæggene.

@@ -504,7 +504,7 @@ def package():
     out = ROOT / 'output/source/Julesange - A4 kilder.zip'
     out.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as archive:
-        for folder in ['src', 'assets', 'output/quality/references', 'output/quality/tools']:
+        for folder in ['src', 'assets']:
             for path in (ROOT / folder).rglob('*'):
                 if (path.is_file() and '__pycache__' not in path.parts
                         and path.name != '.DS_Store'):

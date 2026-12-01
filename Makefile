@@ -1,17 +1,12 @@
 PYTHON ?= python
 
-.PHONY: all pdf scores lyrics audition verify package
+.PHONY: all pdf scores verify package
 all: pdf
 
 pdf:
 	$(PYTHON) src/build_book.py
 
 scores: pdf
-
-lyrics:
-	$(PYTHON) src/generate_song_pages.py
-
-audition: pdf
 
 verify: pdf
 	$(PYTHON) src/verify_build.py
