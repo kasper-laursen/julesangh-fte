@@ -1,4 +1,7 @@
 #(set-global-staff-size (if (defined? 'scoreStaffSize) scoreStaffSize 20))
+#(define songbook-lyric-font (getenv "SONGBOOK_LYRIC_FONT_FILE"))
+#(when songbook-lyric-font (ly:font-config-add-font songbook-lyric-font))
+#(define songbook-lyric-family (or (getenv "SONGBOOK_LYRIC_FAMILY") "Georgia"))
 \paper {
   paper-width = 182\mm
   paper-height = 250\mm
@@ -19,7 +22,12 @@
     \new Staff \new Voice = "melody" { \music }
     \new Lyrics \lyricsto "melody" { \verseOne }
   >>
-  \layout { }
+  \layout {
+    \context {
+      \Lyrics
+      \override LyricText.fonts.serif = #songbook-lyric-family
+    }
+  }
 }
 \score {
   <<

@@ -4,6 +4,7 @@ Sanghæftet har 14 sange. Hver sang har én A4-side med melodi og
 becifringer over den samlede familietekst. Første vers står også
 stavelsesdelt under melodinoderne. Siden med den første sang er side 1,
 og indholdsfortegnelsen er uden sidetal. Vers, omkvæd og slutning læses spaltevis oppefra og ned.
+Hver verselinje sættes som én trykt linje.
 
 ## Nodeforlæg og kontrol
 
@@ -56,9 +57,9 @@ Kør fra projektmappen med Python 3.12+, LilyPond 2.26 og Ghostscript:
 LilyPond findes på PATH, via miljøvariablen LILYPOND eller i den
 lokale, portable Windows-installation. Ghostscript bruges til at beskære
 node-PDF'erne med afstandene fra LilyPonds sideopsætning. Det findes på PATH
-eller i den portable Windows-installation. Bygningen bruger Arial til
-overskrift og undertitel og Times New Roman til brødtekst på macOS
-og Windows. På Linux bruges installerede DejaVu- eller Liberation-fonte.
+eller i den portable Windows-installation. Bygningen bruger Georgia til
+titler, vers og sangteksten under noderne på macOS og Windows. Krediteringer
+og kilder står i Arial. På Linux bruges installerede DejaVu- eller Liberation-fonte.
 
 PDF'erne ligger i output/pdf/. Bygningen eksporterer også 14 MIDI-filer
 fra de samme melodistemmer i output/midi-melodi/ samt en samlet ZIP.

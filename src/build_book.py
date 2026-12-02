@@ -35,29 +35,29 @@ RED = HexColor('#D83A3A')
 GREEN = HexColor('#315848')
 CREAM = HexColor('#FFF8EA')
 AUTHOR = 'Familien Laursen-Hey'
-BOOK_VERSION = '4.2'
+BOOK_VERSION = '4.4'
 RELEASE_DATE = '2. december 2026'
 # The image numbers follow the illustrations in the family's original A5 PDF.
-SONG_ILLUSTRATIONS = {4: 2, 5: 3, 6: 4, 8: 5, 9: 6, 10: 7, 11: 8, 12: 9, 14: 10}
+SONG_ILLUSTRATIONS = {5: 3, 6: 4, 8: 5, 9: 6, 10: 7, 11: 8, 12: 9, 14: 10}
 
 
 def register_fonts():
     candidates = [
-        (Path('/System/Library/Fonts/Supplemental'),
-         'Arial.ttf', 'Arial Bold.ttf', 'Times New Roman.ttf'),
-        (Path(os.environ.get('WINDIR', 'C:/Windows')) / 'Fonts',
-         'arial.ttf', 'arialbd.ttf', 'times.ttf'),
-        (Path('/usr/share/fonts/truetype/dejavu'),
-         'DejaVuSans.ttf', 'DejaVuSans-Bold.ttf', 'DejaVuSerif.ttf'),
-        (Path('/usr/share/fonts/truetype/liberation2'),
-         'LiberationSans-Regular.ttf', 'LiberationSans-Bold.ttf', 'LiberationSerif-Regular.ttf'),
+        ('Georgia', Path('/System/Library/Fonts/Supplemental'),
+         'Arial.ttf', 'Georgia.ttf', 'Georgia Bold.ttf'),
+        ('Georgia', Path(os.environ.get('WINDIR', 'C:/Windows')) / 'Fonts',
+         'arial.ttf', 'georgia.ttf', 'georgiab.ttf'),
+        ('DejaVu Serif', Path('/usr/share/fonts/truetype/dejavu'),
+         'DejaVuSans.ttf', 'DejaVuSerif.ttf', 'DejaVuSerif-Bold.ttf'),
+        ('Liberation Serif', Path('/usr/share/fonts/truetype/liberation2'),
+         'LiberationSans-Regular.ttf', 'LiberationSerif-Regular.ttf', 'LiberationSerif-Bold.ttf'),
     ]
-    for folder, *files in candidates:
+    for family, folder, *files in candidates:
         if all((folder / file).is_file() for file in files):
-            for name, file in zip(('Heading', 'HeadingBold', 'Body'), files):
+            for name, file in zip(('Heading', 'Body', 'Title'), files):
                 pdfmetrics.registerFont(TTFont(name, str(folder / file)))
-            return
-    raise RuntimeError('Install Arial and Times New Roman, DejaVu, or Liberation TrueType fonts.')
+            return family, folder / files[1]
+    raise RuntimeError('Install Arial and Georgia, DejaVu, or Liberation TrueType fonts.')
 
 
 def crop_engraved_page(target, lilypond, env):
@@ -90,7 +90,7 @@ def crop_engraved_page(target, lilypond, env):
     writer.write(target.with_suffix('.cropped.pdf'))
 
 
-def engrave(source):
+def engrave(source, lyric_font):
     exe = os.environ.get('LILYPOND') or shutil.which('lilypond')
     if not exe and os.name == 'nt':
         exe = next((ROOT / 'build/tools').glob('lilypond-*/bin/lilypond.exe'), None)
@@ -98,6 +98,9 @@ def engrave(source):
         raise RuntimeError('LilyPond 2.26 is required. Set LILYPOND or add it to PATH.')
     env = os.environ.copy()
     env.setdefault('XDG_CACHE_HOME', str(BUILD / 'cache'))
+    family, font_path = lyric_font
+    env['SONGBOOK_LYRIC_FAMILY'] = family
+    env['SONGBOOK_LYRIC_FONT_FILE'] = font_path.as_posix()
     result = subprocess.run(
         [str(exe), '-dno-point-and-click', '-o', str(BUILD / source.stem), str(source)],
         cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env, check=False
@@ -130,22 +133,22 @@ def source_links():
 def lyric_blocks(song):
     blocks = []
     for block in song['blocks']:
-        label = {
-            'vers': f"{block['number']}. ",
-            'chorus': 'Omkvæd: ',
-            'songending': 'Slutning: ',
-        }[block['kind']]
         lines = list(block['lines'])
-        lines[0] = label + lines[0]
-        blocks.append(lines)
+        if block['kind'] == 'vers':
+            label = f"{block['number']}."
+        else:
+            label = ''
+            prefix = {'chorus': 'Omkvæd', 'songending': 'Slutning'}[block['kind']]
+            lines[0] = f'{prefix}: {lines[0]}'
+        blocks.append((label, lines))
     return blocks
 
 
 def lyric_columns(blocks, column_count, size):
-    leading = size + 2.4
-    gap = 8
+    leading = size * 1.25
+    gap = 10
     def height(group):
-        return sum(len(lines) * leading + gap for lines in group) - gap
+        return sum(len(lines) * leading + gap for _, lines in group) - gap
 
     candidates = (
         [blocks[a:b] for a, b in zip((0,) + cuts, cuts + (len(blocks),))]
@@ -159,12 +162,12 @@ def lyric_columns(blocks, column_count, size):
     return groups, leading, gap, max(map(height, groups))
 
 
-def heading(c, text, center, y):
+def heading(c, text, center, y, width=WIDTH):
     size = 20
-    while pdfmetrics.stringWidth(text, 'HeadingBold', size) > WIDTH:
+    while pdfmetrics.stringWidth(text, 'Title', size) > width:
         size -= 0.5
     c.setFillColor(RED)
-    c.setFont('HeadingBold', size)
+    c.setFont('Title', size)
     c.drawCentredString(center, y, text)
 
 
@@ -173,7 +176,15 @@ def score_page(source):
     pages = PdfReader(path).pages
     if len(pages) != 1:
         raise ValueError(f'Expected a single score page in {path}')
-    return pages[0]
+    page = pages[0]
+    lyric_font = pdfmetrics.getFont('Body').face.name.decode('ascii')
+    embedded_fonts = {
+        str(font.get_object()['/BaseFont']).lstrip('/').split('+')[-1]
+        for font in page['/Resources']['/Font'].values()
+    }
+    if lyric_font not in embedded_fonts:
+        raise ValueError(f'{path.name} lacks {lyric_font}. Rebuild the node PDFs without --skip-scores.')
+    return page
 
 
 def overlay_score(page, score, center, top, width):
@@ -249,33 +260,30 @@ def draw_credits(c, song, center, y):
     c.restoreState()
 
 
-def draw_source_link(c, link, x, y, centered=False):
+def draw_source_link(c, link, x, y):
     label, url = link
     size = 8.5
     width = pdfmetrics.stringWidth(label, 'Heading', size)
-    left = x - width / 2 if centered else x
     c.setFont('Heading', size)
     c.setFillColor(GREEN)
     c.setStrokeColor(GREEN)
     c.setLineWidth(0.35)
-    c.drawString(left, y, label)
-    c.line(left, y - 1.2, left + width, y - 1.2)
-    c.linkURL(url, (left, y - 2, left + width, y + size), thickness=0)
+    c.drawString(x, y, label)
+    c.line(x, y - 1.2, x + width, y - 1.2)
+    c.linkURL(url, (x, y - 2, x + width, y + size), thickness=0)
 
 
-def draw_song_illustration(c, number, x, lyrics_top, column_width, stride, text_width, bottoms):
+def draw_song_illustration(c, number, x, lyrics_top, size, column_width, stride,
+                           text_width, bottoms):
     image_number = SONG_ILLUSTRATIONS.get(number)
     if image_number is None:
         return
 
     floor = 16 * MM
-    center_in_lyrics = len(bottoms) == 1 and number != 14
     if len(bottoms) == 1:
-        left = x + text_width + 7 * MM
+        left = x + max(text_width + 7 * MM, WIDTH * 0.53)
         width = x + WIDTH - left
-        top = lyrics_top + 8
-        if center_in_lyrics:
-            floor = max(floor, bottoms[0])
+        top = lyrics_top + size * 0.72
     else:
         column = max(range(len(bottoms)), key=bottoms.__getitem__)
         left = x + column * stride
@@ -289,7 +297,7 @@ def draw_song_illustration(c, number, x, lyrics_top, column_width, stride, text_
                     (top - floor) / original.height, 76 * MM / original.height)
         image_width = original.width * scale
         image_height = original.height * scale
-        if image_width < 30 * MM:
+        if image_width < 22 * MM:
             return
 
         # Embed a print-resolution copy to keep the PDF small.
@@ -299,33 +307,36 @@ def draw_song_illustration(c, number, x, lyrics_top, column_width, stride, text_
         stream = BytesIO()
         copy.save(stream, format='JPEG', quality=91, subsampling=0)
         stream.seek(0)
-        image_y = (top + floor - image_height) / 2 if center_in_lyrics else top - image_height
-        c.drawImage(ImageReader(stream), left + (width - image_width) / 2, image_y,
+        c.drawImage(ImageReader(stream), left + (width - image_width) / 2, top - image_height,
                     width=image_width, height=image_height)
 
 
-def draw_song(c, song, score, page, link):
-    x = (22 if page % 2 else 14) * MM
-    center = x + WIDTH / 2
+def draw_song(c, song, score, page):
+    three_columns = song['number'] == 4
+    extra_width = 8 * MM if song['number'] in (4, 12) else 0
+    width = WIDTH + extra_width
+    x = (22 if page % 2 else 14) * MM - extra_width / 2
+    center = x + width / 2
     title_y = A4[1] - 19 * MM
     heading(c, f"{song['number']}. {song['title']}", center, title_y)
     draw_credits(c, song, center, title_y - 18)
-    draw_source_link(c, link, center, title_y - 31, centered=True)
-    top = title_y - 44
+    top = title_y - 37
     ratio = float(score.mediabox.height) / float(score.mediabox.width)
 
-    columns = 3 if song['number'] == 4 else song['columns']
-    gutter = 6 * MM
-    column_width = (WIDTH - gutter * (columns - 1)) / columns
+    columns = 3 if three_columns else song['columns']
+    gutter = (3.75 if three_columns else 7) * MM
+    column_width = (width - gutter * (columns - 1)) / columns
     stride = column_width + gutter
     blocks = lyric_blocks(song)
-    longest = max(pdfmetrics.stringWidth(line, 'Body', 1) for block in blocks for line in block)
-    for quarter_points in range(44, 35, -1):
+    label_width = 12 if three_columns else 14
+    longest = max(pdfmetrics.stringWidth(line, 'Body', 1)
+                  for _, lines in blocks for line in lines)
+    for quarter_points in range(48, 33, -1):
         size = quarter_points / 4
-        if longest * size > column_width:
+        if label_width + longest * size > column_width:
             continue
         groups, leading, gap, height = lyric_columns(blocks, columns, size)
-        score_width = min(WIDTH, (top - 18 - 15 * MM - height) / ratio)
+        score_width = min(width, (top - 18 - 15 * MM - height) / ratio)
         if score_width >= 155 * MM:
             break
     else:
@@ -336,19 +347,24 @@ def draw_song(c, song, score, page, link):
     lyrics_top = top - score_width * ratio - 18
     bottoms = []
     for i, group in enumerate(groups):
+        column_left = x + i * stride
         y = lyrics_top
-        for block in group:
-            for line in block:
-                c.drawString(x + i * stride, y, line)
+        for label, lines in group:
+            if label:
+                c.drawString(column_left, y, label)
+            for line in lines:
+                c.drawString(column_left + label_width, y, line)
                 y -= leading
             y -= gap
-        bottoms.append(y + gap)
-    draw_song_illustration(c, song['number'], x, lyrics_top, column_width, stride,
-                           longest * size, bottoms)
-    return center, top, score_width
+        bottoms.append(y + gap + leading)
+    draw_song_illustration(c, song['number'], x, lyrics_top, size, column_width, stride,
+                           label_width + longest * size, bottoms)
+    return x + score_width / 2, top, score_width
 
 
-def footer(c, page):
+def footer(c, page, link):
+    x = (22 if page % 2 else 14) * MM
+    draw_source_link(c, link, x, 8 * MM)
     c.setFillColor(GREEN)
     c.setFont('Body', 9)
     c.drawCentredString(A4[0] / 2, 8 * MM, str(page))
@@ -358,12 +374,10 @@ def danish_title_key(title):
     return title.casefold().translate(str.maketrans('æøå', '{|}'))
 
 
-def draw_song_index(c, title, rows, heading_y):
-    x = 14 * MM
-    right = x + WIDTH
-    size = 11
-    gap = 7
-    heading(c, title, x + WIDTH / 2, heading_y)
+def draw_song_index(c, title, rows, x, width, heading_y, size):
+    right = x + width
+    gap = 5
+    heading(c, title, x + width / 2, heading_y, width)
     c.saveState()
     c.setFillColor(INK)
     c.setFont('Body', size)
@@ -372,7 +386,7 @@ def draw_song_index(c, title, rows, heading_y):
     c.setLineCap(1)
     c.setDash(0.1, 3.1)
     for index, (label, page) in enumerate(rows):
-        y = heading_y - 33 - index * 20.5
+        y = heading_y - 40 - index * 31
         page_label = str(page)
         c.drawString(x, y, label)
         c.drawRightString(right, y, page_label)
@@ -393,32 +407,41 @@ def make_book(inputs, scores, links):
     iw, ih = image.getSize()
     width = 122 * MM
     height = width * ih / iw
-    c.drawImage(image, center - width / 2, A4[1] - 29 * MM - height,
+    image_bottom = A4[1] - 29 * MM - height
+    c.drawImage(image, center - width / 2, image_bottom,
                 width=width, height=height, mask='auto')
     c.setFillColor(RED)
-    c.setFont('HeadingBold', 38)
-    c.drawCentredString(center, 325, 'Julesange')
+    c.setFont('Title', 48)
+    title_y = image_bottom - 60
+    c.drawCentredString(center, title_y, 'Julesange')
     c.setFillColor(GREEN)
     c.setFont('Heading', 16)
-    c.drawCentredString(center, 290, AUTHOR)
-    c.setFont('Heading', 10)
-    c.drawCentredString(center, 65, 'A4-nodehæfte | 2026')
-    c.drawCentredString(center, 49, f'Version {BOOK_VERSION} · {RELEASE_DATE}')
+    c.drawCentredString(center, title_y - 32, AUTHOR)
     c.showPage()
 
     songs_by_page = [(song, page) for page, (song, _, _) in enumerate(inputs, 1)]
-    contents = [(f"{song['number']}. {song['title']}", page) for song, page in songs_by_page]
+    contents = [(song['title'], page) for song, page in songs_by_page]
     alphabetic = sorted(songs_by_page, key=lambda row: danish_title_key(row[0]['title']))
-    register = [(f"{song['title']} (nr. {song['number']})", page) for song, page in alphabetic]
-    contents_top = A4[1] - 19 * MM
-    draw_song_index(c, 'Indhold', contents, contents_top)
-    draw_song_index(c, 'Sangregister', register, contents_top - len(contents) * 20.5 - 52)
+    register = [(song['title'], page) for song, page in alphabetic]
+    index_gutter = 10 * MM
+    index_width = (WIDTH - index_gutter) / 2
+    longest_row = max(pdfmetrics.stringWidth(f'{label}{page}', 'Body', 1)
+                      for label, page in contents)
+    index_size = min(13, (index_width - 12) / longest_row)
+    index_left = center - WIDTH / 2
+    contents_top = A4[1] - 26 * MM
+    draw_song_index(c, 'Indhold', contents, index_left, index_width, contents_top, index_size)
+    draw_song_index(c, 'Sangregister', register, index_left + index_width + index_gutter,
+                    index_width, contents_top, index_size)
+    c.setFillColor(GREEN)
+    c.setFont('Heading', 10)
+    c.drawCentredString(center, 18 * MM, f'A4-nodehæfte · Version {BOOK_VERSION} · {RELEASE_DATE}')
     c.showPage()
 
     placements = []
     for page, ((song, _, source), score) in enumerate(zip(inputs, scores), 1):
-        placements.append(draw_song(c, song, score, page, links[source.stem]))
-        footer(c, page)
+        placements.append(draw_song(c, song, score, page))
+        footer(c, page, links[source.stem])
         c.showPage()
     c.save()
 
@@ -473,7 +496,6 @@ def make_control(inputs, scores, book, links):
 
 
 def compose(inputs):
-    register_fonts()
     scores = [score_page(source) for _, _, source in inputs]
     links = source_links()
     book = make_book(inputs, scores, links)
@@ -525,11 +547,13 @@ if __name__ == '__main__':
     args = parser.parse_args()
     if not args.package_only:
         inputs = song_inputs()
+        lyric_font = register_fonts()
         BUILD.mkdir(parents=True, exist_ok=True)
         if not args.skip_scores:
             (BUILD / 'cache').mkdir(exist_ok=True)
             with ThreadPoolExecutor(max_workers=2) as pool:
-                list(pool.map(engrave, (source for _, _, source in inputs)))
+                list(pool.map(lambda source: engrave(source, lyric_font),
+                              (source for _, _, source in inputs)))
         compose(inputs)
         export_midi(inputs)
     if args.package or args.package_only:

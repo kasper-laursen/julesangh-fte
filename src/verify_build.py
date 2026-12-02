@@ -6,7 +6,7 @@ from PIL import Image, ImageChops
 from pypdf import PdfReader
 
 from build_book import (
-    BOOK_VERSION, CONTROL, MIDI, MIDI_ZIP, PDF, RELEASE_DATE,
+    AUTHOR, BOOK_VERSION, CONTROL, MIDI, MIDI_ZIP, PDF, RELEASE_DATE,
     danish_title_key, lyric_blocks, song_inputs, source_links,
 )
 
@@ -37,14 +37,15 @@ def main():
     assert len(book.pages) == len(inputs) + 2
     assert len(control.pages) == len(inputs) * 2
 
-    assert f'Version {BOOK_VERSION} · {RELEASE_DATE}' in book.pages[0].extract_text()
+    assert normalize(book.pages[0].extract_text()) == f'Julesange {AUTHOR}'
     contents = book.pages[1].extract_text().splitlines()
     song_rows = [(song, str(page)) for page, (song, _, _) in enumerate(inputs, 1)]
     expected = [line for song, page in song_rows
-                for line in (f"{song['number']}. {song['title']}", page)]
+                for line in (song['title'], page)]
     register = [line for song, page in sorted(song_rows, key=lambda row: danish_title_key(row[0]['title']))
-                for line in (f"{song['title']} (nr. {song['number']})", page)]
-    assert contents == ['Indhold', *expected, 'Sangregister', *register], contents
+                for line in (song['title'], page)]
+    colophon = f'A4-nodehæfte · Version {BOOK_VERSION} · {RELEASE_DATE}'
+    assert contents == ['Indhold', *expected, 'Sangregister', *register, colophon], contents
 
     assert book.page_labels == ['Forside', 'Indhold', *(page for _, page in song_rows)]
 
@@ -67,13 +68,16 @@ def main():
         assert finished.get_contents().get_data() == book_page.get_contents().get_data(), title
         finished_lines = [normalize(line) for line in finished.extract_text().splitlines()]
         assert finished_lines[-1] == str(index + 1), title
-        line_index = finished_lines.index(title) + 1
-        for block in lyric_blocks(song):
-            expected_lines = [normalize(line) for line in block]
-            line_index = finished_lines.index(expected_lines[0], line_index)
-            end = line_index + len(expected_lines)
-            assert finished_lines[line_index:end] == expected_lines, (title, block[0])
-            line_index = end
+        blocks = lyric_blocks(song)
+        first_label, first_lines = blocks[0]
+        first_word = first_label or first_lines[0].split()[0]
+        lyrics_start = next(
+            i for i in range(finished_lines.index(title) + 1, len(finished_lines))
+            if finished_lines[i].split()[:1] == [first_word]
+        )
+        expected_lyrics = [normalize(line) for label, lines in blocks
+                           for line in ([label] if label else []) + lines]
+        assert finished_lines[lyrics_start:-2] == expected_lyrics, title
     with ZipFile(MIDI_ZIP) as archive:
         names = [f"{song['score']}.midi" for song, _, _ in inputs]
         assert archive.namelist() == names
