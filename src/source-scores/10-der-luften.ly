@@ -18,7 +18,6 @@ songChords = \chordmode {
   f4./c c:7 | f4. s4
 }
 verseOne = \lyricmode {
-  \override LyricText.font-size = #-1.5
   \override LyricHyphen.minimum-distance = #0.45
   \set ignoreMelismata = ##t
   Der er

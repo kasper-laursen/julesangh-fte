@@ -1,12 +1,14 @@
 \version "2.26.0"
 % Forlæg: assets/scores/04-sikken.png
 scoreStaffSize = #17
+scorePaperWidth = #190
+scoreSystemSpacing = #'((basic-distance . 11.5) (minimum-distance . 10) (padding . 2))
 music = \fixed c' {
   \time 3/4 \key d \major
-  d8[e] fis[a] g[e] | a4 fis d' | d8[e] fis[a] g[e] | fis4 e d |
-  d8[e] fis[a] g[e] | \break
-  a4 fis d' | cis'8[b] a[e] gis[e] | a4 e a, | g8[fis] e[b] a[g] | fis4 d' a | \break
-  g8[fis] e[b] a[g] | fis4 d' a | fis8[a] g[fis] e[d] | g4 a b |
+  d8[e] fis[a] g[e] | a4 fis d' | d8[e] fis[a] g[e] | fis4 e d | \break
+  d8[e] fis[a] g[e] | a4 fis d' | cis'8[b] a[e] gis[e] | a4 e a, | \break
+  g8[fis] e[b] a[g] | fis4 d' a | g8[fis] e[b] a[g] | fis4 d' a | \break
+  fis8[a] g[fis] e[d] | g4 a b |
   a8[d'] fis[a] d[fis] | a4 e8.[fis16] d4 | \break
   \repeat volta 2 {
     d4 fis a | d'4 cis' b | a8[a] b[b] g[g] | fis4 g e |
@@ -22,7 +24,6 @@ songChords = \chordmode {
   d2. |
 }
 verseOne = \lyricmode {
-  \override LyricText.font-size = #-0.8
   Sik -- ken vold -- som træng -- sel og a -- larm, det er koldt, og man må gå sig varm.
   Lyg -- ten tæn -- des klok -- ken fi -- re alt, det skal væ -- re af -- ten med ge -- valt.
   Midt på ga -- den sæl -- ges træ'r og frugt, se bu -- tik -- ken, hvor den strå -- ler smukt!

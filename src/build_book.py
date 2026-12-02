@@ -30,12 +30,13 @@ MIDI = ROOT / 'output/midi-melodi'
 MIDI_ZIP = MIDI / 'Julesange - 14 melodier MIDI.zip'
 MM = 72 / 25.4
 WIDTH = 174 * MM
+SCORE_SCALE = 0.96
 INK = HexColor('#26231F')
 RED = HexColor('#D83A3A')
 GREEN = HexColor('#315848')
 CREAM = HexColor('#FFF8EA')
 AUTHOR = 'Familien Laursen-Hey'
-BOOK_VERSION = '4.5'
+BOOK_VERSION = '4.6'
 RELEASE_DATE = '2. december 2026'
 # The image numbers follow the illustrations in the family's original A5 PDF.
 SONG_ILLUSTRATIONS = {5: 3, 6: 4, 8: 5, 9: 6, 10: 7, 11: 8, 12: 9, 14: 10}
@@ -326,7 +327,10 @@ def draw_song(c, song, score, page):
     heading(c, f"{song['number']}. {song['title']}", center, title_y)
     draw_credits(c, song, center, title_y - 18)
     top = title_y - 37
-    ratio = float(score.mediabox.height) / float(score.mediabox.width)
+    score_width = float(score.mediabox.width) * SCORE_SCALE
+    score_height = float(score.mediabox.height) * SCORE_SCALE
+    if score_width > width:
+        raise ValueError(f"Music is too wide for {song['title']}")
 
     columns = 3 if three_columns else song['columns']
     gutter = (3.75 if three_columns else 7) * MM
@@ -341,15 +345,14 @@ def draw_song(c, song, score, page):
         if label_width + longest * size > column_width:
             continue
         groups, leading, gap, height = lyric_columns(blocks, columns, size)
-        score_width = min(width, (top - 18 - 15 * MM - height) / ratio)
-        if score_width >= 155 * MM:
+        if score_height + height <= top - 18 - 15 * MM:
             break
     else:
         raise ValueError(f"Music and unbroken verse lines do not fit for {song['title']}")
 
     c.setFillColor(INK)
     c.setFont('Body', size)
-    lyrics_top = top - score_width * ratio - 18
+    lyrics_top = top - score_height - 18
     bottoms = []
     for i, group in enumerate(groups):
         column_left = x + i * stride

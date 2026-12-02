@@ -1,5 +1,6 @@
 """Check the two PDF deliverables against the song list and each other."""
 import logging
+from math import hypot, isclose
 from zipfile import ZipFile
 
 from PIL import Image, ImageChops
@@ -7,7 +8,7 @@ from pypdf import PdfReader
 
 from build_book import (
     AUTHOR, BOOK_VERSION, CONTROL, MIDI, MIDI_ZIP, PDF, RELEASE_DATE,
-    danish_title_key, lyric_blocks, song_inputs, source_links,
+    danish_title_key, lyric_blocks, pdfmetrics, register_fonts, song_inputs, source_links,
 )
 
 
@@ -31,6 +32,8 @@ def main():
         lambda record: not str(record.msg).startswith('fontTools is required')
     )
     inputs = song_inputs()
+    register_fonts()
+    lyric_font = pdfmetrics.getFont('Body').face.name.decode('ascii')
     links = source_links()
     book = PdfReader(PDF)
     control = PdfReader(CONTROL)
@@ -67,7 +70,21 @@ def main():
         assert actual_image.size == expected_image.size, original
         assert ImageChops.difference(actual_image, expected_image).getbbox() is None, original
         assert finished.get_contents().get_data() == book_page.get_contents().get_data(), title
-        finished_lines = [normalize(line) for line in finished.extract_text().splitlines()]
+        score_text_sizes = set()
+
+        def measure_score_text(text, cm, tm, font, size):
+            if not text.strip() or not font or isclose(hypot(cm[0], cm[1]), 1):
+                return
+            name = str(font.get('/BaseFont', '')).lstrip('/').split('+')[-1]
+            if name == lyric_font:
+                # Combine the text and page transforms to measure the printed font size.
+                scale = hypot(tm[0] * cm[0] + tm[1] * cm[2], tm[0] * cm[1] + tm[1] * cm[3])
+                score_text_sizes.add(abs(size) * scale)
+
+        finished_text = finished.extract_text(visitor_text=measure_score_text)
+        assert score_text_sizes and all(isclose(size, 11, abs_tol=0.05)
+                                        for size in score_text_sizes), (title, score_text_sizes)
+        finished_lines = [normalize(line) for line in finished_text.splitlines()]
         assert finished_lines[-1] == str(index + 1), title
         blocks = lyric_blocks(song)
         first_label, first_lines = blocks[0]

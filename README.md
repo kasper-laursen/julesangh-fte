@@ -5,6 +5,8 @@ becifringer over den samlede familietekst. Første vers står også
 stavelsesdelt under melodinoderne. Siden med den første sang er side 1,
 og indholdsfortegnelsen er uden sidetal. Vers, omkvæd og slutning læses spaltevis oppefra og ned.
 Hver verselinje sættes som én trykt linje.
+Sangteksten under noderne står i 11 pt med fælles grundafstand. Der er
+plads til lidt ekstra luft, hvor noder og tekst ellers ville støde sammen.
 
 ## Nodeforlæg og kontrol
 

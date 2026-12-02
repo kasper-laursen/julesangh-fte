@@ -1,18 +1,21 @@
 \version "2.26.0"
 % Forlæg: Folkets Hus Spillefolk, xx-szzrenbanjomus, revision 18.12.2021.
+scoreStaffSize = #18
+scorePaperWidth = #190
+scoreSystemSpacing = #'((basic-distance . 12.5) (minimum-distance . 11) (padding . 2.5))
 music = \fixed c' {
   \key a \major \time 2/4
   \set Score.tempoHideNote = ##t \tempo 4 = 120
   \repeat volta 2 {
     \tuplet 3/2 { e8[e e] } e8.[cis16] | fis8.[gis16] fis4 |
     \tuplet 3/2 { e8[e e] } e8.[cis16] | fis4. r8 |
-    e8.[e16] e8.[e16] | fis8.[fis16] fis8.[fis16] |
-    gis8.[a16] gis8.[fis16] | e4. r8 | \break
+    e8.[e16] e8.[e16] | fis8.[fis16] fis8.[fis16] | \break
+    gis8.[a16] gis8.[fis16] | e4. r8 |
     \tuplet 3/2 { fis8[fis fis] } fis8.[d16] | gis8.[a16] gis4 |
-    \tuplet 3/2 { fis8[fis fis] } fis8.[d16] | gis4. r8 |
+    \tuplet 3/2 { fis8[fis fis] } fis8.[d16] | gis4. r8 | \break
     fis8.[fis16] fis8.[fis16] | gis8.[a16] gis8.[fis16] |
-    e8.[fis16] e8.[fis16] | e4 r8 e8 | \break
-    a8.[a16] a8.[a16] | a8.[e16] fis8.[g!16] |
+    e8.[fis16] e8.[fis16] | e4 r8 e8 |
+    a8.[a16] a8.[a16] | a8.[e16] fis8.[g!16] | \break
     g!8.[fis16] fis8.[f!16] | fis4 r8 fis8 |
     b8.[b16] b8.[b16] | b8.[fis16] gis8.[a16] |
     gis8.[gis16] a8.[ais16] | b4. r8 | \break
@@ -42,7 +45,6 @@ songChords = \chordmode {
   }
 }
 verseOne = \lyricmode {
-  \override LyricText.font-size = #-2
   Skil -- le -- ma -- din -- ke din -- ke -- du,
   ski -- le -- ma -- din -- ke -- du
   Hør på Sø -- ren Ban -- jo -- mus han spil -- ler nem -- lig nu
