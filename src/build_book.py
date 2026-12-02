@@ -35,8 +35,8 @@ RED = HexColor('#D83A3A')
 GREEN = HexColor('#315848')
 CREAM = HexColor('#FFF8EA')
 AUTHOR = 'Familien Laursen-Hey'
-BOOK_VERSION = '4'
-RELEASE_DATE = '1. december 2026'
+BOOK_VERSION = '4.1'
+RELEASE_DATE = '2. december 2026'
 # The image numbers follow the illustrations in the family's original A5 PDF.
 SONG_ILLUSTRATIONS = {4: 2, 5: 3, 6: 4, 8: 5, 9: 6, 10: 7, 11: 8, 12: 9, 13: 10}
 

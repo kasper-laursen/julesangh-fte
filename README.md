@@ -17,6 +17,7 @@ Kontrol-PDF'en har 28 sider. Hver sang starter med det originale PNG øverst
 og LilyPond-transskriptionen nederst. Derefter følger sangens side fra
 sanghæftet. Originale billeder kan have beskåret kildetekst i kanterne.
 Stavelserne fra første vers står under de transskriberede noder.
+Søren Banjomus følger teksten under noderne i Spillefolks forlæg.
 På sangsiderne står de fulde familietekster samlet nedenunder.
 
 Sangsiderne og kontrolsiderne har klikbare links til nodeforlæggene.

@@ -43,14 +43,16 @@ songChords = \chordmode {
 }
 verseOne = \lyricmode {
   \override LyricText.font-size = #-2
-  % An undertie groups two fast syllables on one written note.
-  På lof -- tet sid -- der nis -- sen, ham, I ved, der er så sød
-  Han er så mæt, for‿han har spist et stort fad ju -- le -- grød
-  Nu sid -- der han i sto -- len, og han snor -- ker som en bjørn
-  Og drøm -- mer om‿de ga -- ver han skal gi' til by -- ens børn
-  Og Lu -- ri -- fax, hans kat, der el -- lers al -- tid er så fræk
-  Den drøm -- mer sødt om rø -- get sild med flø -- de -- o -- ver -- træk
-  Så pus -- ler det og plud -- se -- lig fra mu -- se -- hul -- let klang
-  En‿mun -- ter lil -- le ban -- jo -- sang
+  Skil -- le -- ma -- din -- ke din -- ke -- du,
+  ski -- le -- ma -- din -- ke -- du
+  Hør på Sø -- ren Ban -- jo -- mus han spil -- ler nem -- lig nu
+  Skil -- le -- ma -- din -- ke din -- ke -- du,
+  ski -- le -- ma -- din -- ke -- du
+  Kom og syng og dans med os det syn's vi at I sku' Vi
+  Glæ -- der os til ju -- le -- af -- ten, så bli'r træ -- et tændt
+  og vi får fi -- ne ju -- le -- ga -- ver, ih hvor er vi spændt
+  Skil -- le -- ma -- din -- ke din -- ke -- du,
+  ski -- le -- ma -- din -- ke du
+  bar' det alt -- så snart var Jul
 }
 \include "score.ily"
