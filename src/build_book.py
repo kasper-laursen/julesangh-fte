@@ -35,10 +35,10 @@ RED = HexColor('#D83A3A')
 GREEN = HexColor('#315848')
 CREAM = HexColor('#FFF8EA')
 AUTHOR = 'Familien Laursen-Hey'
-BOOK_VERSION = '4.1'
+BOOK_VERSION = '4.2'
 RELEASE_DATE = '2. december 2026'
 # The image numbers follow the illustrations in the family's original A5 PDF.
-SONG_ILLUSTRATIONS = {4: 2, 5: 3, 6: 4, 8: 5, 9: 6, 10: 7, 11: 8, 12: 9, 13: 10}
+SONG_ILLUSTRATIONS = {4: 2, 5: 3, 6: 4, 8: 5, 9: 6, 10: 7, 11: 8, 12: 9, 14: 10}
 
 
 def register_fonts():
@@ -269,11 +269,13 @@ def draw_song_illustration(c, number, x, lyrics_top, column_width, stride, text_
         return
 
     floor = 16 * MM
+    center_in_lyrics = len(bottoms) == 1 and number != 14
     if len(bottoms) == 1:
         left = x + text_width + 7 * MM
         width = x + WIDTH - left
         top = lyrics_top + 8
-        floor = max(floor, bottoms[0])
+        if center_in_lyrics:
+            floor = max(floor, bottoms[0])
     else:
         column = max(range(len(bottoms)), key=bottoms.__getitem__)
         left = x + column * stride
@@ -282,7 +284,8 @@ def draw_song_illustration(c, number, x, lyrics_top, column_width, stride, text_
 
     path = ROOT / 'assets/illustrations' / f'image{image_number}.png'
     with Image.open(path) as original:
-        scale = min(width / original.width, 62 * MM / original.width,
+        max_width = (75 if number == 14 else 62) * MM
+        scale = min(width / original.width, max_width / original.width,
                     (top - floor) / original.height, 76 * MM / original.height)
         image_width = original.width * scale
         image_height = original.height * scale
@@ -296,7 +299,7 @@ def draw_song_illustration(c, number, x, lyrics_top, column_width, stride, text_
         stream = BytesIO()
         copy.save(stream, format='JPEG', quality=91, subsampling=0)
         stream.seek(0)
-        image_y = (top + floor - image_height) / 2 if len(bottoms) == 1 else top - image_height
+        image_y = (top + floor - image_height) / 2 if center_in_lyrics else top - image_height
         c.drawImage(ImageReader(stream), left + (width - image_width) / 2, image_y,
                     width=image_width, height=image_height)
 
