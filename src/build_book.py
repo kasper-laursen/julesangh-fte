@@ -35,10 +35,15 @@ RED = HexColor('#D83A3A')
 GREEN = HexColor('#315848')
 CREAM = HexColor('#FFF8EA')
 AUTHOR = 'Familien Laursen-Hey'
-BOOK_VERSION = '4.4'
+BOOK_VERSION = '4.5'
 RELEASE_DATE = '2. december 2026'
 # The image numbers follow the illustrations in the family's original A5 PDF.
 SONG_ILLUSTRATIONS = {5: 3, 6: 4, 8: 5, 9: 6, 10: 7, 11: 8, 12: 9, 14: 10}
+INDEX_CATEGORIES = {
+    'star': ('Julesalmer', (3, 6, 7, 9, 11, 13)),
+    'tree': ('Juleklassikere', (1, 2, 4, 8, 10, 14)),
+    'nisse': ('Børnesange', (5, 12)),
+}
 
 
 def register_fonts():
@@ -374,9 +379,54 @@ def danish_title_key(title):
     return title.casefold().translate(str.maketrans('æøå', '{|}'))
 
 
-def draw_song_index(c, title, rows, x, width, heading_y, size):
+def draw_index_icon(c, icon, x, y):
+    c.saveState()
+    c.translate(x, y)
+    c.setFillColor(GREEN)
+    c.setStrokeColor(GREEN)
+    c.setLineWidth(0.85)
+    c.setDash()
+    if icon == 'star':
+        points = [(6, 12), (7.5, 8), (12, 8), (8.5, 5.2), (9.8, 0.8),
+                  (6, 3.4), (2.2, 0.8), (3.5, 5.2), (0, 8), (4.5, 8)]
+    elif icon == 'tree':
+        points = [(6, 12), (9.5, 8), (8.3, 8), (11, 5.2), (9.6, 5.2),
+                  (12, 2.4), (7, 2.4), (7, 0.5), (5, 0.5), (5, 2.4),
+                  (0, 2.4), (2.4, 5.2), (1, 5.2), (3.7, 8), (2.5, 8)]
+    else:
+        # A tall, tilted cap and a small beard distinguish the nisse at print size.
+        points = [(1.6, 5.5), (9.9, 6.1), (7, 9.5), (10.4, 11.6), (5.8, 11.1)]
+        face = c.beginPath()
+        face.moveTo(2.7, 5.2)
+        face.curveTo(2.1, 2.4, 4.1, 1.7, 6.2, 0.4)
+        face.curveTo(8.7, 1.7, 10.1, 3.3, 9, 5.7)
+        c.drawPath(face)
+        c.circle(6, 3.6, 0.75, fill=1, stroke=0)
+
+    shape = c.beginPath()
+    shape.moveTo(*points[0])
+    for point in points[1:]:
+        shape.lineTo(*point)
+    shape.close()
+    c.drawPath(shape, fill=1, stroke=0)
+    c.restoreState()
+
+
+def draw_index_legend(c, x, y):
+    size = 9
+    c.setFont('Heading', size)
+    c.setFillColor(GREEN)
+    for icon, (label, _) in INDEX_CATEGORIES.items():
+        draw_index_icon(c, icon, x, y - 2)
+        c.drawString(x + 17, y, label)
+        x += 17 + pdfmetrics.stringWidth(label, 'Heading', size) + 10
+
+
+def draw_song_index(c, title, rows, x, width, heading_y, size, icons=None):
     right = x + width
     gap = 5
+    first_row_y = heading_y - 40
+    row_step = 31
     heading(c, title, x + width / 2, heading_y, width)
     c.saveState()
     c.setFillColor(INK)
@@ -386,7 +436,9 @@ def draw_song_index(c, title, rows, x, width, heading_y, size):
     c.setLineCap(1)
     c.setDash(0.1, 3.1)
     for index, (label, page) in enumerate(rows):
-        y = heading_y - 40 - index * 31
+        y = first_row_y - index * row_step
+        if icons is not None:
+            draw_index_icon(c, icons[page], x - 18, y - 2)
         page_label = str(page)
         c.drawString(x, y, label)
         c.drawRightString(right, y, page_label)
@@ -395,6 +447,7 @@ def draw_song_index(c, title, rows, x, width, heading_y, size):
         if start < end:
             c.line(start, y + 1, end, y + 1)
     c.restoreState()
+    return first_row_y - (len(rows) - 1) * row_step
 
 
 def make_book(inputs, scores, links):
@@ -430,7 +483,12 @@ def make_book(inputs, scores, links):
     index_size = min(13, (index_width - 12) / longest_row)
     index_left = center - WIDTH / 2
     contents_top = A4[1] - 26 * MM
-    draw_song_index(c, 'Indhold', contents, index_left, index_width, contents_top, index_size)
+    category_by_song = {number: icon for icon, (_, numbers) in INDEX_CATEGORIES.items()
+                        for number in numbers}
+    contents_icons = {page: category_by_song[song['number']] for song, page in songs_by_page}
+    contents_bottom = draw_song_index(c, 'Indhold', contents, index_left, index_width,
+                                      contents_top, index_size, icons=contents_icons)
+    draw_index_legend(c, index_left - 18, contents_bottom - 30)
     draw_song_index(c, 'Sangregister', register, index_left + index_width + index_gutter,
                     index_width, contents_top, index_size)
     c.setFillColor(GREEN)

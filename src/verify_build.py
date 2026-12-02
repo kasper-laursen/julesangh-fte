@@ -45,7 +45,8 @@ def main():
     register = [line for song, page in sorted(song_rows, key=lambda row: danish_title_key(row[0]['title']))
                 for line in (song['title'], page)]
     colophon = f'A4-nodehæfte · Version {BOOK_VERSION} · {RELEASE_DATE}'
-    assert contents == ['Indhold', *expected, 'Sangregister', *register, colophon], contents
+    legend = ['Julesalmer', 'Juleklassikere', 'Børnesange']
+    assert contents == ['Indhold', *expected, *legend, 'Sangregister', *register, colophon], contents
 
     assert book.page_labels == ['Forside', 'Indhold', *(page for _, page in song_rows)]
 
